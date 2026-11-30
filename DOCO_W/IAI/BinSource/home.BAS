@@ -25,15 +25,15 @@ DIM TERMINATE_PROCESS AS SHORT
 
 REM ******** FIFO de transfert unique : numero de transfert puis valeur de chaque echantillon des canaux auto-transferes
 #DEFINE DOCO_TRANSFER_FIFO DATA_198
-DIM DOCO_TRANSFER_FIFO[34002] AS FLOAT AS FIFO
+DIM DOCO_TRANSFER_FIFO[40002] AS FLOAT AS FIFO
 
 REM Median filter declaration
-DIM medianFilterValues_1373488888[3] AS FLOAT
-DIM orderedMedianFilterValues_1373488888[3] AS FLOAT
-DIM i_1373488888 AS INTEGER
-DIM firstTime_1373488888 AS INTEGER
-DIM history_1373488888 AS INTEGER
-DIM compute_1373488888 AS INTEGER
+DIM medianFilterValues_1525918424[3] AS FLOAT
+DIM orderedMedianFilterValues_1525918424[3] AS FLOAT
+DIM i_1525918424 AS INTEGER
+DIM firstTime_1525918424 AS INTEGER
+DIM history_1525918424 AS INTEGER
+DIM compute_1525918424 AS INTEGER
 
 REM ******** Sortie numerique: DIO_PP
 DIM Generation_DIO_PP AS LONG
@@ -126,6 +126,27 @@ DIM DIO_REND AS LONG
 REM ******** Variables pour transfert de: DIO_REND 'Utilisé par Transfert
 DIM TRANSFERT_DIO_REND AS LONG 'Utilisé par Transfert
 
+REM ******** Entree numerique: A
+DIM Acquisition_A AS LONG
+DIM A AS LONG
+
+REM ******** Variables pour transfert de: A 'Utilisé par Transfert
+DIM TRANSFERT_A AS LONG 'Utilisé par Transfert
+
+REM ******** Entree numerique: B
+DIM Acquisition_B AS LONG
+DIM B AS LONG
+
+REM ******** Variables pour transfert de: B 'Utilisé par Transfert
+DIM TRANSFERT_B AS LONG 'Utilisé par Transfert
+
+REM ******** Entree numerique: Z
+DIM Acquisition_Z AS LONG
+DIM Z AS LONG
+
+REM ******** Variables pour transfert de: Z 'Utilisé par Transfert
+DIM TRANSFERT_Z AS LONG 'Utilisé par Transfert
+
 REM ******** Début déclarations des variables
 
 REM ******** >>>> Variable medianDIO_HEND scalaire, flottant(s)
@@ -166,9 +187,9 @@ FIFO_CLEAR(198) ' FIFO de transfert unique
 
 REM Median filter initialization
 
-firstTime_1373488888 = 1
-history_1373488888 = 1
-compute_1373488888 = 24
+firstTime_1525918424 = 1
+history_1525918424 = 1
+compute_1525918424 = 24
 
 REM ******** Configuration Entrees/Sorties numeriques
 CONF_DIO(4)
@@ -225,16 +246,28 @@ Acquisition_DIO_REND = 24 '******** init acquisition DIO_REND
 TRANSFERT_DIO_REND = 24
 PAR_17 = 0
 
+Acquisition_A = 1 '******** init acquisition A
+TRANSFERT_A = 1
+PAR_18 = 0
+
+Acquisition_B = 1 '******** init acquisition B
+TRANSFERT_B = 1
+PAR_19 = 0
+
+Acquisition_Z = 1 '******** init acquisition Z
+TRANSFERT_Z = 1
+PAR_20 = 0
+
 REM ******** Début initialisation des variables
 
 TRANSFERT_medianDIO_HEND = 24
-PAR_3 = 0
-TRANSFERT_medianDIO_INP = 24
-PAR_4 = 0
-TRANSFERT_time_HEND_isOne = 24
 PAR_1 = 0
-TRANSFERT_time_INP_isOne = 24
+TRANSFERT_medianDIO_INP = 24
 PAR_2 = 0
+TRANSFERT_time_HEND_isOne = 24
+PAR_3 = 0
+TRANSFERT_time_INP_isOne = 24
+PAR_4 = 0
 
 REM ******** Fin initialisation des variables
 
@@ -311,6 +344,24 @@ IF (Acquisition_DIO_REND = 24) THEN
 ENDIF
 INC(Acquisition_DIO_REND)
 
+IF (Acquisition_A = 1) THEN
+	Acquisition_A = 0
+	A = Call_DigIn(7)
+ENDIF
+INC(Acquisition_A)
+
+IF (Acquisition_B = 1) THEN
+	Acquisition_B = 0
+	B = Call_DigIn(8)
+ENDIF
+INC(Acquisition_B)
+
+IF (Acquisition_Z = 1) THEN
+	Acquisition_Z = 0
+	Z = Call_DigIn(9)
+ENDIF
+INC(Acquisition_Z)
+
 REM ******** Fin autotransfert données vers PC
 
 REM ******** Début algorithme boucle
@@ -323,27 +374,27 @@ DIO_HOME = 1
 
 REM Median filter Function
 
-IF (compute_1373488888 = 24) THEN
-	compute_1373488888 = 0
-	IF (firstTime_1373488888 = 1) THEN
-		FOR i_1373488888 = 1 TO 3
-			medianFilterValues_1373488888[i_1373488888] = DIO_HEND
-			orderedMedianFilterValues_1373488888[i_1373488888] = DIO_HEND
-		NEXT i_1373488888
-		firstTime_1373488888 = 0
+IF (compute_1525918424 = 24) THEN
+	compute_1525918424 = 0
+	IF (firstTime_1525918424 = 1) THEN
+		FOR i_1525918424 = 1 TO 3
+			medianFilterValues_1525918424[i_1525918424] = DIO_HEND
+			orderedMedianFilterValues_1525918424[i_1525918424] = DIO_HEND
+		NEXT i_1525918424
+		firstTime_1525918424 = 0
 	ENDIF 
-	FOR i_1373488888 = 0 TO 3 - 2
-		medianFilterValues_1373488888[3 - i_1373488888] = medianFilterValues_1373488888[3 - i_1373488888 - 1]
-		orderedMedianFilterValues_1373488888[3 - i_1373488888] = medianFilterValues_1373488888[3 - i_1373488888]
-	NEXT i_1373488888
-	medianFilterValues_1373488888[1] = DIO_HEND
-	orderedMedianFilterValues_1373488888[1] = DIO_HEND
-	medianDIO_HEND = median(orderedMedianFilterValues_1373488888, history_1373488888)
-	IF (history_1373488888 < 3) THEN
-		history_1373488888 = history_1373488888 + 1
+	FOR i_1525918424 = 0 TO 3 - 2
+		medianFilterValues_1525918424[3 - i_1525918424] = medianFilterValues_1525918424[3 - i_1525918424 - 1]
+		orderedMedianFilterValues_1525918424[3 - i_1525918424] = medianFilterValues_1525918424[3 - i_1525918424]
+	NEXT i_1525918424
+	medianFilterValues_1525918424[1] = DIO_HEND
+	orderedMedianFilterValues_1525918424[1] = DIO_HEND
+	medianDIO_HEND = median(orderedMedianFilterValues_1525918424, history_1525918424)
+	IF (history_1525918424 < 3) THEN
+		history_1525918424 = history_1525918424 + 1
 	ENDIF
 ENDIF
-INC(compute_1373488888)
+INC(compute_1525918424)
 
 IF (time > 0.1) THEN
 	IF (medianDIO_HEND = 1) THEN
@@ -516,12 +567,45 @@ IF (TRANSFERT_DIO_REND = 24) THEN
 ENDIF
 INC(TRANSFERT_DIO_REND)
 
+IF (TRANSFERT_A = 1) THEN
+	TRANSFERT_A = 0
+	IF (FIFO_EMPTY(198) < 2) THEN
+		PAR_18 = PAR_18 + 1
+	ELSE
+		DOCO_TRANSFER_FIFO = 18
+		DOCO_TRANSFER_FIFO = A
+	ENDIF
+ENDIF
+INC(TRANSFERT_A)
+
+IF (TRANSFERT_B = 1) THEN
+	TRANSFERT_B = 0
+	IF (FIFO_EMPTY(198) < 2) THEN
+		PAR_19 = PAR_19 + 1
+	ELSE
+		DOCO_TRANSFER_FIFO = 19
+		DOCO_TRANSFER_FIFO = B
+	ENDIF
+ENDIF
+INC(TRANSFERT_B)
+
+IF (TRANSFERT_Z = 1) THEN
+	TRANSFERT_Z = 0
+	IF (FIFO_EMPTY(198) < 2) THEN
+		PAR_20 = PAR_20 + 1
+	ELSE
+		DOCO_TRANSFER_FIFO = 20
+		DOCO_TRANSFER_FIFO = Z
+	ENDIF
+ENDIF
+INC(TRANSFERT_Z)
+
 IF (TRANSFERT_medianDIO_HEND = 24) THEN
 	TRANSFERT_medianDIO_HEND = 0
 	IF (FIFO_EMPTY(198) < 2) THEN
-		PAR_3 = PAR_3 + 1
+		PAR_1 = PAR_1 + 1
 	ELSE
-		DOCO_TRANSFER_FIFO = 3
+		DOCO_TRANSFER_FIFO = 1
 		DOCO_TRANSFER_FIFO = medianDIO_HEND
 	ENDIF
 ENDIF
@@ -530,9 +614,9 @@ INC(TRANSFERT_medianDIO_HEND)
 IF (TRANSFERT_medianDIO_INP = 24) THEN
 	TRANSFERT_medianDIO_INP = 0
 	IF (FIFO_EMPTY(198) < 2) THEN
-		PAR_4 = PAR_4 + 1
+		PAR_2 = PAR_2 + 1
 	ELSE
-		DOCO_TRANSFER_FIFO = 4
+		DOCO_TRANSFER_FIFO = 2
 		DOCO_TRANSFER_FIFO = medianDIO_INP
 	ENDIF
 ENDIF
@@ -541,9 +625,9 @@ INC(TRANSFERT_medianDIO_INP)
 IF (TRANSFERT_time_HEND_isOne = 24) THEN
 	TRANSFERT_time_HEND_isOne = 0
 	IF (FIFO_EMPTY(198) < 2) THEN
-		PAR_1 = PAR_1 + 1
+		PAR_3 = PAR_3 + 1
 	ELSE
-		DOCO_TRANSFER_FIFO = 1
+		DOCO_TRANSFER_FIFO = 3
 		DOCO_TRANSFER_FIFO = time_HEND_isOne
 	ENDIF
 ENDIF
@@ -552,9 +636,9 @@ INC(TRANSFERT_time_HEND_isOne)
 IF (TRANSFERT_time_INP_isOne = 24) THEN
 	TRANSFERT_time_INP_isOne = 0
 	IF (FIFO_EMPTY(198) < 2) THEN
-		PAR_2 = PAR_2 + 1
+		PAR_4 = PAR_4 + 1
 	ELSE
-		DOCO_TRANSFER_FIFO = 2
+		DOCO_TRANSFER_FIFO = 4
 		DOCO_TRANSFER_FIFO = time_INP_isOne
 	ENDIF
 ENDIF

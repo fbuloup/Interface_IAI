@@ -760,10 +760,145 @@
                         </properties>
                         <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="13"/>
                       </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
+                      <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="40">
+                        <properties id="41">
+                          <entry>
+                            <string>ChannelProperties.NAME</string>
+                            <string>A</string>
+                          </entry>
+                          <entry>
+                            <string>ChannelProperties.CHANNEL_NUMBER</string>
+                            <string>7</string>
+                          </entry>
+                          <entry>
+                            <string>ADWinDigInOutChannelProperties.STIMULUS</string>
+                            <string>false</string>
+                          </entry>
+                          <entry>
+                            <string>ChannelProperties.AUTO_TRANSFER</string>
+                            <string>true</string>
+                          </entry>
+                          <entry>
+                            <string>ChannelProperties.TRANSFER_NUMBER</string>
+                            <string>18</string>
+                          </entry>
+                          <entry>
+                            <string>ChannelProperties.RECORD</string>
+                            <string>true</string>
+                          </entry>
+                          <entry>
+                            <string>ADWinDigInOutChannelProperties.IN_OUT</string>
+                            <string>input</string>
+                          </entry>
+                          <entry>
+                            <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+                            <string>24000.0</string>
+                          </entry>
+                          <entry>
+                            <string>ChannelProperties.BUFFER_SIZE</string>
+                            <string>1000</string>
+                          </entry>
+                          <entry>
+                            <string>ChannelProperties.TRANSFER</string>
+                            <string>true</string>
+                          </entry>
+                        </properties>
+                        <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="13"/>
+                      </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
+                      <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="42">
+                        <properties id="43">
+                          <entry>
+                            <string>ChannelProperties.NAME</string>
+                            <string>B</string>
+                          </entry>
+                          <entry>
+                            <string>ChannelProperties.CHANNEL_NUMBER</string>
+                            <string>8</string>
+                          </entry>
+                          <entry>
+                            <string>ADWinDigInOutChannelProperties.STIMULUS</string>
+                            <string>false</string>
+                          </entry>
+                          <entry>
+                            <string>ChannelProperties.AUTO_TRANSFER</string>
+                            <string>true</string>
+                          </entry>
+                          <entry>
+                            <string>ChannelProperties.TRANSFER_NUMBER</string>
+                            <string>19</string>
+                          </entry>
+                          <entry>
+                            <string>ChannelProperties.RECORD</string>
+                            <string>true</string>
+                          </entry>
+                          <entry>
+                            <string>ADWinDigInOutChannelProperties.IN_OUT</string>
+                            <string>input</string>
+                          </entry>
+                          <entry>
+                            <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+                            <string>24000.0</string>
+                          </entry>
+                          <entry>
+                            <string>ChannelProperties.BUFFER_SIZE</string>
+                            <string>1000</string>
+                          </entry>
+                          <entry>
+                            <string>ChannelProperties.TRANSFER</string>
+                            <string>true</string>
+                          </entry>
+                        </properties>
+                        <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="13"/>
+                      </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
+                      <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="44">
+                        <properties id="45">
+                          <entry>
+                            <string>ChannelProperties.NAME</string>
+                            <string>Z</string>
+                          </entry>
+                          <entry>
+                            <string>ChannelProperties.CHANNEL_NUMBER</string>
+                            <string>9</string>
+                          </entry>
+                          <entry>
+                            <string>ADWinDigInOutChannelProperties.STIMULUS</string>
+                            <string>false</string>
+                          </entry>
+                          <entry>
+                            <string>ChannelProperties.AUTO_TRANSFER</string>
+                            <string>true</string>
+                          </entry>
+                          <entry>
+                            <string>ChannelProperties.TRANSFER_NUMBER</string>
+                            <string>20</string>
+                          </entry>
+                          <entry>
+                            <string>ChannelProperties.RECORD</string>
+                            <string>true</string>
+                          </entry>
+                          <entry>
+                            <string>ADWinDigInOutChannelProperties.IN_OUT</string>
+                            <string>input</string>
+                          </entry>
+                          <entry>
+                            <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+                            <string>24000.0</string>
+                          </entry>
+                          <entry>
+                            <string>ChannelProperties.BUFFER_SIZE</string>
+                            <string>1000</string>
+                          </entry>
+                          <entry>
+                            <string>ChannelProperties.TRANSFER</string>
+                            <string>true</string>
+                          </entry>
+                        </properties>
+                        <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="13"/>
+                      </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
                     </channels>
                     <dacqConfiguration class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDACQConfiguration" reference="1"/>
-                    <process class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinProcess" id="40">
-                      <properties id="41">
+                    <process class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinProcess" id="46">
+                      <properties id="47">
                         <entry>
                           <string>ADWinProcessProperties.DATA_LOSS</string>
                           <string>false</string>
@@ -786,49 +921,49 @@
                           <string>diary.txt</string>
                         </entry>
                       </properties>
-                      <script id="42">
-                        <initializeBlocks id="43">
-                          <script reference="42"/>
+                      <script id="48">
+                        <initializeBlocks id="49">
+                          <script reference="48"/>
                           <scriptSegmentType>INITIALIZE</scriptSegmentType>
-                          <blocks id="44">
-                            <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction id="45">
+                          <blocks id="50">
+                            <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction id="51">
                               <x>200</x>
                               <y>349</y>
                               <width>150</width>
                               <height>30</height>
                               <activated>true</activated>
-                              <script reference="42"/>
-                              <nextBlocks id="46">
-                                <fr.univamu.ism.docometre.dacqsystems.functions.DigitalWaitFunction id="47">
+                              <script reference="48"/>
+                              <nextBlocks id="52">
+                                <fr.univamu.ism.docometre.dacqsystems.functions.DigitalWaitFunction id="53">
                                   <x>217</x>
                                   <y>444</y>
                                   <width>150</width>
                                   <height>30</height>
                                   <activated>true</activated>
-                                  <script reference="42"/>
-                                  <nextBlocks id="48">
+                                  <script reference="48"/>
+                                  <nextBlocks id="54">
                                     <null/>
                                     <null/>
                                   </nextBlocks>
-                                  <previousBlocks id="49">
-                                    <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction reference="45"/>
+                                  <previousBlocks id="55">
+                                    <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction reference="51"/>
                                   </previousBlocks>
-                                  <previousBlocksIsLastBlockInDoBlock id="50">
+                                  <previousBlocksIsLastBlockInDoBlock id="56">
                                     <boolean>false</boolean>
                                   </previousBlocksIsLastBlockInDoBlock>
                                   <className>fr.univamu.ism.docometre.dacqsystems.functions.DigitalWaitFunction</className>
-                                  <properties id="51">
+                                  <properties id="57">
                                     <entry>
-                                      <string>channelValue</string>
-                                      <string>1</string>
+                                      <string>commentKey</string>
+                                      <string>Attente digitale</string>
                                     </entry>
                                     <entry>
                                       <string>channelName</string>
                                       <string>DIO_SV</string>
                                     </entry>
                                     <entry>
-                                      <string>commentKey</string>
-                                      <string>Attente digitale</string>
+                                      <string>channelValue</string>
+                                      <string>1</string>
                                     </entry>
                                   </properties>
                                   <channelName>DIO_SV</channelName>
@@ -836,80 +971,78 @@
                                 </fr.univamu.ism.docometre.dacqsystems.functions.DigitalWaitFunction>
                                 <null/>
                               </nextBlocks>
-                              <previousBlocks id="52">
-                                <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction id="53">
+                              <previousBlocks id="58">
+                                <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction id="59">
                                   <x>205</x>
                                   <y>275</y>
                                   <width>150</width>
                                   <height>30</height>
                                   <activated>true</activated>
-                                  <script reference="42"/>
-                                  <nextBlocks id="54">
-                                    <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction reference="45"/>
+                                  <script reference="48"/>
+                                  <nextBlocks id="60">
+                                    <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction reference="51"/>
                                     <null/>
                                   </nextBlocks>
-                                  <previousBlocks id="55">
-                                    <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction id="56">
+                                  <previousBlocks id="61">
+                                    <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction id="62">
                                       <x>204</x>
                                       <y>221</y>
                                       <width>150</width>
                                       <height>30</height>
                                       <activated>true</activated>
-                                      <script reference="42"/>
-                                      <nextBlocks id="57">
-                                        <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="53"/>
+                                      <script reference="48"/>
+                                      <nextBlocks id="63">
+                                        <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="59"/>
                                         <null/>
                                       </nextBlocks>
-                                      <previousBlocks id="58"/>
-                                      <previousBlocksIsLastBlockInDoBlock id="59"/>
+                                      <previousBlocks id="64"/>
+                                      <previousBlocksIsLastBlockInDoBlock id="65"/>
                                       <className>fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction</className>
-                                      <properties id="60">
+                                      <properties id="66">
                                         <entry>
-                                          <string>channelValue</string>
-                                          <string>1</string>
+                                          <string>commentKey</string>
+                                          <string>Générer une sortie digitale</string>
                                         </entry>
                                         <entry>
                                           <string>channelName</string>
                                           <string>DIO_SON</string>
                                         </entry>
                                         <entry>
-                                          <string>commentKey</string>
-                                          <string>Générer une sortie digitale</string>
+                                          <string>channelValue</string>
+                                          <string>1</string>
                                         </entry>
                                       </properties>
+                                      <channelName>DIO_SON</channelName>
+                                      <channelValue>1</channelValue>
                                     </fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction>
                                   </previousBlocks>
-                                  <previousBlocksIsLastBlockInDoBlock id="61">
+                                  <previousBlocksIsLastBlockInDoBlock id="67">
                                     <boolean>false</boolean>
                                   </previousBlocksIsLastBlockInDoBlock>
                                   <className>fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction</className>
-                                  <properties id="62">
+                                  <properties id="68">
                                     <entry>
-                                      <string>channelValue</string>
-                                      <string>1</string>
+                                      <string>commentKey</string>
+                                      <string>Générer une sortie digitale</string>
                                     </entry>
                                     <entry>
                                       <string>channelName</string>
                                       <string>DIO_NP</string>
                                     </entry>
                                     <entry>
-                                      <string>commentKey</string>
-                                      <string>Générer une sortie digitale</string>
+                                      <string>channelValue</string>
+                                      <string>1</string>
                                     </entry>
                                   </properties>
-                                  <channelName>DIO_SON</channelName>
+                                  <channelName>DIO_NP</channelName>
                                   <channelValue>1</channelValue>
                                 </fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction>
                               </previousBlocks>
-                              <previousBlocksIsLastBlockInDoBlock id="63">
+                              <previousBlocksIsLastBlockInDoBlock id="69">
                                 <boolean>false</boolean>
                               </previousBlocksIsLastBlockInDoBlock>
                               <className>fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction</className>
-                              <properties id="64">
-                                <entry>
-                                  <string>commentKey</string>
-                                  <string>Calculer une ou des expressions</string>
-                                </entry>
+                              <properties id="70">
                                 <entry>
                                   <string>expression</string>
                                   <string>DIO_RES = 0
@@ -917,277 +1050,176 @@ DIO_HOME = 0
 DIO_CSTP = 0
 DIO_RSTR = 0</string>
                                 </entry>
-                              </properties>
-                            </fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction>
-                            <fr.univamu.ism.docometre.dacqsystems.functions.DigitalWaitFunction reference="47"/>
-                            <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="56"/>
-                            <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="53"/>
-                          </blocks>
-                        </initializeBlocks>
-                        <loopBlocks id="65">
-                          <script reference="42"/>
-                          <scriptSegmentType>LOOP</scriptSegmentType>
-                          <blocks id="66">
-                            <fr.univamu.ism.docometre.dacqsystems.functions.TerminateProcessFunction id="67">
-                              <x>572</x>
-                              <y>272</y>
-                              <width>150</width>
-                              <height>30</height>
-                              <activated>true</activated>
-                              <script reference="42"/>
-                              <nextBlocks id="68">
-                                <null/>
-                                <null/>
-                              </nextBlocks>
-                              <previousBlocks id="69">
-                                <fr.univamu.ism.process.IfBlock id="70">
-                                  <name>Nouveau block conditionnel</name>
-                                  <x>502</x>
-                                  <y>199</y>
-                                  <width>150</width>
-                                  <height>30</height>
-                                  <activated>true</activated>
-                                  <script reference="42"/>
-                                  <nextBlocks id="71">
-                                    <fr.univamu.ism.docometre.dacqsystems.functions.TerminateProcessFunction reference="67"/>
-                                    <null/>
-                                  </nextBlocks>
-                                  <previousBlocks id="72">
-                                    <fr.univamu.ism.process.IfBlock id="73">
-                                      <name>Nouveau block conditionnel</name>
-                                      <x>464</x>
-                                      <y>45</y>
-                                      <width>150</width>
-                                      <height>30</height>
-                                      <activated>true</activated>
-                                      <script reference="42"/>
-                                      <nextBlocks id="74">
-                                        <null/>
-                                        <fr.univamu.ism.process.IfBlock reference="70"/>
-                                      </nextBlocks>
-                                      <previousBlocks id="75"/>
-                                      <previousBlocksIsLastBlockInDoBlock id="76"/>
-                                      <leftOperand>time</leftOperand>
-                                      <operator>IS_GREATER_THAN_OR_EQUAL_TO</operator>
-                                      <rightOperand>0.2</rightOperand>
-                                    </fr.univamu.ism.process.IfBlock>
-                                  </previousBlocks>
-                                  <previousBlocksIsLastBlockInDoBlock id="77">
-                                    <boolean>false</boolean>
-                                  </previousBlocksIsLastBlockInDoBlock>
-                                  <leftOperand>time</leftOperand>
-                                  <operator>IS_GREATER_THAN_OR_EQUAL_TO</operator>
-                                  <rightOperand>0.4</rightOperand>
-                                </fr.univamu.ism.process.IfBlock>
-                              </previousBlocks>
-                              <previousBlocksIsLastBlockInDoBlock id="78">
-                                <boolean>false</boolean>
-                              </previousBlocksIsLastBlockInDoBlock>
-                              <className>fr.univamu.ism.docometre.dacqsystems.functions.TerminateProcessFunction</className>
-                              <properties id="79">
-                                <entry>
-                                  <string>leftOperandKey</string>
-                                  <string>medianDIO_HEND</string>
-                                </entry>
-                                <entry>
-                                  <string>rightOperandKey</string>
-                                  <string>1</string>
-                                </entry>
-                                <entry>
-                                  <string>operatorKey</string>
-                                  <string> = </string>
-                                </entry>
                                 <entry>
                                   <string>commentKey</string>
-                                  <string>Arrêter le processus</string>
+                                  <string>Calculer une ou des expressions</string>
                                 </entry>
                               </properties>
-                            </fr.univamu.ism.docometre.dacqsystems.functions.TerminateProcessFunction>
-                            <fr.univamu.ism.docometre.dacqsystems.functions.MedianFilterFunction id="80">
-                              <x>90</x>
-                              <y>25</y>
+                            </fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction>
+                            <fr.univamu.ism.docometre.dacqsystems.functions.DigitalWaitFunction reference="53"/>
+                            <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="62"/>
+                            <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="59"/>
+                          </blocks>
+                        </initializeBlocks>
+                        <loopBlocks id="71">
+                          <script reference="48"/>
+                          <scriptSegmentType>LOOP</scriptSegmentType>
+                          <blocks id="72">
+                            <fr.univamu.ism.docometre.dacqsystems.functions.MedianFilterFunction id="73">
+                              <x>92</x>
+                              <y>64</y>
                               <width>150</width>
                               <height>30</height>
                               <activated>true</activated>
-                              <script reference="42"/>
-                              <nextBlocks id="81">
-                                <fr.univamu.ism.process.IfBlock id="82">
+                              <script reference="48"/>
+                              <nextBlocks id="74">
+                                <fr.univamu.ism.process.IfBlock id="75">
                                   <name>Nouveau block conditionnel</name>
-                                  <x>91</x>
-                                  <y>95</y>
+                                  <x>165</x>
+                                  <y>111</y>
                                   <width>150</width>
                                   <height>30</height>
                                   <activated>true</activated>
-                                  <script reference="42"/>
-                                  <nextBlocks id="83">
-                                    <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction id="84">
-                                      <x>200</x>
-                                      <y>153</y>
+                                  <script reference="48"/>
+                                  <nextBlocks id="76">
+                                    <fr.univamu.ism.process.IfBlock id="77">
+                                      <name>Nouveau block conditionnel</name>
+                                      <x>234</x>
+                                      <y>191</y>
                                       <width>150</width>
                                       <height>30</height>
                                       <activated>true</activated>
-                                      <script reference="42"/>
-                                      <nextBlocks id="85">
-                                        <fr.univamu.ism.process.IfBlock id="86">
+                                      <script reference="48"/>
+                                      <nextBlocks id="78">
+                                        <fr.univamu.ism.process.IfBlock id="79">
                                           <name>Nouveau block conditionnel</name>
-                                          <x>117</x>
-                                          <y>225</y>
+                                          <x>402</x>
+                                          <y>243</y>
                                           <width>150</width>
                                           <height>30</height>
                                           <activated>true</activated>
-                                          <script reference="42"/>
-                                          <nextBlocks id="87">
-                                            <fr.univamu.ism.process.IfBlock id="88">
-                                              <name>Nouveau block conditionnel</name>
-                                              <x>285</x>
-                                              <y>277</y>
+                                          <script reference="48"/>
+                                          <nextBlocks id="80">
+                                            <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction id="81">
+                                              <x>470</x>
+                                              <y>318</y>
                                               <width>150</width>
                                               <height>30</height>
                                               <activated>true</activated>
-                                              <script reference="42"/>
-                                              <nextBlocks id="89">
-                                                <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction id="90">
-                                                  <x>353</x>
-                                                  <y>352</y>
+                                              <script reference="48"/>
+                                              <nextBlocks id="82">
+                                                <fr.univamu.ism.process.IfBlock id="83">
+                                                  <name>Nouveau block conditionnel</name>
+                                                  <x>275</x>
+                                                  <y>435</y>
                                                   <width>150</width>
                                                   <height>30</height>
                                                   <activated>true</activated>
-                                                  <script reference="42"/>
-                                                  <nextBlocks id="91">
-                                                    <fr.univamu.ism.process.IfBlock id="92">
-                                                      <name>Nouveau block conditionnel</name>
-                                                      <x>158</x>
-                                                      <y>469</y>
+                                                  <script reference="48"/>
+                                                  <nextBlocks id="84">
+                                                    <fr.univamu.ism.docometre.dacqsystems.functions.TerminateProcessFunction id="85">
+                                                      <x>353</x>
+                                                      <y>495</y>
                                                       <width>150</width>
                                                       <height>30</height>
                                                       <activated>true</activated>
-                                                      <script reference="42"/>
-                                                      <nextBlocks id="93">
-                                                        <fr.univamu.ism.docometre.dacqsystems.functions.TerminateProcessFunction id="94">
-                                                          <x>236</x>
-                                                          <y>529</y>
-                                                          <width>150</width>
-                                                          <height>30</height>
-                                                          <activated>true</activated>
-                                                          <script reference="42"/>
-                                                          <nextBlocks id="95">
-                                                            <null/>
-                                                            <null/>
-                                                          </nextBlocks>
-                                                          <previousBlocks id="96">
-                                                            <fr.univamu.ism.process.IfBlock reference="92"/>
-                                                          </previousBlocks>
-                                                          <previousBlocksIsLastBlockInDoBlock id="97">
-                                                            <boolean>false</boolean>
-                                                          </previousBlocksIsLastBlockInDoBlock>
-                                                          <className>fr.univamu.ism.docometre.dacqsystems.functions.TerminateProcessFunction</className>
-                                                          <properties id="98">
-                                                            <entry>
-                                                              <string>leftOperandKey</string>
-                                                              <string>(time - firstTime_INP_isOne)</string>
-                                                            </entry>
-                                                            <entry>
-                                                              <string>rightOperandKey</string>
-                                                              <string>0.1</string>
-                                                            </entry>
-                                                            <entry>
-                                                              <string>operatorKey</string>
-                                                              <string> &gt;= </string>
-                                                            </entry>
-                                                            <entry>
-                                                              <string>commentKey</string>
-                                                              <string>Arrêter le processus</string>
-                                                            </entry>
-                                                          </properties>
-                                                        </fr.univamu.ism.docometre.dacqsystems.functions.TerminateProcessFunction>
+                                                      <script reference="48"/>
+                                                      <nextBlocks id="86">
+                                                        <null/>
                                                         <null/>
                                                       </nextBlocks>
-                                                      <previousBlocks id="99">
-                                                        <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction reference="90"/>
-                                                        <fr.univamu.ism.process.IfBlock reference="86"/>
-                                                        <fr.univamu.ism.process.IfBlock reference="88"/>
+                                                      <previousBlocks id="87">
+                                                        <fr.univamu.ism.process.IfBlock reference="83"/>
                                                       </previousBlocks>
-                                                      <previousBlocksIsLastBlockInDoBlock id="100">
-                                                        <boolean>false</boolean>
-                                                        <boolean>false</boolean>
+                                                      <previousBlocksIsLastBlockInDoBlock id="88">
                                                         <boolean>false</boolean>
                                                       </previousBlocksIsLastBlockInDoBlock>
-                                                      <leftOperand>firstTime_INP_isOne</leftOperand>
-                                                      <operator>IS_GREATER_THAN</operator>
-                                                      <rightOperand>0</rightOperand>
-                                                    </fr.univamu.ism.process.IfBlock>
+                                                      <className>fr.univamu.ism.docometre.dacqsystems.functions.TerminateProcessFunction</className>
+                                                      <properties id="89">
+                                                        <entry>
+                                                          <string>commentKey</string>
+                                                          <string>Arrêter le processus</string>
+                                                        </entry>
+                                                        <entry>
+                                                          <string>leftOperandKey</string>
+                                                          <string>(time - time_HEND_isOne)</string>
+                                                        </entry>
+                                                        <entry>
+                                                          <string>rightOperandKey</string>
+                                                          <string>0.1</string>
+                                                        </entry>
+                                                        <entry>
+                                                          <string>operatorKey</string>
+                                                          <string> &gt;= </string>
+                                                        </entry>
+                                                      </properties>
+                                                    </fr.univamu.ism.docometre.dacqsystems.functions.TerminateProcessFunction>
                                                     <null/>
                                                   </nextBlocks>
-                                                  <previousBlocks id="101">
-                                                    <fr.univamu.ism.process.IfBlock reference="88"/>
+                                                  <previousBlocks id="90">
+                                                    <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction reference="81"/>
+                                                    <fr.univamu.ism.process.IfBlock reference="77"/>
+                                                    <fr.univamu.ism.process.IfBlock reference="79"/>
                                                   </previousBlocks>
-                                                  <previousBlocksIsLastBlockInDoBlock id="102">
+                                                  <previousBlocksIsLastBlockInDoBlock id="91">
+                                                    <boolean>false</boolean>
+                                                    <boolean>false</boolean>
                                                     <boolean>false</boolean>
                                                   </previousBlocksIsLastBlockInDoBlock>
-                                                  <className>fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction</className>
-                                                  <properties id="103">
-                                                    <entry>
-                                                      <string>commentKey</string>
-                                                      <string>Calculer une ou des expressions</string>
-                                                    </entry>
-                                                    <entry>
-                                                      <string>expression</string>
-                                                      <string>firstTime_INP_isOne = time</string>
-                                                    </entry>
-                                                  </properties>
-                                                </fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction>
-                                                <fr.univamu.ism.process.IfBlock reference="92"/>
+                                                  <leftOperand>time_HEND_isOne</leftOperand>
+                                                  <operator>IS_GREATER_THAN</operator>
+                                                  <rightOperand>0</rightOperand>
+                                                </fr.univamu.ism.process.IfBlock>
+                                                <null/>
                                               </nextBlocks>
-                                              <previousBlocks id="104">
-                                                <fr.univamu.ism.process.IfBlock reference="86"/>
+                                              <previousBlocks id="92">
+                                                <fr.univamu.ism.process.IfBlock reference="79"/>
                                               </previousBlocks>
-                                              <previousBlocksIsLastBlockInDoBlock id="105">
+                                              <previousBlocksIsLastBlockInDoBlock id="93">
                                                 <boolean>false</boolean>
                                               </previousBlocksIsLastBlockInDoBlock>
-                                              <leftOperand>firstTime_INP_isOne</leftOperand>
-                                              <operator>IS_EQUAL_TO</operator>
-                                              <rightOperand>0</rightOperand>
-                                            </fr.univamu.ism.process.IfBlock>
-                                            <fr.univamu.ism.process.IfBlock reference="92"/>
+                                              <className>fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction</className>
+                                              <properties id="94">
+                                                <entry>
+                                                  <string>expression</string>
+                                                  <string>time_HEND_isOne = time</string>
+                                                </entry>
+                                                <entry>
+                                                  <string>commentKey</string>
+                                                  <string>Calculer une ou des expressions</string>
+                                                </entry>
+                                              </properties>
+                                            </fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction>
+                                            <fr.univamu.ism.process.IfBlock reference="83"/>
                                           </nextBlocks>
-                                          <previousBlocks id="106">
-                                            <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction reference="84"/>
-                                            <fr.univamu.ism.process.IfBlock reference="82"/>
+                                          <previousBlocks id="95">
+                                            <fr.univamu.ism.process.IfBlock reference="77"/>
                                           </previousBlocks>
-                                          <previousBlocksIsLastBlockInDoBlock id="107">
-                                            <boolean>false</boolean>
+                                          <previousBlocksIsLastBlockInDoBlock id="96">
                                             <boolean>false</boolean>
                                           </previousBlocksIsLastBlockInDoBlock>
-                                          <leftOperand>medianDIO_INP</leftOperand>
+                                          <leftOperand>time_HEND_isOne</leftOperand>
                                           <operator>IS_EQUAL_TO</operator>
-                                          <rightOperand>1</rightOperand>
+                                          <rightOperand>0</rightOperand>
                                         </fr.univamu.ism.process.IfBlock>
-                                        <null/>
+                                        <fr.univamu.ism.process.IfBlock reference="83"/>
                                       </nextBlocks>
-                                      <previousBlocks id="108">
-                                        <fr.univamu.ism.process.IfBlock reference="82"/>
+                                      <previousBlocks id="97">
+                                        <fr.univamu.ism.process.IfBlock reference="75"/>
                                       </previousBlocks>
-                                      <previousBlocksIsLastBlockInDoBlock id="109">
+                                      <previousBlocksIsLastBlockInDoBlock id="98">
                                         <boolean>false</boolean>
                                       </previousBlocksIsLastBlockInDoBlock>
-                                      <className>fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction</className>
-                                      <properties id="110">
-                                        <entry>
-                                          <string>commentKey</string>
-                                          <string>Calculer une ou des expressions</string>
-                                        </entry>
-                                        <entry>
-                                          <string>expression</string>
-                                          <string>DIO_HOME = 1</string>
-                                        </entry>
-                                      </properties>
-                                    </fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction>
-                                    <fr.univamu.ism.process.IfBlock reference="86"/>
+                                      <leftOperand>medianDIO_HEND</leftOperand>
+                                      <operator>IS_EQUAL_TO</operator>
+                                      <rightOperand>1</rightOperand>
+                                    </fr.univamu.ism.process.IfBlock>
+                                    <null/>
                                   </nextBlocks>
-                                  <previousBlocks id="111">
-                                    <fr.univamu.ism.docometre.dacqsystems.functions.MedianFilterFunction reference="80"/>
+                                  <previousBlocks id="99">
+                                    <fr.univamu.ism.docometre.dacqsystems.functions.MedianFilterFunction reference="73"/>
                                   </previousBlocks>
-                                  <previousBlocksIsLastBlockInDoBlock id="112">
+                                  <previousBlocksIsLastBlockInDoBlock id="100">
                                     <boolean>false</boolean>
                                   </previousBlocksIsLastBlockInDoBlock>
                                   <leftOperand>time</leftOperand>
@@ -1196,17 +1228,41 @@ DIO_RSTR = 0</string>
                                 </fr.univamu.ism.process.IfBlock>
                                 <null/>
                               </nextBlocks>
-                              <previousBlocks id="113"/>
-                              <previousBlocksIsLastBlockInDoBlock id="114"/>
+                              <previousBlocks id="101">
+                                <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction id="102">
+                                  <x>98</x>
+                                  <y>8</y>
+                                  <width>150</width>
+                                  <height>30</height>
+                                  <activated>true</activated>
+                                  <script reference="48"/>
+                                  <nextBlocks id="103">
+                                    <fr.univamu.ism.docometre.dacqsystems.functions.MedianFilterFunction reference="73"/>
+                                    <null/>
+                                  </nextBlocks>
+                                  <previousBlocks id="104"/>
+                                  <previousBlocksIsLastBlockInDoBlock id="105"/>
+                                  <className>fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction</className>
+                                  <properties id="106">
+                                    <entry>
+                                      <string>expression</string>
+                                      <string>DIO_HOME = 1</string>
+                                    </entry>
+                                    <entry>
+                                      <string>commentKey</string>
+                                      <string>Calculer une ou des expressions</string>
+                                    </entry>
+                                  </properties>
+                                </fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction>
+                              </previousBlocks>
+                              <previousBlocksIsLastBlockInDoBlock id="107">
+                                <boolean>false</boolean>
+                              </previousBlocksIsLastBlockInDoBlock>
                               <className>fr.univamu.ism.docometre.dacqsystems.functions.MedianFilterFunction</className>
-                              <properties id="115">
+                              <properties id="108">
                                 <entry>
                                   <string>sampleFrequencyRatio</string>
                                   <string>24</string>
-                                </entry>
-                                <entry>
-                                  <string>outputChannelName</string>
-                                  <string>medianDIO_HEND</string>
                                 </entry>
                                 <entry>
                                   <string>inputChannelName</string>
@@ -1217,72 +1273,74 @@ DIO_RSTR = 0</string>
                                   <string>Filtre médian</string>
                                 </entry>
                                 <entry>
+                                  <string>outputChannelName</string>
+                                  <string>medianDIO_HEND</string>
+                                </entry>
+                                <entry>
                                   <string>historySize</string>
                                   <string>3</string>
                                 </entry>
                               </properties>
                             </fr.univamu.ism.docometre.dacqsystems.functions.MedianFilterFunction>
-                            <fr.univamu.ism.process.IfBlock reference="73"/>
-                            <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction reference="84"/>
-                            <fr.univamu.ism.process.IfBlock reference="70"/>
-                            <fr.univamu.ism.process.IfBlock reference="82"/>
-                            <fr.univamu.ism.process.IfBlock reference="88"/>
-                            <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction reference="90"/>
-                            <fr.univamu.ism.docometre.dacqsystems.functions.TerminateProcessFunction reference="94"/>
-                            <fr.univamu.ism.process.IfBlock reference="92"/>
-                            <fr.univamu.ism.process.IfBlock reference="86"/>
+                            <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction reference="102"/>
+                            <fr.univamu.ism.process.IfBlock reference="75"/>
+                            <fr.univamu.ism.process.IfBlock reference="79"/>
+                            <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction reference="81"/>
+                            <fr.univamu.ism.docometre.dacqsystems.functions.TerminateProcessFunction reference="85"/>
+                            <fr.univamu.ism.process.IfBlock reference="83"/>
+                            <fr.univamu.ism.process.IfBlock reference="77"/>
                           </blocks>
                         </loopBlocks>
-                        <finalizeBlocks id="116">
-                          <script reference="42"/>
+                        <finalizeBlocks id="109">
+                          <script reference="48"/>
                           <scriptSegmentType>FINALIZE</scriptSegmentType>
-                          <blocks id="117">
-                            <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction id="118">
+                          <blocks id="110">
+                            <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction id="111">
                               <x>271</x>
                               <y>267</y>
                               <width>150</width>
                               <height>30</height>
                               <activated>true</activated>
-                              <script reference="42"/>
-                              <nextBlocks id="119">
-                                <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction id="120">
+                              <script reference="48"/>
+                              <nextBlocks id="112">
+                                <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction id="113">
                                   <x>225</x>
                                   <y>348</y>
                                   <width>150</width>
                                   <height>30</height>
                                   <activated>true</activated>
-                                  <script reference="42"/>
-                                  <nextBlocks id="121">
-                                    <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction id="122">
+                                  <script reference="48"/>
+                                  <nextBlocks id="114">
+                                    <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction id="115">
                                       <x>200</x>
                                       <y>420</y>
                                       <width>150</width>
                                       <height>30</height>
                                       <activated>true</activated>
-                                      <script reference="42"/>
-                                      <nextBlocks id="123">
+                                      <script reference="48"/>
+                                      <nextBlocks id="116">
                                         <null/>
                                         <null/>
                                       </nextBlocks>
-                                      <previousBlocks id="124">
-                                        <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="120"/>
+                                      <previousBlocks id="117">
+                                        <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="113"/>
                                       </previousBlocks>
-                                      <previousBlocksIsLastBlockInDoBlock id="125">
+                                      <previousBlocksIsLastBlockInDoBlock id="118">
                                         <boolean>false</boolean>
                                       </previousBlocksIsLastBlockInDoBlock>
                                       <className>fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction</className>
-                                      <properties id="126">
+                                      <properties id="119">
                                         <entry>
-                                          <string>channelValue</string>
-                                          <string>0</string>
+                                          <string>commentKey</string>
+                                          <string>Générer une sortie digitale</string>
                                         </entry>
                                         <entry>
                                           <string>channelName</string>
                                           <string>DIO_HOME</string>
                                         </entry>
                                         <entry>
-                                          <string>commentKey</string>
-                                          <string>Générer une sortie digitale</string>
+                                          <string>channelValue</string>
+                                          <string>0</string>
                                         </entry>
                                       </properties>
                                       <channelName>DIO_HOME</channelName>
@@ -1290,25 +1348,25 @@ DIO_RSTR = 0</string>
                                     </fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction>
                                     <null/>
                                   </nextBlocks>
-                                  <previousBlocks id="127">
-                                    <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="118"/>
+                                  <previousBlocks id="120">
+                                    <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="111"/>
                                   </previousBlocks>
-                                  <previousBlocksIsLastBlockInDoBlock id="128">
+                                  <previousBlocksIsLastBlockInDoBlock id="121">
                                     <boolean>false</boolean>
                                   </previousBlocksIsLastBlockInDoBlock>
                                   <className>fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction</className>
-                                  <properties id="129">
+                                  <properties id="122">
                                     <entry>
-                                      <string>channelValue</string>
-                                      <string>0</string>
+                                      <string>commentKey</string>
+                                      <string>Générer une sortie digitale</string>
                                     </entry>
                                     <entry>
                                       <string>channelName</string>
                                       <string>DIO_NP</string>
                                     </entry>
                                     <entry>
-                                      <string>commentKey</string>
-                                      <string>Générer une sortie digitale</string>
+                                      <string>channelValue</string>
+                                      <string>0</string>
                                     </entry>
                                   </properties>
                                   <channelName>DIO_NP</channelName>
@@ -1316,33 +1374,33 @@ DIO_RSTR = 0</string>
                                 </fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction>
                                 <null/>
                               </nextBlocks>
-                              <previousBlocks id="130"/>
-                              <previousBlocksIsLastBlockInDoBlock id="131"/>
+                              <previousBlocks id="123"/>
+                              <previousBlocksIsLastBlockInDoBlock id="124"/>
                               <className>fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction</className>
-                              <properties id="132">
+                              <properties id="125">
                                 <entry>
-                                  <string>channelValue</string>
-                                  <string>0</string>
+                                  <string>commentKey</string>
+                                  <string>Générer une sortie digitale</string>
                                 </entry>
                                 <entry>
                                   <string>channelName</string>
                                   <string>DIO_SON</string>
                                 </entry>
                                 <entry>
-                                  <string>commentKey</string>
-                                  <string>Générer une sortie digitale</string>
+                                  <string>channelValue</string>
+                                  <string>0</string>
                                 </entry>
                               </properties>
                               <channelName>DIO_SON</channelName>
                               <channelValue>0</channelValue>
                             </fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction>
-                            <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="120"/>
-                            <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="122"/>
+                            <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="113"/>
+                            <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="115"/>
                           </blocks>
                         </finalizeBlocks>
-                        <globalLibraries id="133"/>
-                        <globalConstants id="134"/>
-                        <globalSubroutines id="135"/>
+                        <globalLibraries id="126"/>
+                        <globalConstants id="127"/>
+                        <globalSubroutines id="128"/>
                       </script>
                       <deletionDecision>true</deletionDecision>
                     </process>
@@ -1357,69 +1415,12 @@ DIO_RSTR = 0</string>
       </fr.univamu.ism.docometre.dacqsystems.charts.OscilloChartConfiguration>
     </chartsConfigurations>
   </charts>
-  <moduleBehaviourSet class="linked-hash-set" id="136">
+  <moduleBehaviourSet class="linked-hash-set" id="129">
     <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule reference="13"/>
   </moduleBehaviourSet>
-  <variables id="137">
-    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable id="138">
-      <properties id="139">
-        <entry>
-          <string>ChannelProperties.CHANNEL_NUMBER</string>
-          <string>1</string>
-        </entry>
-        <entry>
-          <string>ChannelProperties.AUTO_TRANSFER</string>
-          <string>true</string>
-        </entry>
-        <entry>
-          <string>ChannelProperties.TRANSFER_NUMBER</string>
-          <string>2</string>
-        </entry>
-        <entry>
-          <string>ADWinVariableProperties.SIZE</string>
-          <string>1</string>
-        </entry>
-        <entry>
-          <string>ChannelProperties.RECORD</string>
-          <string>true</string>
-        </entry>
-        <entry>
-          <string>ADWinVariableProperties.PROPAGATE</string>
-          <string>false</string>
-        </entry>
-        <entry>
-          <string>ChannelProperties.SAMPLE_FREQUENCY</string>
-          <string>1000.0</string>
-        </entry>
-        <entry>
-          <string>ChannelProperties.BUFFER_SIZE</string>
-          <string>1000</string>
-        </entry>
-        <entry>
-          <string>ADWinVariableProperties.TYPE</string>
-          <string>float</string>
-        </entry>
-        <entry>
-          <string>ChannelProperties.NAME</string>
-          <string>time_INP_isOne</string>
-        </entry>
-        <entry>
-          <string>ADWinVariableProperties.PARAMETER</string>
-          <string>false</string>
-        </entry>
-        <entry>
-          <string>ADWinVariableProperties.STIMULUS</string>
-          <string>false</string>
-        </entry>
-        <entry>
-          <string>ChannelProperties.TRANSFER</string>
-          <string>true</string>
-        </entry>
-      </properties>
-      <dacqConfiguration class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDACQConfiguration" reference="1"/>
-    </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable>
-    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable id="140">
-      <properties id="141">
+  <variables id="130">
+    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable id="131">
+      <properties id="132">
         <entry>
           <string>ChannelProperties.CHANNEL_NUMBER</string>
           <string>1</string>
@@ -1431,63 +1432,6 @@ DIO_RSTR = 0</string>
         <entry>
           <string>ChannelProperties.TRANSFER_NUMBER</string>
           <string>3</string>
-        </entry>
-        <entry>
-          <string>ADWinVariableProperties.SIZE</string>
-          <string>1</string>
-        </entry>
-        <entry>
-          <string>ChannelProperties.RECORD</string>
-          <string>true</string>
-        </entry>
-        <entry>
-          <string>ADWinVariableProperties.PROPAGATE</string>
-          <string>false</string>
-        </entry>
-        <entry>
-          <string>ChannelProperties.SAMPLE_FREQUENCY</string>
-          <string>1000.0</string>
-        </entry>
-        <entry>
-          <string>ChannelProperties.BUFFER_SIZE</string>
-          <string>1000</string>
-        </entry>
-        <entry>
-          <string>ADWinVariableProperties.TYPE</string>
-          <string>float</string>
-        </entry>
-        <entry>
-          <string>ChannelProperties.NAME</string>
-          <string>medianDIO_HEND</string>
-        </entry>
-        <entry>
-          <string>ADWinVariableProperties.PARAMETER</string>
-          <string>false</string>
-        </entry>
-        <entry>
-          <string>ADWinVariableProperties.STIMULUS</string>
-          <string>false</string>
-        </entry>
-        <entry>
-          <string>ChannelProperties.TRANSFER</string>
-          <string>true</string>
-        </entry>
-      </properties>
-      <dacqConfiguration class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDACQConfiguration" reference="1"/>
-    </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable>
-    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable id="142">
-      <properties id="143">
-        <entry>
-          <string>ChannelProperties.CHANNEL_NUMBER</string>
-          <string>1</string>
-        </entry>
-        <entry>
-          <string>ChannelProperties.AUTO_TRANSFER</string>
-          <string>true</string>
-        </entry>
-        <entry>
-          <string>ChannelProperties.TRANSFER_NUMBER</string>
-          <string>1</string>
         </entry>
         <entry>
           <string>ADWinVariableProperties.SIZE</string>
@@ -1532,8 +1476,8 @@ DIO_RSTR = 0</string>
       </properties>
       <dacqConfiguration class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDACQConfiguration" reference="1"/>
     </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable>
-    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable id="144">
-      <properties id="145">
+    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable id="133">
+      <properties id="134">
         <entry>
           <string>ChannelProperties.CHANNEL_NUMBER</string>
           <string>1</string>
@@ -1545,6 +1489,120 @@ DIO_RSTR = 0</string>
         <entry>
           <string>ChannelProperties.TRANSFER_NUMBER</string>
           <string>4</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.SIZE</string>
+          <string>1</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.RECORD</string>
+          <string>true</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.PROPAGATE</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+          <string>1000.0</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.BUFFER_SIZE</string>
+          <string>1000</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.TYPE</string>
+          <string>float</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.NAME</string>
+          <string>time_INP_isOne</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.PARAMETER</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.STIMULUS</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.TRANSFER</string>
+          <string>true</string>
+        </entry>
+      </properties>
+      <dacqConfiguration class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDACQConfiguration" reference="1"/>
+    </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable>
+    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable id="135">
+      <properties id="136">
+        <entry>
+          <string>ChannelProperties.CHANNEL_NUMBER</string>
+          <string>1</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.AUTO_TRANSFER</string>
+          <string>true</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.TRANSFER_NUMBER</string>
+          <string>1</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.SIZE</string>
+          <string>1</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.RECORD</string>
+          <string>true</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.PROPAGATE</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+          <string>1000.0</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.BUFFER_SIZE</string>
+          <string>1000</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.TYPE</string>
+          <string>float</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.NAME</string>
+          <string>medianDIO_HEND</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.PARAMETER</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.STIMULUS</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.TRANSFER</string>
+          <string>true</string>
+        </entry>
+      </properties>
+      <dacqConfiguration class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDACQConfiguration" reference="1"/>
+    </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable>
+    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable id="137">
+      <properties id="138">
+        <entry>
+          <string>ChannelProperties.CHANNEL_NUMBER</string>
+          <string>1</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.AUTO_TRANSFER</string>
+          <string>true</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.TRANSFER_NUMBER</string>
+          <string>2</string>
         </entry>
         <entry>
           <string>ADWinVariableProperties.SIZE</string>

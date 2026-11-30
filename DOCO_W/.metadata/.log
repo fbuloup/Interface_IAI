@@ -3156,3 +3156,2563 @@ org.eclipse.equinox.launcher.Main.run(Main.java:1492)
 
 !ENTRY DocometreApplication - 18:42:21.722 1 0 2026-11-25 18:42:21.723
 !MESSAGE createAndRunWorkbench return code : 0
+!SESSION 2026-11-27 08:52:04.717 -----------------------------------------------
+eclipse.buildId=4.35v20250228-0140 - 2025-03
+java.version=21.0.6
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=fr_FR
+Framework arguments:  -product Docometre.product -traceTrialTimings
+Command-line arguments:  -product Docometre.product -dev file:///C:/Users/buloup/Documents/ECLIPSE_WORKSPACES/DOCOMETRE/MAIN/.metadata/.plugins/org.eclipse.pde.core/Docometre.product/dev.properties -os win32 -ws win32 -arch x86_64 -consoleLog -traceTrialTimings
+
+!ENTRY DocometreApplication - 08:52:46.965 1 0 2026-11-27 08:52:46.968
+!MESSAGE Répertoire de travail : C:\Users\buloup\Documents\GIT\Interface_IAI\DOCO_W\
+
+!ENTRY ApplicationWorkbenchWindowAdvisor - 08:52:46.983 1 0 2026-11-27 08:52:46.984
+!MESSAGE Locale : fr_FR
+
+!ENTRY ApplicationWorkbenchWindowAdvisor - 08:52:46.984 1 0 2026-11-27 08:52:46.985
+!MESSAGE Preferred language : SYSTEM - Language argument (-nl) : fr - Relaunch possible : false
+
+!ENTRY ApplicationWorkbenchWindowAdvisor - 08:52:46.986 1 0 2026-11-27 08:52:46.986
+!MESSAGE Répertoire d'exécution : C:\Users\buloup\Applications\eclipse_JEE_2025_03
+
+!ENTRY org.eclipse.ui 2 2 2026-11-27 08:52:47.398
+!MESSAGE Invalid preference category path: org.eclipse.debug.ui.ConsolePreferencePage (bundle: org.eclipse.ui.console, page: org.eclipse.ui.internal.console.ansi.preferences.AnsiConsolePreferencePage)
+
+!ENTRY org.eclipse.ui 2 2 2026-11-27 08:52:47.399
+!MESSAGE Invalid preference category path: org.eclipse.ui.preferencePages.Workbench (bundle: org.eclipse.equinox.security.ui, page: org.eclipse.equinox.security.ui.category)
+
+!ENTRY GLPreloader - 08:52:48.073 1 0 2026-11-27 08:52:48.073
+!MESSAGE OpenGL v2 charts library loaded in 1308 ms
+
+!ENTRY ADWinProcess - 08:53:38.942 1 0 2026-11-27 08:53:38.943
+!MESSAGE 
+
+!ENTRY ADWinProcess - 08:53:38.943 1 0 2026-11-27 08:53:38.944
+!MESSAGE C:\Users\buloup\Applications\eclipse_JEE_2025_03>"C:\ADwin\ADbasic\ADbasicCompiler.exe" /M "C:\Users\buloup\Documents\GIT\Interface_IAI\DOCO_W\\IAI\BinSource\home.BAS" /A"C:\Users\buloup\Documents\GIT\Interface_IAI\DOCO_W\\IAI\BinSource\home" /SGII /P11  2>home.err 
+
+!ENTRY ADWinProcess - 08:53:39.104 1 0 2026-11-27 08:53:39.105
+!MESSAGE ADbasicCompiler Version 5.00.56 11.12.2024
+
+!ENTRY ADWinProcess - 08:53:39.105 1 0 2026-11-27 08:53:39.106
+!MESSAGE 0%
+
+!ENTRY ADWinProcess - 08:53:39.179 1 0 2026-11-27 08:53:39.180
+!MESSAGE 9%
+
+!ENTRY ADWinProcess - 08:53:39.234 1 0 2026-11-27 08:53:39.235
+!MESSAGE 35%
+
+!ENTRY ADWinProcess - 08:53:39.253 1 0 2026-11-27 08:53:39.254
+!MESSAGE 42%
+
+!ENTRY ADWinProcess - 08:53:39.280 1 0 2026-11-27 08:53:39.280
+!MESSAGE 45%
+
+!ENTRY ADWinProcess - 08:53:39.290 1 0 2026-11-27 08:53:39.290
+!MESSAGE 92%
+
+!ENTRY ADWinProcess - 08:53:39.347 1 0 2026-11-27 08:53:39.348
+!MESSAGE 96%
+
+!ENTRY ADWinProcess - 08:53:39.354 1 0 2026-11-27 08:53:39.355
+!MESSAGE Process compiled. Codesize: 11232 Workspacesize: 1216 Stacksize: 224 Byte 
+
+!ENTRY ADWinProcess - 08:53:39.363 1 0 2026-11-27 08:53:39.364
+!MESSAGE Version courante des librairies : 1.0.0.qualifier
+
+!ENTRY ADWinProcess - 08:53:39.364 1 0 2026-11-27 08:53:39.364
+!MESSAGE Version des librairies utilisée par la configuration d'acquisition : 1.0.0.202611250858
+
+!ENTRY Warning 2 0 2026-11-27 08:53:39.365
+!MESSAGE La version des bibliothèques utilisée dans Dacq. Conf. diffère de la dernière version de DOCoMETRe.
+Veuillez envisager de mettre à jour le chemin absolu des bibliothèques dans la configuration d'acquisition associée vers la dernière version des bibliothèques.
+Version de la librairie utilisée : 1.0.0.202611250858
+Version de DOCoMETRe : 1.0.0.qualifier
+
+!ENTRY Warning 2 0 2026-11-27 08:53:39.368
+!MESSAGE Dans le segment LOOP => IF Block sans branche "false" : "IF (time > 0.1) THEN"
+
+!ENTRY Warning 2 0 2026-11-27 08:53:39.369
+!MESSAGE Dans le segment LOOP => IF Block sans branche "false" : "IF (time_HEND_isOne > 0) THEN"
+
+!ENTRY CompileProcessAction - 08:53:39.400 1 0 2026-11-27 08:53:39.400
+!MESSAGE La compilation du processus "home" a réussi
+
+!ENTRY ADWinProcess - 08:53:42.952 1 0 2026-11-27 08:53:42.953
+!MESSAGE 
+
+!ENTRY ADWinProcess - 08:53:42.953 1 0 2026-11-27 08:53:42.953
+!MESSAGE C:\Users\buloup\Applications\eclipse_JEE_2025_03>"C:\ADwin\ADbasic\ADbasicCompiler.exe" /M "C:\Users\buloup\Documents\GIT\Interface_IAI\DOCO_W\\IAI\BinSource\move.BAS" /A"C:\Users\buloup\Documents\GIT\Interface_IAI\DOCO_W\\IAI\BinSource\move" /SGII /P11  2>move.err 
+
+!ENTRY ADWinProcess - 08:53:42.965 1 0 2026-11-27 08:53:42.965
+!MESSAGE ADbasicCompiler Version 5.00.56 11.12.2024
+
+!ENTRY ADWinProcess - 08:53:42.966 1 0 2026-11-27 08:53:42.966
+!MESSAGE 0%
+
+!ENTRY ADWinProcess - 08:53:43.006 1 0 2026-11-27 08:53:43.006
+!MESSAGE 9%
+
+!ENTRY ADWinProcess - 08:53:43.059 1 0 2026-11-27 08:53:43.060
+!MESSAGE 35%
+
+!ENTRY ADWinProcess - 08:53:43.065 1 0 2026-11-27 08:53:43.065
+!MESSAGE 42%
+
+!ENTRY ADWinProcess - 08:53:43.092 1 0 2026-11-27 08:53:43.092
+!MESSAGE 45%
+
+!ENTRY ADWinProcess - 08:53:43.102 1 0 2026-11-27 08:53:43.102
+!MESSAGE 92%
+
+!ENTRY ADWinProcess - 08:53:43.159 1 0 2026-11-27 08:53:43.160
+!MESSAGE 96%
+
+!ENTRY ADWinProcess - 08:53:43.166 1 0 2026-11-27 08:53:43.167
+!MESSAGE Process compiled. Codesize: 12000 Workspacesize: 1216 Stacksize: 224 Byte 
+
+!ENTRY ADWinProcess - 08:53:43.172 1 0 2026-11-27 08:53:43.172
+!MESSAGE Version courante des librairies : 1.0.0.qualifier
+
+!ENTRY ADWinProcess - 08:53:43.172 1 0 2026-11-27 08:53:43.172
+!MESSAGE Version des librairies utilisée par la configuration d'acquisition : 1.0.0.202611250858
+
+!ENTRY Warning 2 0 2026-11-27 08:53:43.173
+!MESSAGE La version des bibliothèques utilisée dans Dacq. Conf. diffère de la dernière version de DOCoMETRe.
+Veuillez envisager de mettre à jour le chemin absolu des bibliothèques dans la configuration d'acquisition associée vers la dernière version des bibliothèques.
+Version de la librairie utilisée : 1.0.0.202611250858
+Version de DOCoMETRe : 1.0.0.qualifier
+
+!ENTRY Warning 2 0 2026-11-27 08:53:43.175
+!MESSAGE Dans le segment LOOP => IF Block sans branche "false" : "IF (time >= 0.1) THEN"
+
+!ENTRY Warning 2 0 2026-11-27 08:53:43.176
+!MESSAGE Dans le segment LOOP => IF Block sans branche "false" : "IF (time > 0.2) THEN"
+
+!ENTRY Warning 2 0 2026-11-27 08:53:43.178
+!MESSAGE Dans le segment LOOP => IF Block sans branche "false" : "IF (time_INP_isOne > 0) THEN"
+
+!ENTRY CompileProcessAction - 08:53:43.201 1 0 2026-11-27 08:53:43.201
+!MESSAGE La compilation du processus "move" a réussi
+
+!ENTRY TrialTimings - 08:54:03.581 1 0 2026-11-27 08:54:03.581
+!MESSAGE [TIMING] first real-time loop iteration                     1,1 ms after Start_Process
+
+!ENTRY TrialTimings - 08:54:03.604 1 0 2026-11-27 08:54:03.604
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               24,8 ms after Start_Process
+
+!ENTRY Chart1DRenderer - 08:54:03.609 1 0 2026-11-27 08:54:03.609
+!MESSAGE OpenGL : NVIDIA GeForce RTX 3070/PCIe/SSE2 (NVIDIA Corporation) - 4.6 (Compat profile, arb, compat[ES2, ES3, ES31, ES32], FBO, hardware) - 4.6.0 NVIDIA 610.60 - swap interval 0
+
+!ENTRY TrialTimings - 08:54:05.186 1 0 2026-11-27 08:54:05.187
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 16,0 ms, longest interval without points added to the charts = 53,9 ms
+    charts : points added to the series    calls =     33   total =       2,7 ms   mean/call =   0,083 ms   max/call =     0,2 ms
+    charts : OpenGL rendering (one frame)  calls =     94   total =      88,1 ms   mean/call =   0,937 ms   max/call =     3,0 ms
+
+!ENTRY TrialTimings - 08:54:05.187 1 0 2026-11-27 08:54:05.188
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 08:54:05.188 1 0 2026-11-27 08:54:05.188
+!MESSAGE [TIMING] real-time loop : 1351 iterations, last = 1,0 ms, max = 3,9 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 08:54:05.189 1 0 2026-11-27 08:54:05.189
+!MESSAGE [TIMING] real-time loop parts (1351 iterations, mean iteration = 1,19 ms) :
+    Process_Status                         calls =   1351   total =     240,7 ms ( 15,0 %)   mean/call =   0,178 ms   max/call =     0,4 ms   mean/iteration =   0,18 ms
+    Get_Par_Block (data loss counters)     calls =   1351   total =     329,3 ms ( 20,5 %)   mean/call =   0,244 ms   max/call =     0,4 ms   mean/iteration =   0,24 ms
+    Fifo_Full                              calls =   1351   total =     200,1 ms ( 12,5 %)   mean/call =   0,148 ms   max/call =     0,4 ms   mean/iteration =   0,15 ms
+    GetFifo_Float                          calls =   1324   total =     730,5 ms ( 45,5 %)   mean/call =   0,552 ms   max/call =     0,8 ms   mean/iteration =   0,54 ms   samples/call = 150,5
+    addSamples (copy + file queue)         calls =  22508   total =      19,4 ms (  1,2 %)   mean/call =   0,001 ms   max/call =     1,3 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =   1353   total =      15,4 ms (  1,0 %)   mean/call =   0,011 ms   max/call =     1,4 ms   mean/iteration =   0,01 ms
+    generation                             calls =   1351   total =       3,8 ms (  0,2 %)   mean/call =   0,003 ms   max/call =     0,5 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =   1351   total =      10,7 ms (  0,7 %)   mean/call =   0,008 ms   max/call =     0,4 ms   mean/iteration =   0,01 ms
+    status line (Get_FPar + Workload)      calls =      8   total =       4,3 ms (  0,3 %)   mean/call =   0,542 ms   max/call =     1,1 ms   mean/iteration =   0,00 ms
+    other (not measured)                                    total =      49,8 ms (  3,1 %)                                                mean/iteration =   0,04 ms
+
+!ENTRY TrialTimings - 08:54:05.190 1 0 2026-11-27 08:54:05.190
+!MESSAGE [TIMING] ADwin INIT section duration : 24,158 ms (7247366 ticks)
+
+!ENTRY TrialTimings - 08:54:05.195 1 0 2026-11-27 08:54:05.195
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      7,4 ms   total =      7,4 ms
+
+!ENTRY TrialTimings - 08:54:05.197 1 0 2026-11-27 08:54:05.197
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      2,1 ms   total =      9,5 ms
+
+!ENTRY TrialTimings - 08:54:05.199 1 0 2026-11-27 08:54:05.199
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      2,1 ms   total =     11,6 ms
+
+!ENTRY TrialTimings - 08:54:05.209 1 0 2026-11-27 08:54:05.210
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =     10,5 ms   total =     22,1 ms
+
+!ENTRY TrialTimings - 08:54:05.210 1 0 2026-11-27 08:54:05.210
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,6 ms   total =     22,7 ms
+
+!ENTRY TrialTimings - 08:54:05.211 1 0 2026-11-27 08:54:05.211
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      1,1 ms   total =     23,9 ms
+
+!ENTRY TrialTimings - 08:54:16.943 1 0 2026-11-27 08:54:16.943
+!MESSAGE [TIMING] RunProcessJob started (process loaded)        step =  11731,5 ms   total =  11755,3 ms
+
+!ENTRY TrialTimings - 08:54:19.189 1 0 2026-11-27 08:54:19.189
+!MESSAGE [TIMING] Process.preExecute()                          step =   2246,1 ms   total =  14001,4 ms
+
+!ENTRY TrialTimings - 08:54:19.189 1 0 2026-11-27 08:54:19.189
+!MESSAGE [TIMING] UI thread available (syncExec wait)           step =      0,7 ms   total =  14002,1 ms
+
+!ENTRY TrialTimings - 08:54:19.192 1 0 2026-11-27 08:54:19.192
+!MESSAGE [TIMING] RealTimeChartsView.updateCharts()             step =      2,6 ms   total =  14004,6 ms
+
+!ENTRY TrialTimings - 08:54:19.194 1 0 2026-11-27 08:54:19.194
+!MESSAGE [TIMING] ADWinProcess.boot()                           step =      2,0 ms   total =  14006,6 ms
+
+!ENTRY TrialTimings - 08:54:19.200 1 0 2026-11-27 08:54:19.200
+!MESSAGE [TIMING] ADWinProcess.loadProcess()                    step =      6,1 ms   total =  14012,7 ms
+
+!ENTRY TrialTimings - 08:54:19.203 1 0 2026-11-27 08:54:19.203
+!MESSAGE [TIMING] ADWinProcess.open() (channels files)          step =      3,0 ms   total =  14015,7 ms
+
+!ENTRY TrialTimings - 08:54:19.203 1 0 2026-11-27 08:54:19.203
+!MESSAGE [TIMING] ADWinProcess.pushParametersToADWinProcess()   step =      0,4 ms   total =  14016,1 ms
+
+!ENTRY TrialTimings - 08:54:19.204 1 0 2026-11-27 08:54:19.204
+!MESSAGE [TIMING] Start_Process                                 step =      0,8 ms   total =  14016,9 ms
+
+!ENTRY TrialTimings - 08:54:19.205 1 0 2026-11-27 08:54:19.205
+!MESSAGE [TIMING] first real-time loop iteration                     0,5 ms after Start_Process
+
+!ENTRY TrialTimings - 08:54:19.229 1 0 2026-11-27 08:54:19.229
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               24,6 ms after Start_Process
+
+!ENTRY TrialTimings - 08:54:21.709 1 0 2026-11-27 08:54:21.709
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 16,0 ms, longest interval without points added to the charts = 49,2 ms
+    charts : points added to the series    calls =     53   total =       3,1 ms   mean/call =   0,058 ms   max/call =     0,2 ms
+    charts : OpenGL rendering (one frame)  calls =    151   total =     103,8 ms   mean/call =   0,687 ms   max/call =     2,1 ms
+
+!ENTRY TrialTimings - 08:54:21.710 1 0 2026-11-27 08:54:21.710
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 08:54:21.710 1 0 2026-11-27 08:54:21.711
+!MESSAGE [TIMING] real-time loop : 2192 iterations, last = 1,1 ms, max = 10,8 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 08:54:21.711 1 0 2026-11-27 08:54:21.711
+!MESSAGE [TIMING] real-time loop parts (2192 iterations, mean iteration = 1,14 ms) :
+    Process_Status                         calls =   2192   total =     378,9 ms ( 15,1 %)   mean/call =   0,173 ms   max/call =     0,5 ms   mean/iteration =   0,17 ms
+    Get_Par_Block (data loss counters)     calls =   2192   total =     531,5 ms ( 21,2 %)   mean/call =   0,242 ms   max/call =     0,5 ms   mean/iteration =   0,24 ms
+    Fifo_Full                              calls =   2192   total =     317,9 ms ( 12,7 %)   mean/call =   0,145 ms   max/call =     0,3 ms   mean/iteration =   0,15 ms
+    GetFifo_Float                          calls =   2153   total =    1172,8 ms ( 46,9 %)   mean/call =   0,545 ms   max/call =    10,1 ms   mean/iteration =   0,54 ms   samples/call = 145,1
+    addSamples (copy + file queue)         calls =  36601   total =      25,3 ms (  1,0 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =   2195   total =      12,0 ms (  0,5 %)   mean/call =   0,005 ms   max/call =     0,3 ms   mean/iteration =   0,01 ms
+    generation                             calls =   2192   total =       3,0 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =   2192   total =       8,5 ms (  0,3 %)   mean/call =   0,004 ms   max/call =     0,1 ms   mean/iteration =   0,00 ms
+    status line (Get_FPar + Workload)      calls =     13   total =       6,2 ms (  0,2 %)   mean/call =   0,475 ms   max/call =     0,6 ms   mean/iteration =   0,00 ms
+    other (not measured)                                    total =      46,0 ms (  1,8 %)                                                mean/iteration =   0,02 ms
+
+!ENTRY TrialTimings - 08:54:21.712 1 0 2026-11-27 08:54:21.712
+!MESSAGE [TIMING] ADwin INIT section duration : 23,934 ms (7180110 ticks)
+
+!ENTRY TrialTimings - 08:54:21.714 1 0 2026-11-27 08:54:21.715
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      4,5 ms   total =      4,5 ms
+
+!ENTRY TrialTimings - 08:54:21.715 1 0 2026-11-27 08:54:21.716
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      1,0 ms   total =      5,6 ms
+
+!ENTRY TrialTimings - 08:54:21.717 1 0 2026-11-27 08:54:21.717
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      1,4 ms   total =      7,0 ms
+
+!ENTRY TrialTimings - 08:54:21.726 1 0 2026-11-27 08:54:21.726
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =      9,3 ms   total =     16,3 ms
+
+!ENTRY TrialTimings - 08:54:21.727 1 0 2026-11-27 08:54:21.727
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,8 ms   total =     17,0 ms
+
+!ENTRY TrialTimings - 08:54:21.728 1 0 2026-11-27 08:54:21.728
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      1,1 ms   total =     18,2 ms
+
+!ENTRY TrialTimings - 08:54:32.239 1 0 2026-11-27 08:54:32.239
+!MESSAGE [TIMING] RunProcessJob started (process loaded)        step =  10510,5 ms   total =  10528,6 ms
+
+!ENTRY TrialTimings - 08:54:35.257 1 0 2026-11-27 08:54:35.258
+!MESSAGE [TIMING] Process.preExecute()                          step =   3019,3 ms   total =  13547,9 ms
+
+!ENTRY TrialTimings - 08:54:35.258 1 0 2026-11-27 08:54:35.258
+!MESSAGE [TIMING] UI thread available (syncExec wait)           step =      0,6 ms   total =  13548,5 ms
+
+!ENTRY TrialTimings - 08:54:35.261 1 0 2026-11-27 08:54:35.261
+!MESSAGE [TIMING] RealTimeChartsView.updateCharts()             step =      2,7 ms   total =  13551,3 ms
+
+!ENTRY TrialTimings - 08:54:35.263 1 0 2026-11-27 08:54:35.263
+!MESSAGE [TIMING] ADWinProcess.boot()                           step =      1,8 ms   total =  13553,1 ms
+
+!ENTRY TrialTimings - 08:54:35.269 1 0 2026-11-27 08:54:35.269
+!MESSAGE [TIMING] ADWinProcess.loadProcess()                    step =      5,9 ms   total =  13559,0 ms
+
+!ENTRY TrialTimings - 08:54:35.271 1 0 2026-11-27 08:54:35.271
+!MESSAGE [TIMING] ADWinProcess.open() (channels files)          step =      2,8 ms   total =  13561,8 ms
+
+!ENTRY TrialTimings - 08:54:35.272 1 0 2026-11-27 08:54:35.272
+!MESSAGE [TIMING] ADWinProcess.pushParametersToADWinProcess()   step =      0,4 ms   total =  13562,2 ms
+
+!ENTRY TrialTimings - 08:54:35.272 1 0 2026-11-27 08:54:35.273
+!MESSAGE [TIMING] Start_Process                                 step =      0,7 ms   total =  13562,9 ms
+
+!ENTRY TrialTimings - 08:54:35.273 1 0 2026-11-27 08:54:35.273
+!MESSAGE [TIMING] first real-time loop iteration                     0,5 ms after Start_Process
+
+!ENTRY TrialTimings - 08:54:35.297 1 0 2026-11-27 08:54:35.297
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               24,2 ms after Start_Process
+
+!ENTRY TrialTimings - 08:54:46.923 1 0 2026-11-27 08:54:46.923
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 16,5 ms, longest interval without points added to the charts = 49,5 ms
+    charts : points added to the series    calls =    248   total =       6,0 ms   mean/call =   0,024 ms   max/call =     0,1 ms
+    charts : OpenGL rendering (one frame)  calls =    698   total =     645,0 ms   mean/call =   0,924 ms   max/call =     2,3 ms
+
+!ENTRY TrialTimings - 08:54:46.924 1 0 2026-11-27 08:54:46.924
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 08:54:46.924 1 0 2026-11-27 08:54:46.924
+!MESSAGE [TIMING] real-time loop : 10862 iterations, last = 1,0 ms, max = 4,6 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 08:54:46.925 1 0 2026-11-27 08:54:46.925
+!MESSAGE [TIMING] real-time loop parts (10862 iterations, mean iteration = 1,07 ms) :
+    Process_Status                         calls =  10862   total =    1770,9 ms ( 15,2 %)   mean/call =   0,163 ms   max/call =     0,5 ms   mean/iteration =   0,16 ms
+    Get_Par_Block (data loss counters)     calls =  10862   total =    2548,7 ms ( 21,9 %)   mean/call =   0,235 ms   max/call =     0,6 ms   mean/iteration =   0,23 ms
+    Fifo_Full                              calls =  10862   total =    1441,4 ms ( 12,4 %)   mean/call =   0,133 ms   max/call =     0,5 ms   mean/iteration =   0,13 ms
+    GetFifo_Float                          calls =  10820   total =    5555,0 ms ( 47,7 %)   mean/call =   0,513 ms   max/call =     2,7 ms   mean/iteration =   0,51 ms   samples/call = 135,4
+    addSamples (copy + file queue)         calls = 183925   total =      83,0 ms (  0,7 %)   mean/call =   0,000 ms   max/call =     0,1 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =  10865   total =      37,7 ms (  0,3 %)   mean/call =   0,003 ms   max/call =     3,6 ms   mean/iteration =   0,00 ms
+    generation                             calls =  10862   total =      11,4 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =  10862   total =      22,9 ms (  0,2 %)   mean/call =   0,002 ms   max/call =     0,1 ms   mean/iteration =   0,00 ms
+    status line (Get_FPar + Workload)      calls =     59   total =      27,1 ms (  0,2 %)   mean/call =   0,460 ms   max/call =     0,6 ms   mean/iteration =   0,00 ms
+    other (not measured)                                    total =     149,6 ms (  1,3 %)                                                mean/iteration =   0,01 ms
+
+!ENTRY TrialTimings - 08:54:46.925 1 0 2026-11-27 08:54:46.925
+!MESSAGE [TIMING] ADwin INIT section duration : 23,929 ms (7178652 ticks)
+
+!ENTRY TrialTimings - 08:54:46.927 1 0 2026-11-27 08:54:46.928
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      3,6 ms   total =      3,6 ms
+
+!ENTRY TrialTimings - 08:54:46.928 1 0 2026-11-27 08:54:46.929
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      0,9 ms   total =      4,5 ms
+
+!ENTRY TrialTimings - 08:54:46.929 1 0 2026-11-27 08:54:46.929
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      1,0 ms   total =      5,5 ms
+
+!ENTRY TrialTimings - 08:54:46.937 1 0 2026-11-27 08:54:46.937
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =      7,2 ms   total =     12,7 ms
+
+!ENTRY TrialTimings - 08:54:46.937 1 0 2026-11-27 08:54:46.937
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,5 ms   total =     13,2 ms
+
+!ENTRY TrialTimings - 08:54:46.938 1 0 2026-11-27 08:54:46.938
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      0,6 ms   total =     13,8 ms
+
+!ENTRY DocometreApplication - 09:08:31.754 1 0 2026-11-27 09:08:31.755
+!MESSAGE createAndRunWorkbench return code : 0
+!SESSION 2026-11-27 13:26:07.147 -----------------------------------------------
+eclipse.buildId=4.35v20250228-0140 - 2025-03
+java.version=21.0.6
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=fr_FR
+Framework arguments:  -product Docometre.product -traceTrialTimings
+Command-line arguments:  -product Docometre.product -dev file:///C:/Users/buloup/Documents/ECLIPSE_WORKSPACES/DOCOMETRE/MAIN/.metadata/.plugins/org.eclipse.pde.core/Docometre.product/dev.properties -os win32 -ws win32 -arch x86_64 -consoleLog -traceTrialTimings
+
+!ENTRY DocometreApplication - 13:26:21.171 1 0 2026-11-27 13:26:21.173
+!MESSAGE Répertoire de travail : C:\Users\buloup\Documents\GIT\Interface_IAI\DOCO_W\
+
+!ENTRY ApplicationWorkbenchWindowAdvisor - 13:26:21.186 1 0 2026-11-27 13:26:21.186
+!MESSAGE Locale : fr_FR
+
+!ENTRY ApplicationWorkbenchWindowAdvisor - 13:26:21.187 1 0 2026-11-27 13:26:21.187
+!MESSAGE Preferred language : SYSTEM - Language argument (-nl) : fr - Relaunch possible : false
+
+!ENTRY ApplicationWorkbenchWindowAdvisor - 13:26:21.187 1 0 2026-11-27 13:26:21.188
+!MESSAGE Répertoire d'exécution : C:\Users\buloup\Applications\eclipse_JEE_2025_03
+
+!ENTRY org.eclipse.ui 2 2 2026-11-27 13:26:23.982
+!MESSAGE Invalid preference category path: org.eclipse.debug.ui.ConsolePreferencePage (bundle: org.eclipse.ui.console, page: org.eclipse.ui.internal.console.ansi.preferences.AnsiConsolePreferencePage)
+
+!ENTRY org.eclipse.ui 2 2 2026-11-27 13:26:23.982
+!MESSAGE Invalid preference category path: org.eclipse.ui.preferencePages.Workbench (bundle: org.eclipse.equinox.security.ui, page: org.eclipse.equinox.security.ui.category)
+
+!ENTRY GLPreloader - 13:26:24.752 1 0 2026-11-27 13:26:24.752
+!MESSAGE OpenGL v2 charts library loaded in 3820 ms
+
+!ENTRY Chart1DRenderer - 13:27:00.689 1 0 2026-11-27 13:27:00.690
+!MESSAGE OpenGL : NVIDIA GeForce RTX 3070/PCIe/SSE2 (NVIDIA Corporation) - 4.6 (Compat profile, arb, compat[ES2, ES3, ES31, ES32], FBO, hardware) - 4.6.0 NVIDIA 610.60 - swap interval 0
+
+!ENTRY TrialTimings - 13:27:01.181 1 0 2026-11-27 13:27:01.181
+!MESSAGE [TIMING] first real-time loop iteration                     0,9 ms after Start_Process
+
+!ENTRY TrialTimings - 13:27:01.204 1 0 2026-11-27 13:27:01.205
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               24,4 ms after Start_Process
+
+!ENTRY TrialTimings - 13:27:03.675 1 0 2026-11-27 13:27:03.676
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 16,8 ms, longest interval without points added to the charts = 52,9 ms
+    charts : points added to the series    calls =     52   total =       3,7 ms   mean/call =   0,071 ms   max/call =     0,1 ms
+    charts : OpenGL rendering (one frame)  calls =    151   total =     170,2 ms   mean/call =   1,127 ms   max/call =     2,9 ms
+
+!ENTRY TrialTimings - 13:27:03.676 1 0 2026-11-27 13:27:03.677
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 13:27:03.677 1 0 2026-11-27 13:27:03.678
+!MESSAGE [TIMING] real-time loop : 1829 iterations, last = 1,1 ms, max = 28,6 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 13:27:03.678 1 0 2026-11-27 13:27:03.679
+!MESSAGE [TIMING] real-time loop parts (1829 iterations, mean iteration = 1,36 ms) :
+    Process_Status                         calls =   1829   total =     399,2 ms ( 16,0 %)   mean/call =   0,218 ms   max/call =    12,4 ms   mean/iteration =   0,22 ms
+    Get_Par_Block (data loss counters)     calls =   1829   total =     512,6 ms ( 20,6 %)   mean/call =   0,280 ms   max/call =     5,5 ms   mean/iteration =   0,28 ms
+    Fifo_Full                              calls =   1829   total =     334,7 ms ( 13,4 %)   mean/call =   0,183 ms   max/call =     6,0 ms   mean/iteration =   0,18 ms
+    GetFifo_Float                          calls =   1804   total =    1125,1 ms ( 45,1 %)   mean/call =   0,624 ms   max/call =    11,0 ms   mean/iteration =   0,62 ms   samples/call = 172,5
+    addSamples (copy + file queue)         calls =  30668   total =      20,5 ms (  0,8 %)   mean/call =   0,001 ms   max/call =     1,8 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =   1831   total =      19,4 ms (  0,8 %)   mean/call =   0,011 ms   max/call =     1,7 ms   mean/iteration =   0,01 ms
+    generation                             calls =   1829   total =       4,7 ms (  0,2 %)   mean/call =   0,003 ms   max/call =     0,5 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =   1829   total =      12,3 ms (  0,5 %)   mean/call =   0,007 ms   max/call =     0,4 ms   mean/iteration =   0,01 ms
+    status line (Get_FPar + Workload)      calls =     13   total =       9,0 ms (  0,4 %)   mean/call =   0,693 ms   max/call =     3,0 ms   mean/iteration =   0,00 ms
+    other (not measured)                                    total =      55,2 ms (  2,2 %)                                                mean/iteration =   0,03 ms
+
+!ENTRY TrialTimings - 13:27:03.680 1 0 2026-11-27 13:27:03.680
+!MESSAGE [TIMING] ADwin INIT section duration : 23,495 ms (7048631 ticks)
+
+!ENTRY TrialTimings - 13:27:03.683 1 0 2026-11-27 13:27:03.683
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      6,7 ms   total =      6,7 ms
+
+!ENTRY TrialTimings - 13:27:03.684 1 0 2026-11-27 13:27:03.685
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      1,6 ms   total =      8,3 ms
+
+!ENTRY TrialTimings - 13:27:03.686 1 0 2026-11-27 13:27:03.686
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      1,4 ms   total =      9,6 ms
+
+!ENTRY TrialTimings - 13:27:03.696 1 0 2026-11-27 13:27:03.696
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =     10,4 ms   total =     20,0 ms
+
+!ENTRY TrialTimings - 13:27:03.697 1 0 2026-11-27 13:27:03.697
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,7 ms   total =     20,7 ms
+
+!ENTRY TrialTimings - 13:27:03.699 1 0 2026-11-27 13:27:03.699
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      1,8 ms   total =     22,5 ms
+
+!ENTRY TrialTimings - 13:27:10.548 1 0 2026-11-27 13:27:10.548
+!MESSAGE [TIMING] RunProcessJob started (process loaded)        step =   6848,6 ms   total =   6871,1 ms
+
+!ENTRY TrialTimings - 13:27:11.801 1 0 2026-11-27 13:27:11.802
+!MESSAGE [TIMING] Process.preExecute()                          step =   1254,2 ms   total =   8125,2 ms
+
+!ENTRY TrialTimings - 13:27:11.802 1 0 2026-11-27 13:27:11.803
+!MESSAGE [TIMING] UI thread available (syncExec wait)           step =      0,9 ms   total =   8126,2 ms
+
+!ENTRY TrialTimings - 13:27:11.805 1 0 2026-11-27 13:27:11.806
+!MESSAGE [TIMING] RealTimeChartsView.updateCharts()             step =      3,1 ms   total =   8129,3 ms
+
+!ENTRY TrialTimings - 13:27:11.807 1 0 2026-11-27 13:27:11.808
+!MESSAGE [TIMING] ADWinProcess.boot()                           step =      2,0 ms   total =   8131,3 ms
+
+!ENTRY TrialTimings - 13:27:11.820 1 0 2026-11-27 13:27:11.821
+!MESSAGE [TIMING] ADWinProcess.loadProcess()                    step =     12,7 ms   total =   8144,0 ms
+
+!ENTRY TrialTimings - 13:27:11.824 1 0 2026-11-27 13:27:11.824
+!MESSAGE [TIMING] ADWinProcess.open() (channels files)          step =      3,8 ms   total =   8147,7 ms
+
+!ENTRY TrialTimings - 13:27:11.824 1 0 2026-11-27 13:27:11.825
+!MESSAGE [TIMING] ADWinProcess.pushParametersToADWinProcess()   step =      0,5 ms   total =   8148,3 ms
+
+!ENTRY TrialTimings - 13:27:11.825 1 0 2026-11-27 13:27:11.826
+!MESSAGE [TIMING] Start_Process                                 step =      1,0 ms   total =   8149,2 ms
+
+!ENTRY TrialTimings - 13:27:11.826 1 0 2026-11-27 13:27:11.827
+!MESSAGE [TIMING] first real-time loop iteration                     0,6 ms after Start_Process
+
+!ENTRY TrialTimings - 13:27:11.851 1 0 2026-11-27 13:27:11.851
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               24,6 ms after Start_Process
+
+!ENTRY TrialTimings - 13:27:23.453 1 0 2026-11-27 13:27:23.453
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 17,0 ms, longest interval without points added to the charts = 68,0 ms
+    charts : points added to the series    calls =    245   total =       6,4 ms   mean/call =   0,026 ms   max/call =     0,1 ms
+    charts : OpenGL rendering (one frame)  calls =    697   total =     852,7 ms   mean/call =   1,223 ms   max/call =     3,2 ms
+
+!ENTRY TrialTimings - 13:27:23.454 1 0 2026-11-27 13:27:23.454
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 13:27:23.454 1 0 2026-11-27 13:27:23.455
+!MESSAGE [TIMING] real-time loop : 9158 iterations, last = 0,7 ms, max = 33,3 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 13:27:23.455 1 0 2026-11-27 13:27:23.455
+!MESSAGE [TIMING] real-time loop parts (9158 iterations, mean iteration = 1,27 ms) :
+    Process_Status                         calls =   9158   total =    1788,5 ms ( 15,4 %)   mean/call =   0,195 ms   max/call =    11,6 ms   mean/iteration =   0,20 ms
+    Get_Par_Block (data loss counters)     calls =   9158   total =    2430,7 ms ( 20,9 %)   mean/call =   0,265 ms   max/call =     9,6 ms   mean/iteration =   0,27 ms
+    Fifo_Full                              calls =   9158   total =    1543,3 ms ( 13,3 %)   mean/call =   0,169 ms   max/call =    12,6 ms   mean/iteration =   0,17 ms
+    GetFifo_Float                          calls =   9119   total =    5516,1 ms ( 47,5 %)   mean/call =   0,605 ms   max/call =    16,7 ms   mean/iteration =   0,60 ms   samples/call = 160,3
+    addSamples (copy + file queue)         calls = 155023   total =      68,8 ms (  0,6 %)   mean/call =   0,000 ms   max/call =     1,5 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =   9161   total =      33,5 ms (  0,3 %)   mean/call =   0,004 ms   max/call =     0,3 ms   mean/iteration =   0,00 ms
+    generation                             calls =   9158   total =      10,5 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =   9158   total =      22,3 ms (  0,2 %)   mean/call =   0,002 ms   max/call =     0,1 ms   mean/iteration =   0,00 ms
+    status line (Get_FPar + Workload)      calls =     58   total =      82,0 ms (  0,7 %)   mean/call =   1,413 ms   max/call =    14,9 ms   mean/iteration =   0,01 ms
+    other (not measured)                                    total =     127,6 ms (  1,1 %)                                                mean/iteration =   0,01 ms
+
+!ENTRY TrialTimings - 13:27:23.456 1 0 2026-11-27 13:27:23.456
+!MESSAGE [TIMING] ADwin INIT section duration : 24,316 ms (7294882 ticks)
+
+!ENTRY TrialTimings - 13:27:23.458 1 0 2026-11-27 13:27:23.458
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      4,0 ms   total =      4,0 ms
+
+!ENTRY TrialTimings - 13:27:23.458 1 0 2026-11-27 13:27:23.459
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      0,8 ms   total =      4,8 ms
+
+!ENTRY TrialTimings - 13:27:23.459 1 0 2026-11-27 13:27:23.459
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      0,8 ms   total =      5,6 ms
+
+!ENTRY TrialTimings - 13:27:23.468 1 0 2026-11-27 13:27:23.468
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =      8,6 ms   total =     14,2 ms
+
+!ENTRY TrialTimings - 13:27:23.468 1 0 2026-11-27 13:27:23.469
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,5 ms   total =     14,7 ms
+
+!ENTRY TrialTimings - 13:27:23.469 1 0 2026-11-27 13:27:23.469
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      0,6 ms   total =     15,2 ms
+
+!ENTRY TrialTimings - 13:43:44.484 1 0 2026-11-27 13:43:44.484
+!MESSAGE [TIMING] RunProcessJob started (process loaded)        step = 981014,8 ms   total = 981030,1 ms
+
+!ENTRY TrialTimings - 13:43:48.744 1 0 2026-11-27 13:43:48.745
+!MESSAGE [TIMING] Process.preExecute()                          step =   4260,7 ms   total = 985290,8 ms
+
+!ENTRY TrialTimings - 13:43:48.745 1 0 2026-11-27 13:43:48.745
+!MESSAGE [TIMING] UI thread available (syncExec wait)           step =      0,7 ms   total = 985291,5 ms
+
+!ENTRY TrialTimings - 13:43:48.748 1 0 2026-11-27 13:43:48.748
+!MESSAGE [TIMING] RealTimeChartsView.updateCharts()             step =      3,0 ms   total = 985294,5 ms
+
+!ENTRY TrialTimings - 13:43:48.755 1 0 2026-11-27 13:43:48.756
+!MESSAGE [TIMING] ADWinProcess.boot()                           step =      7,3 ms   total = 985301,8 ms
+
+!ENTRY TrialTimings - 13:43:48.762 1 0 2026-11-27 13:43:48.762
+!MESSAGE [TIMING] ADWinProcess.loadProcess()                    step =      6,4 ms   total = 985308,2 ms
+
+!ENTRY TrialTimings - 13:43:48.765 1 0 2026-11-27 13:43:48.766
+!MESSAGE [TIMING] ADWinProcess.open() (channels files)          step =      3,3 ms   total = 985311,5 ms
+
+!ENTRY TrialTimings - 13:43:48.766 1 0 2026-11-27 13:43:48.766
+!MESSAGE [TIMING] ADWinProcess.pushParametersToADWinProcess()   step =      0,6 ms   total = 985312,1 ms
+
+!ENTRY TrialTimings - 13:43:48.767 1 0 2026-11-27 13:43:48.767
+!MESSAGE [TIMING] Start_Process                                 step =      1,0 ms   total = 985313,1 ms
+
+!ENTRY TrialTimings - 13:43:48.768 1 0 2026-11-27 13:43:48.768
+!MESSAGE [TIMING] first real-time loop iteration                     0,4 ms after Start_Process
+
+!ENTRY TrialTimings - 13:43:48.791 1 0 2026-11-27 13:43:48.791
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               23,7 ms after Start_Process
+
+!ENTRY TrialTimings - 13:43:51.265 1 0 2026-11-27 13:43:51.265
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 15,0 ms, longest interval without points added to the charts = 63,9 ms
+    charts : points added to the series    calls =     52   total =       0,9 ms   mean/call =   0,018 ms   max/call =     0,0 ms
+    charts : OpenGL rendering (one frame)  calls =    150   total =     142,0 ms   mean/call =   0,947 ms   max/call =     1,9 ms
+
+!ENTRY TrialTimings - 13:43:51.265 1 0 2026-11-27 13:43:51.266
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 13:43:51.266 1 0 2026-11-27 13:43:51.266
+!MESSAGE [TIMING] real-time loop : 1829 iterations, last = 5,0 ms, max = 17,2 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 13:43:51.266 1 0 2026-11-27 13:43:51.266
+!MESSAGE [TIMING] real-time loop parts (1829 iterations, mean iteration = 1,36 ms) :
+    Process_Status                         calls =   1829   total =     399,0 ms ( 16,0 %)   mean/call =   0,218 ms   max/call =     3,9 ms   mean/iteration =   0,22 ms
+    Get_Par_Block (data loss counters)     calls =   1829   total =     535,7 ms ( 21,5 %)   mean/call =   0,293 ms   max/call =     7,0 ms   mean/iteration =   0,29 ms
+    Fifo_Full                              calls =   1829   total =     362,8 ms ( 14,5 %)   mean/call =   0,198 ms   max/call =     3,5 ms   mean/iteration =   0,20 ms
+    GetFifo_Float                          calls =   1789   total =    1132,0 ms ( 45,3 %)   mean/call =   0,633 ms   max/call =    10,9 ms   mean/iteration =   0,62 ms   samples/call = 173,8
+    addSamples (copy + file queue)         calls =  30413   total =      12,8 ms (  0,5 %)   mean/call =   0,000 ms   max/call =     0,0 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =   1832   total =       7,7 ms (  0,3 %)   mean/call =   0,004 ms   max/call =     0,3 ms   mean/iteration =   0,00 ms
+    generation                             calls =   1829   total =       1,7 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =   1829   total =       4,4 ms (  0,2 %)   mean/call =   0,002 ms   max/call =     0,1 ms   mean/iteration =   0,00 ms
+    status line (Get_FPar + Workload)      calls =     13   total =      13,9 ms (  0,6 %)   mean/call =   1,072 ms   max/call =     3,0 ms   mean/iteration =   0,01 ms
+    other (not measured)                                    total =      26,6 ms (  1,1 %)                                                mean/iteration =   0,01 ms
+
+!ENTRY TrialTimings - 13:43:51.268 1 0 2026-11-27 13:43:51.268
+!MESSAGE [TIMING] ADwin INIT section duration : 23,485 ms (7045410 ticks)
+
+!ENTRY TrialTimings - 13:43:51.270 1 0 2026-11-27 13:43:51.271
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      4,9 ms   total =      4,9 ms
+
+!ENTRY TrialTimings - 13:43:51.271 1 0 2026-11-27 13:43:51.271
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      0,8 ms   total =      5,7 ms
+
+!ENTRY TrialTimings - 13:43:51.273 1 0 2026-11-27 13:43:51.274
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      2,2 ms   total =      8,0 ms
+
+!ENTRY TrialTimings - 13:43:51.281 1 0 2026-11-27 13:43:51.281
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =      7,4 ms   total =     15,3 ms
+
+!ENTRY TrialTimings - 13:43:51.281 1 0 2026-11-27 13:43:51.282
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,6 ms   total =     15,9 ms
+
+!ENTRY TrialTimings - 13:43:51.282 1 0 2026-11-27 13:43:51.282
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      0,6 ms   total =     16,5 ms
+
+!ENTRY TrialTimings - 13:45:39.291 1 0 2026-11-27 13:45:39.291
+!MESSAGE [TIMING] RunProcessJob started (process loaded)        step = 108008,6 ms   total = 108025,1 ms
+
+!ENTRY TrialTimings - 13:45:40.461 1 0 2026-11-27 13:45:40.461
+!MESSAGE [TIMING] Process.preExecute()                          step =   1170,2 ms   total = 109195,3 ms
+
+!ENTRY TrialTimings - 13:45:40.462 1 0 2026-11-27 13:45:40.462
+!MESSAGE [TIMING] UI thread available (syncExec wait)           step =      0,6 ms   total = 109195,9 ms
+
+!ENTRY TrialTimings - 13:45:40.464 1 0 2026-11-27 13:45:40.464
+!MESSAGE [TIMING] RealTimeChartsView.updateCharts()             step =      2,4 ms   total = 109198,3 ms
+
+!ENTRY TrialTimings - 13:45:40.466 1 0 2026-11-27 13:45:40.466
+!MESSAGE [TIMING] ADWinProcess.boot()                           step =      1,9 ms   total = 109200,2 ms
+
+!ENTRY TrialTimings - 13:45:40.472 1 0 2026-11-27 13:45:40.472
+!MESSAGE [TIMING] ADWinProcess.loadProcess()                    step =      6,1 ms   total = 109206,2 ms
+
+!ENTRY TrialTimings - 13:45:40.475 1 0 2026-11-27 13:45:40.475
+!MESSAGE [TIMING] ADWinProcess.open() (channels files)          step =      2,9 ms   total = 109209,1 ms
+
+!ENTRY TrialTimings - 13:45:40.475 1 0 2026-11-27 13:45:40.476
+!MESSAGE [TIMING] ADWinProcess.pushParametersToADWinProcess()   step =      0,4 ms   total = 109209,5 ms
+
+!ENTRY TrialTimings - 13:45:40.476 1 0 2026-11-27 13:45:40.476
+!MESSAGE [TIMING] Start_Process                                 step =      0,8 ms   total = 109210,3 ms
+
+!ENTRY TrialTimings - 13:45:40.477 1 0 2026-11-27 13:45:40.478
+!MESSAGE [TIMING] first real-time loop iteration                     0,6 ms after Start_Process
+
+!ENTRY TrialTimings - 13:45:40.501 1 0 2026-11-27 13:45:40.501
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               24,1 ms after Start_Process
+
+!ENTRY TrialTimings - 13:45:52.111 1 0 2026-11-27 13:45:52.112
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 15,5 ms, longest interval without points added to the charts = 53,0 ms
+    charts : points added to the series    calls =    247   total =       6,4 ms   mean/call =   0,026 ms   max/call =     1,8 ms
+    charts : OpenGL rendering (one frame)  calls =    697   total =     834,4 ms   mean/call =   1,197 ms   max/call =     2,4 ms
+
+!ENTRY TrialTimings - 13:45:52.112 1 0 2026-11-27 13:45:52.113
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 13:45:52.113 1 0 2026-11-27 13:45:52.113
+!MESSAGE [TIMING] real-time loop : 10583 iterations, last = 1,0 ms, max = 2,9 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 13:45:52.114 1 0 2026-11-27 13:45:52.114
+!MESSAGE [TIMING] real-time loop parts (10583 iterations, mean iteration = 1,10 ms) :
+    Process_Status                         calls =  10583   total =    1828,7 ms ( 15,7 %)   mean/call =   0,173 ms   max/call =     1,1 ms   mean/iteration =   0,17 ms
+    Get_Par_Block (data loss counters)     calls =  10583   total =    2500,8 ms ( 21,5 %)   mean/call =   0,236 ms   max/call =     1,5 ms   mean/iteration =   0,24 ms
+    Fifo_Full                              calls =  10583   total =    1485,1 ms ( 12,8 %)   mean/call =   0,140 ms   max/call =     1,1 ms   mean/iteration =   0,14 ms
+    GetFifo_Float                          calls =  10544   total =    5520,1 ms ( 47,5 %)   mean/call =   0,524 ms   max/call =     1,2 ms   mean/iteration =   0,52 ms   samples/call = 138,7
+    addSamples (copy + file queue)         calls = 179248   total =      79,9 ms (  0,7 %)   mean/call =   0,000 ms   max/call =     0,1 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =  10586   total =      29,0 ms (  0,2 %)   mean/call =   0,003 ms   max/call =     0,3 ms   mean/iteration =   0,00 ms
+    generation                             calls =  10583   total =       9,5 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =  10583   total =      17,8 ms (  0,2 %)   mean/call =   0,002 ms   max/call =     1,8 ms   mean/iteration =   0,00 ms
+    status line (Get_FPar + Workload)      calls =     59   total =      28,0 ms (  0,2 %)   mean/call =   0,475 ms   max/call =     0,6 ms   mean/iteration =   0,00 ms
+    other (not measured)                                    total =     134,5 ms (  1,2 %)                                                mean/iteration =   0,01 ms
+
+!ENTRY TrialTimings - 13:45:52.114 1 0 2026-11-27 13:45:52.115
+!MESSAGE [TIMING] ADwin INIT section duration : 24,144 ms (7243298 ticks)
+
+!ENTRY TrialTimings - 13:45:52.117 1 0 2026-11-27 13:45:52.117
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      4,5 ms   total =      4,5 ms
+
+!ENTRY TrialTimings - 13:45:52.118 1 0 2026-11-27 13:45:52.118
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      0,7 ms   total =      5,2 ms
+
+!ENTRY TrialTimings - 13:45:52.118 1 0 2026-11-27 13:45:52.118
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      0,4 ms   total =      5,6 ms
+
+!ENTRY TrialTimings - 13:45:52.126 1 0 2026-11-27 13:45:52.126
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =      7,9 ms   total =     13,6 ms
+
+!ENTRY TrialTimings - 13:45:52.127 1 0 2026-11-27 13:45:52.127
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,7 ms   total =     14,2 ms
+
+!ENTRY TrialTimings - 13:45:52.127 1 0 2026-11-27 13:45:52.128
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      0,8 ms   total =     15,0 ms
+
+!ENTRY TrialTimings - 13:45:59.476 1 0 2026-11-27 13:45:59.477
+!MESSAGE [TIMING] RunProcessJob started (process loaded)        step =   7348,3 ms   total =   7363,4 ms
+
+!ENTRY TrialTimings - 13:46:01.128 1 0 2026-11-27 13:46:01.128
+!MESSAGE [TIMING] Process.preExecute()                          step =   1651,7 ms   total =   9015,0 ms
+
+!ENTRY TrialTimings - 13:46:01.128 1 0 2026-11-27 13:46:01.129
+!MESSAGE [TIMING] UI thread available (syncExec wait)           step =      0,6 ms   total =   9015,6 ms
+
+!ENTRY TrialTimings - 13:46:01.131 1 0 2026-11-27 13:46:01.131
+!MESSAGE [TIMING] RealTimeChartsView.updateCharts()             step =      2,5 ms   total =   9018,1 ms
+
+!ENTRY TrialTimings - 13:46:01.133 1 0 2026-11-27 13:46:01.133
+!MESSAGE [TIMING] ADWinProcess.boot()                           step =      1,9 ms   total =   9020,0 ms
+
+!ENTRY TrialTimings - 13:46:01.139 1 0 2026-11-27 13:46:01.140
+!MESSAGE [TIMING] ADWinProcess.loadProcess()                    step =      6,5 ms   total =   9026,4 ms
+
+!ENTRY TrialTimings - 13:46:01.142 1 0 2026-11-27 13:46:01.143
+!MESSAGE [TIMING] ADWinProcess.open() (channels files)          step =      3,0 ms   total =   9029,4 ms
+
+!ENTRY TrialTimings - 13:46:01.143 1 0 2026-11-27 13:46:01.143
+!MESSAGE [TIMING] ADWinProcess.pushParametersToADWinProcess()   step =      0,4 ms   total =   9029,8 ms
+
+!ENTRY TrialTimings - 13:46:01.144 1 0 2026-11-27 13:46:01.144
+!MESSAGE [TIMING] Start_Process                                 step =      0,8 ms   total =   9030,7 ms
+
+!ENTRY TrialTimings - 13:46:01.144 1 0 2026-11-27 13:46:01.144
+!MESSAGE [TIMING] first real-time loop iteration                     0,3 ms after Start_Process
+
+!ENTRY TrialTimings - 13:46:01.168 1 0 2026-11-27 13:46:01.169
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               24,4 ms after Start_Process
+
+!ENTRY TrialTimings - 13:46:03.641 1 0 2026-11-27 13:46:03.641
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 16,0 ms, longest interval without points added to the charts = 50,8 ms
+    charts : points added to the series    calls =     52   total =       1,0 ms   mean/call =   0,018 ms   max/call =     0,0 ms
+    charts : OpenGL rendering (one frame)  calls =    150   total =     114,5 ms   mean/call =   0,763 ms   max/call =     1,5 ms
+
+!ENTRY TrialTimings - 13:46:03.642 1 0 2026-11-27 13:46:03.642
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 13:46:03.642 1 0 2026-11-27 13:46:03.643
+!MESSAGE [TIMING] real-time loop : 2259 iterations, last = 0,5 ms, max = 16,8 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 13:46:03.643 1 0 2026-11-27 13:46:03.643
+!MESSAGE [TIMING] real-time loop parts (2259 iterations, mean iteration = 1,11 ms) :
+    Process_Status                         calls =   2259   total =     383,0 ms ( 15,3 %)   mean/call =   0,170 ms   max/call =     4,3 ms   mean/iteration =   0,17 ms
+    Get_Par_Block (data loss counters)     calls =   2259   total =     546,7 ms ( 21,9 %)   mean/call =   0,242 ms   max/call =     4,3 ms   mean/iteration =   0,24 ms
+    Fifo_Full                              calls =   2259   total =     319,6 ms ( 12,8 %)   mean/call =   0,141 ms   max/call =     3,0 ms   mean/iteration =   0,14 ms
+    GetFifo_Float                          calls =   2215   total =    1182,3 ms ( 47,3 %)   mean/call =   0,534 ms   max/call =     5,1 ms   mean/iteration =   0,52 ms   samples/call = 140,7
+    addSamples (copy + file queue)         calls =  37655   total =      15,8 ms (  0,6 %)   mean/call =   0,000 ms   max/call =     0,0 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =   2262   total =       6,3 ms (  0,3 %)   mean/call =   0,003 ms   max/call =     0,2 ms   mean/iteration =   0,00 ms
+    generation                             calls =   2259   total =       1,9 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =   2259   total =       3,3 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    status line (Get_FPar + Workload)      calls =     13   total =       7,7 ms (  0,3 %)   mean/call =   0,596 ms   max/call =     2,1 ms   mean/iteration =   0,00 ms
+    other (not measured)                                    total =      30,5 ms (  1,2 %)                                                mean/iteration =   0,01 ms
+
+!ENTRY TrialTimings - 13:46:03.644 1 0 2026-11-27 13:46:03.644
+!MESSAGE [TIMING] ADwin INIT section duration : 23,953 ms (7185855 ticks)
+
+!ENTRY TrialTimings - 13:46:03.646 1 0 2026-11-27 13:46:03.646
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      4,2 ms   total =      4,2 ms
+
+!ENTRY TrialTimings - 13:46:03.647 1 0 2026-11-27 13:46:03.647
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      0,7 ms   total =      4,9 ms
+
+!ENTRY TrialTimings - 13:46:03.647 1 0 2026-11-27 13:46:03.647
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      0,4 ms   total =      5,3 ms
+
+!ENTRY TrialTimings - 13:46:03.655 1 0 2026-11-27 13:46:03.655
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =      7,4 ms   total =     12,7 ms
+
+!ENTRY TrialTimings - 13:46:03.655 1 0 2026-11-27 13:46:03.655
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,4 ms   total =     13,1 ms
+
+!ENTRY TrialTimings - 13:46:03.656 1 0 2026-11-27 13:46:03.656
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      0,6 ms   total =     13,7 ms
+
+!ENTRY TrialTimings - 13:47:15.747 1 0 2026-11-27 13:47:15.747
+!MESSAGE [TIMING] RunProcessJob started (process loaded)        step =  72091,2 ms   total =  72104,9 ms
+
+!ENTRY TrialTimings - 13:47:17.100 1 0 2026-11-27 13:47:17.100
+!MESSAGE [TIMING] Process.preExecute()                          step =   1353,2 ms   total =  73458,2 ms
+
+!ENTRY TrialTimings - 13:47:17.101 1 0 2026-11-27 13:47:17.101
+!MESSAGE [TIMING] UI thread available (syncExec wait)           step =      0,5 ms   total =  73458,7 ms
+
+!ENTRY TrialTimings - 13:47:17.103 1 0 2026-11-27 13:47:17.103
+!MESSAGE [TIMING] RealTimeChartsView.updateCharts()             step =      2,3 ms   total =  73461,0 ms
+
+!ENTRY TrialTimings - 13:47:17.105 1 0 2026-11-27 13:47:17.105
+!MESSAGE [TIMING] ADWinProcess.boot()                           step =      1,8 ms   total =  73462,8 ms
+
+!ENTRY TrialTimings - 13:47:17.112 1 0 2026-11-27 13:47:17.112
+!MESSAGE [TIMING] ADWinProcess.loadProcess()                    step =      6,8 ms   total =  73469,6 ms
+
+!ENTRY TrialTimings - 13:47:17.115 1 0 2026-11-27 13:47:17.115
+!MESSAGE [TIMING] ADWinProcess.open() (channels files)          step =      3,0 ms   total =  73472,5 ms
+
+!ENTRY TrialTimings - 13:47:17.115 1 0 2026-11-27 13:47:17.115
+!MESSAGE [TIMING] ADWinProcess.pushParametersToADWinProcess()   step =      0,4 ms   total =  73473,0 ms
+
+!ENTRY TrialTimings - 13:47:17.116 1 0 2026-11-27 13:47:17.116
+!MESSAGE [TIMING] Start_Process                                 step =      0,8 ms   total =  73473,8 ms
+
+!ENTRY TrialTimings - 13:47:17.116 1 0 2026-11-27 13:47:17.117
+!MESSAGE [TIMING] first real-time loop iteration                     0,4 ms after Start_Process
+
+!ENTRY TrialTimings - 13:47:17.140 1 0 2026-11-27 13:47:17.140
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               23,8 ms after Start_Process
+
+!ENTRY TrialTimings - 13:47:28.745 1 0 2026-11-27 13:47:28.745
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 16,2 ms, longest interval without points added to the charts = 49,9 ms
+    charts : points added to the series    calls =    247   total =       4,3 ms   mean/call =   0,017 ms   max/call =     0,1 ms
+    charts : OpenGL rendering (one frame)  calls =    696   total =     790,2 ms   mean/call =   1,135 ms   max/call =     1,7 ms
+
+!ENTRY TrialTimings - 13:47:28.746 1 0 2026-11-27 13:47:28.746
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 13:47:28.746 1 0 2026-11-27 13:47:28.746
+!MESSAGE [TIMING] real-time loop : 10582 iterations, last = 1,0 ms, max = 4,0 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 13:47:28.747 1 0 2026-11-27 13:47:28.747
+!MESSAGE [TIMING] real-time loop parts (10582 iterations, mean iteration = 1,10 ms) :
+    Process_Status                         calls =  10582   total =    1828,8 ms ( 15,7 %)   mean/call =   0,173 ms   max/call =     1,2 ms   mean/iteration =   0,17 ms
+    Get_Par_Block (data loss counters)     calls =  10582   total =    2501,4 ms ( 21,5 %)   mean/call =   0,236 ms   max/call =     1,7 ms   mean/iteration =   0,24 ms
+    Fifo_Full                              calls =  10582   total =    1478,4 ms ( 12,7 %)   mean/call =   0,140 ms   max/call =     2,1 ms   mean/iteration =   0,14 ms
+    GetFifo_Float                          calls =  10544   total =    5519,6 ms ( 47,5 %)   mean/call =   0,523 ms   max/call =     3,4 ms   mean/iteration =   0,52 ms   samples/call = 138,7
+    addSamples (copy + file queue)         calls = 179233   total =      82,2 ms (  0,7 %)   mean/call =   0,000 ms   max/call =     0,1 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =  10585   total =      28,3 ms (  0,2 %)   mean/call =   0,003 ms   max/call =     0,3 ms   mean/iteration =   0,00 ms
+    generation                             calls =  10582   total =       9,4 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =  10582   total =      16,2 ms (  0,1 %)   mean/call =   0,002 ms   max/call =     0,1 ms   mean/iteration =   0,00 ms
+    status line (Get_FPar + Workload)      calls =     58   total =      27,5 ms (  0,2 %)   mean/call =   0,475 ms   max/call =     0,6 ms   mean/iteration =   0,00 ms
+    other (not measured)                                    total =     135,1 ms (  1,2 %)                                                mean/iteration =   0,01 ms
+
+!ENTRY TrialTimings - 13:47:28.747 1 0 2026-11-27 13:47:28.748
+!MESSAGE [TIMING] ADwin INIT section duration : 23,512 ms (7053468 ticks)
+
+!ENTRY TrialTimings - 13:47:28.750 1 0 2026-11-27 13:47:28.750
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      4,2 ms   total =      4,2 ms
+
+!ENTRY TrialTimings - 13:47:28.751 1 0 2026-11-27 13:47:28.751
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      0,7 ms   total =      4,9 ms
+
+!ENTRY TrialTimings - 13:47:28.751 1 0 2026-11-27 13:47:28.752
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      0,9 ms   total =      5,8 ms
+
+!ENTRY TrialTimings - 13:47:28.759 1 0 2026-11-27 13:47:28.759
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =      7,4 ms   total =     13,2 ms
+
+!ENTRY TrialTimings - 13:47:28.759 1 0 2026-11-27 13:47:28.760
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,5 ms   total =     13,7 ms
+
+!ENTRY TrialTimings - 13:47:28.760 1 0 2026-11-27 13:47:28.760
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      0,6 ms   total =     14,3 ms
+
+!ENTRY TrialTimings - 14:39:41.092 1 0 2026-11-27 14:39:41.092
+!MESSAGE [TIMING] RunProcessJob started (process loaded)        step = 3132332,2 ms   total = 3132346,5 ms
+
+!ENTRY TrialTimings - 14:39:43.079 1 0 2026-11-27 14:39:43.079
+!MESSAGE [TIMING] Process.preExecute()                          step =   1986,3 ms   total = 3134332,8 ms
+
+!ENTRY TrialTimings - 14:39:43.079 1 0 2026-11-27 14:39:43.079
+!MESSAGE [TIMING] UI thread available (syncExec wait)           step =      0,5 ms   total = 3134333,3 ms
+
+!ENTRY TrialTimings - 14:39:43.082 1 0 2026-11-27 14:39:43.082
+!MESSAGE [TIMING] RealTimeChartsView.updateCharts()             step =      2,5 ms   total = 3134335,8 ms
+
+!ENTRY TrialTimings - 14:39:43.583 1 0 2026-11-27 14:39:43.584
+!MESSAGE [TIMING] ADWinProcess.boot()                           step =    501,9 ms   total = 3134837,7 ms
+
+!ENTRY TrialTimings - 14:39:43.593 1 0 2026-11-27 14:39:43.593
+!MESSAGE [TIMING] ADWinProcess.loadProcess()                    step =      9,9 ms   total = 3134847,5 ms
+
+!ENTRY TrialTimings - 14:39:43.597 1 0 2026-11-27 14:39:43.597
+!MESSAGE [TIMING] ADWinProcess.open() (channels files)          step =      4,4 ms   total = 3134851,9 ms
+
+!ENTRY TrialTimings - 14:39:43.597 1 0 2026-11-27 14:39:43.597
+!MESSAGE [TIMING] ADWinProcess.pushParametersToADWinProcess()   step =      0,4 ms   total = 3134852,3 ms
+
+!ENTRY TrialTimings - 14:39:43.598 1 0 2026-11-27 14:39:43.598
+!MESSAGE [TIMING] Start_Process                                 step =      0,9 ms   total = 3134853,2 ms
+
+!ENTRY TrialTimings - 14:39:43.599 1 0 2026-11-27 14:39:43.599
+!MESSAGE [TIMING] first real-time loop iteration                     0,3 ms after Start_Process
+
+!ENTRY TrialTimings - 14:39:43.624 1 0 2026-11-27 14:39:43.624
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               25,0 ms after Start_Process
+
+!ENTRY TrialTimings - 14:39:46.088 1 0 2026-11-27 14:39:46.088
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 16,6 ms, longest interval without points added to the charts = 62,0 ms
+    charts : points added to the series    calls =     52   total =       0,9 ms   mean/call =   0,016 ms   max/call =     0,0 ms
+    charts : OpenGL rendering (one frame)  calls =    149   total =     113,7 ms   mean/call =   0,763 ms   max/call =     1,6 ms
+
+!ENTRY TrialTimings - 14:39:46.088 1 0 2026-11-27 14:39:46.089
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 14:39:46.089 1 0 2026-11-27 14:39:46.089
+!MESSAGE [TIMING] real-time loop : 2092 iterations, last = 1,1 ms, max = 37,9 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 14:39:46.089 1 0 2026-11-27 14:39:46.090
+!MESSAGE [TIMING] real-time loop parts (2092 iterations, mean iteration = 1,19 ms) :
+    Process_Status                         calls =   2092   total =     384,9 ms ( 15,5 %)   mean/call =   0,184 ms   max/call =     5,0 ms   mean/iteration =   0,18 ms
+    Get_Par_Block (data loss counters)     calls =   2092   total =     532,1 ms ( 21,4 %)   mean/call =   0,254 ms   max/call =     6,7 ms   mean/iteration =   0,25 ms
+    Fifo_Full                              calls =   2092   total =     327,4 ms ( 13,2 %)   mean/call =   0,156 ms   max/call =     8,3 ms   mean/iteration =   0,16 ms
+    GetFifo_Float                          calls =   2079   total =    1161,6 ms ( 46,7 %)   mean/call =   0,559 ms   max/call =    16,7 ms   mean/iteration =   0,56 ms   samples/call = 149,4
+    addSamples (copy + file queue)         calls =  35343   total =      18,6 ms (  0,7 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =   2095   total =       6,0 ms (  0,2 %)   mean/call =   0,003 ms   max/call =     0,2 ms   mean/iteration =   0,00 ms
+    generation                             calls =   2092   total =       1,8 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =   2092   total =       6,0 ms (  0,2 %)   mean/call =   0,003 ms   max/call =     1,4 ms   mean/iteration =   0,00 ms
+    status line (Get_FPar + Workload)      calls =     13   total =      18,9 ms (  0,8 %)   mean/call =   1,457 ms   max/call =    13,0 ms   mean/iteration =   0,01 ms
+    other (not measured)                                    total =      30,5 ms (  1,2 %)                                                mean/iteration =   0,01 ms
+
+!ENTRY TrialTimings - 14:39:46.090 1 0 2026-11-27 14:39:46.090
+!MESSAGE [TIMING] ADwin INIT section duration : 23,755 ms (7126429 ticks)
+
+!ENTRY TrialTimings - 14:39:46.092 1 0 2026-11-27 14:39:46.092
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      3,6 ms   total =      3,6 ms
+
+!ENTRY TrialTimings - 14:39:46.093 1 0 2026-11-27 14:39:46.093
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      0,6 ms   total =      4,3 ms
+
+!ENTRY TrialTimings - 14:39:46.094 1 0 2026-11-27 14:39:46.094
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      0,9 ms   total =      5,2 ms
+
+!ENTRY TrialTimings - 14:39:46.100 1 0 2026-11-27 14:39:46.101
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =      6,7 ms   total =     11,9 ms
+
+!ENTRY TrialTimings - 14:39:46.101 1 0 2026-11-27 14:39:46.101
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,6 ms   total =     12,4 ms
+
+!ENTRY TrialTimings - 14:39:46.102 1 0 2026-11-27 14:39:46.102
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      1,0 ms   total =     13,4 ms
+
+!ENTRY TrialTimings - 14:40:19.395 1 0 2026-11-27 14:40:19.396
+!MESSAGE [TIMING] RunProcessJob started (process loaded)        step =  33293,7 ms   total =  33307,1 ms
+
+!ENTRY TrialTimings - 14:40:20.765 1 0 2026-11-27 14:40:20.765
+!MESSAGE [TIMING] Process.preExecute()                          step =   1369,9 ms   total =  34677,0 ms
+
+!ENTRY TrialTimings - 14:40:20.765 1 0 2026-11-27 14:40:20.766
+!MESSAGE [TIMING] UI thread available (syncExec wait)           step =      0,5 ms   total =  34677,5 ms
+
+!ENTRY TrialTimings - 14:40:20.768 1 0 2026-11-27 14:40:20.768
+!MESSAGE [TIMING] RealTimeChartsView.updateCharts()             step =      2,5 ms   total =  34680,0 ms
+
+!ENTRY TrialTimings - 14:40:20.770 1 0 2026-11-27 14:40:20.770
+!MESSAGE [TIMING] ADWinProcess.boot()                           step =      1,7 ms   total =  34681,8 ms
+
+!ENTRY TrialTimings - 14:40:20.776 1 0 2026-11-27 14:40:20.776
+!MESSAGE [TIMING] ADWinProcess.loadProcess()                    step =      6,0 ms   total =  34687,8 ms
+
+!ENTRY TrialTimings - 14:40:20.778 1 0 2026-11-27 14:40:20.779
+!MESSAGE [TIMING] ADWinProcess.open() (channels files)          step =      2,8 ms   total =  34690,6 ms
+
+!ENTRY TrialTimings - 14:40:20.779 1 0 2026-11-27 14:40:20.779
+!MESSAGE [TIMING] ADWinProcess.pushParametersToADWinProcess()   step =      0,4 ms   total =  34691,0 ms
+
+!ENTRY TrialTimings - 14:40:20.780 1 0 2026-11-27 14:40:20.780
+!MESSAGE [TIMING] Start_Process                                 step =      0,7 ms   total =  34691,7 ms
+
+!ENTRY TrialTimings - 14:40:20.780 1 0 2026-11-27 14:40:20.780
+!MESSAGE [TIMING] first real-time loop iteration                     0,3 ms after Start_Process
+
+!ENTRY TrialTimings - 14:40:20.804 1 0 2026-11-27 14:40:20.804
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               24,0 ms after Start_Process
+
+!ENTRY TrialTimings - 14:40:32.413 1 0 2026-11-27 14:40:32.413
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 15,9 ms, longest interval without points added to the charts = 49,8 ms
+    charts : points added to the series    calls =    247   total =       4,2 ms   mean/call =   0,017 ms   max/call =     0,0 ms
+    charts : OpenGL rendering (one frame)  calls =    697   total =     674,1 ms   mean/call =   0,967 ms   max/call =     1,7 ms
+
+!ENTRY TrialTimings - 14:40:32.414 1 0 2026-11-27 14:40:32.414
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 14:40:32.414 1 0 2026-11-27 14:40:32.414
+!MESSAGE [TIMING] real-time loop : 10526 iterations, last = 1,0 ms, max = 5,5 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 14:40:32.415 1 0 2026-11-27 14:40:32.415
+!MESSAGE [TIMING] real-time loop parts (10526 iterations, mean iteration = 1,10 ms) :
+    Process_Status                         calls =  10526   total =    1783,3 ms ( 15,3 %)   mean/call =   0,169 ms   max/call =     1,6 ms   mean/iteration =   0,17 ms
+    Get_Par_Block (data loss counters)     calls =  10526   total =    2536,0 ms ( 21,8 %)   mean/call =   0,241 ms   max/call =     1,9 ms   mean/iteration =   0,24 ms
+    Fifo_Full                              calls =  10526   total =    1494,2 ms ( 12,8 %)   mean/call =   0,142 ms   max/call =     1,9 ms   mean/iteration =   0,14 ms
+    GetFifo_Float                          calls =  10485   total =    5516,5 ms ( 47,4 %)   mean/call =   0,526 ms   max/call =     1,5 ms   mean/iteration =   0,52 ms   samples/call = 139,5
+    addSamples (copy + file queue)         calls = 178245   total =      81,9 ms (  0,7 %)   mean/call =   0,000 ms   max/call =     0,0 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =  10529   total =      30,1 ms (  0,3 %)   mean/call =   0,003 ms   max/call =     0,3 ms   mean/iteration =   0,00 ms
+    generation                             calls =  10526   total =       9,3 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =  10526   total =      17,4 ms (  0,1 %)   mean/call =   0,002 ms   max/call =     0,1 ms   mean/iteration =   0,00 ms
+    status line (Get_FPar + Workload)      calls =     58   total =      27,1 ms (  0,2 %)   mean/call =   0,467 ms   max/call =     0,6 ms   mean/iteration =   0,00 ms
+    other (not measured)                                    total =     135,0 ms (  1,2 %)                                                mean/iteration =   0,01 ms
+
+!ENTRY TrialTimings - 14:40:32.415 1 0 2026-11-27 14:40:32.416
+!MESSAGE [TIMING] ADwin INIT section duration : 23,609 ms (7082663 ticks)
+
+!ENTRY TrialTimings - 14:40:32.418 1 0 2026-11-27 14:40:32.418
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      4,0 ms   total =      4,0 ms
+
+!ENTRY TrialTimings - 14:40:32.418 1 0 2026-11-27 14:40:32.419
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      0,7 ms   total =      4,6 ms
+
+!ENTRY TrialTimings - 14:40:32.419 1 0 2026-11-27 14:40:32.419
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      0,9 ms   total =      5,6 ms
+
+!ENTRY TrialTimings - 14:40:32.427 1 0 2026-11-27 14:40:32.427
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =      7,4 ms   total =     13,0 ms
+
+!ENTRY TrialTimings - 14:40:32.427 1 0 2026-11-27 14:40:32.427
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,5 ms   total =     13,4 ms
+
+!ENTRY TrialTimings - 14:40:32.428 1 0 2026-11-27 14:40:32.428
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      0,8 ms   total =     14,3 ms
+
+!ENTRY TrialTimings - 14:41:40.692 1 0 2026-11-27 14:41:40.693
+!MESSAGE [TIMING] RunProcessJob started (process loaded)        step =  68264,4 ms   total =  68278,7 ms
+
+!ENTRY TrialTimings - 14:41:43.318 1 0 2026-11-27 14:41:43.318
+!MESSAGE [TIMING] Process.preExecute()                          step =   2626,2 ms   total =  70904,9 ms
+
+!ENTRY TrialTimings - 14:41:43.318 1 0 2026-11-27 14:41:43.319
+!MESSAGE [TIMING] UI thread available (syncExec wait)           step =      0,5 ms   total =  70905,4 ms
+
+!ENTRY TrialTimings - 14:41:43.321 1 0 2026-11-27 14:41:43.321
+!MESSAGE [TIMING] RealTimeChartsView.updateCharts()             step =      2,4 ms   total =  70907,9 ms
+
+!ENTRY TrialTimings - 14:41:43.322 1 0 2026-11-27 14:41:43.323
+!MESSAGE [TIMING] ADWinProcess.boot()                           step =      1,7 ms   total =  70909,6 ms
+
+!ENTRY TrialTimings - 14:41:43.329 1 0 2026-11-27 14:41:43.329
+!MESSAGE [TIMING] ADWinProcess.loadProcess()                    step =      6,2 ms   total =  70915,8 ms
+
+!ENTRY TrialTimings - 14:41:43.331 1 0 2026-11-27 14:41:43.332
+!MESSAGE [TIMING] ADWinProcess.open() (channels files)          step =      2,7 ms   total =  70918,5 ms
+
+!ENTRY TrialTimings - 14:41:43.332 1 0 2026-11-27 14:41:43.332
+!MESSAGE [TIMING] ADWinProcess.pushParametersToADWinProcess()   step =      0,3 ms   total =  70918,8 ms
+
+!ENTRY TrialTimings - 14:41:43.332 1 0 2026-11-27 14:41:43.333
+!MESSAGE [TIMING] Start_Process                                 step =      0,7 ms   total =  70919,5 ms
+
+!ENTRY TrialTimings - 14:41:43.333 1 0 2026-11-27 14:41:43.333
+!MESSAGE [TIMING] first real-time loop iteration                     0,3 ms after Start_Process
+
+!ENTRY TrialTimings - 14:41:43.357 1 0 2026-11-27 14:41:43.357
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               23,7 ms after Start_Process
+
+!ENTRY TrialTimings - 14:41:45.819 1 0 2026-11-27 14:41:45.819
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 15,3 ms, longest interval without points added to the charts = 49,4 ms
+    charts : points added to the series    calls =     52   total =       0,9 ms   mean/call =   0,017 ms   max/call =     0,0 ms
+    charts : OpenGL rendering (one frame)  calls =    148   total =     129,8 ms   mean/call =   0,877 ms   max/call =     1,5 ms
+
+!ENTRY TrialTimings - 14:41:45.820 1 0 2026-11-27 14:41:45.820
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 14:41:45.820 1 0 2026-11-27 14:41:45.821
+!MESSAGE [TIMING] real-time loop : 2258 iterations, last = 1,0 ms, max = 2,5 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 14:41:45.821 1 0 2026-11-27 14:41:45.821
+!MESSAGE [TIMING] real-time loop parts (2258 iterations, mean iteration = 1,10 ms) :
+    Process_Status                         calls =   2258   total =     388,9 ms ( 15,7 %)   mean/call =   0,172 ms   max/call =     1,1 ms   mean/iteration =   0,17 ms
+    Get_Par_Block (data loss counters)     calls =   2258   total =     537,9 ms ( 21,6 %)   mean/call =   0,238 ms   max/call =     0,6 ms   mean/iteration =   0,24 ms
+    Fifo_Full                              calls =   2258   total =     321,5 ms ( 12,9 %)   mean/call =   0,142 ms   max/call =     0,5 ms   mean/iteration =   0,14 ms
+    GetFifo_Float                          calls =   2220   total =    1170,3 ms ( 47,1 %)   mean/call =   0,527 ms   max/call =     1,9 ms   mean/iteration =   0,52 ms   samples/call = 139,7
+    addSamples (copy + file queue)         calls =  37740   total =      18,2 ms (  0,7 %)   mean/call =   0,000 ms   max/call =     0,0 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =   2261   total =       6,0 ms (  0,2 %)   mean/call =   0,003 ms   max/call =     0,2 ms   mean/iteration =   0,00 ms
+    generation                             calls =   2258   total =       2,1 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =   2258   total =       3,8 ms (  0,2 %)   mean/call =   0,002 ms   max/call =     0,1 ms   mean/iteration =   0,00 ms
+    status line (Get_FPar + Workload)      calls =     13   total =       6,0 ms (  0,2 %)   mean/call =   0,460 ms   max/call =     0,5 ms   mean/iteration =   0,00 ms
+    other (not measured)                                    total =      30,0 ms (  1,2 %)                                                mean/iteration =   0,01 ms
+
+!ENTRY TrialTimings - 14:41:45.822 1 0 2026-11-27 14:41:45.822
+!MESSAGE [TIMING] ADwin INIT section duration : 23,437 ms (7031169 ticks)
+
+!ENTRY TrialTimings - 14:41:45.824 1 0 2026-11-27 14:41:45.824
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      3,9 ms   total =      3,9 ms
+
+!ENTRY TrialTimings - 14:41:45.824 1 0 2026-11-27 14:41:45.824
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      0,6 ms   total =      4,5 ms
+
+!ENTRY TrialTimings - 14:41:45.825 1 0 2026-11-27 14:41:45.825
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      0,7 ms   total =      5,3 ms
+
+!ENTRY TrialTimings - 14:41:45.832 1 0 2026-11-27 14:41:45.832
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =      6,8 ms   total =     12,0 ms
+
+!ENTRY TrialTimings - 14:41:45.832 1 0 2026-11-27 14:41:45.832
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,4 ms   total =     12,5 ms
+
+!ENTRY TrialTimings - 14:41:45.833 1 0 2026-11-27 14:41:45.834
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      1,3 ms   total =     13,7 ms
+
+!ENTRY TrialTimings - 14:42:06.939 1 0 2026-11-27 14:42:06.940
+!MESSAGE [TIMING] RunProcessJob started (process loaded)        step =  21105,9 ms   total =  21119,6 ms
+
+!ENTRY TrialTimings - 14:42:07.989 1 0 2026-11-27 14:42:07.989
+!MESSAGE [TIMING] Process.preExecute()                          step =   1050,0 ms   total =  22169,6 ms
+
+!ENTRY TrialTimings - 14:42:07.991 1 0 2026-11-27 14:42:07.991
+!MESSAGE [TIMING] UI thread available (syncExec wait)           step =      1,5 ms   total =  22171,1 ms
+
+!ENTRY TrialTimings - 14:42:07.993 1 0 2026-11-27 14:42:07.993
+!MESSAGE [TIMING] RealTimeChartsView.updateCharts()             step =      2,5 ms   total =  22173,6 ms
+
+!ENTRY TrialTimings - 14:42:07.995 1 0 2026-11-27 14:42:07.995
+!MESSAGE [TIMING] ADWinProcess.boot()                           step =      1,9 ms   total =  22175,5 ms
+
+!ENTRY TrialTimings - 14:42:08.003 1 0 2026-11-27 14:42:08.003
+!MESSAGE [TIMING] ADWinProcess.loadProcess()                    step =      7,6 ms   total =  22183,1 ms
+
+!ENTRY TrialTimings - 14:42:08.007 1 0 2026-11-27 14:42:08.007
+!MESSAGE [TIMING] ADWinProcess.open() (channels files)          step =      3,9 ms   total =  22187,1 ms
+
+!ENTRY TrialTimings - 14:42:08.007 1 0 2026-11-27 14:42:08.007
+!MESSAGE [TIMING] ADWinProcess.pushParametersToADWinProcess()   step =      0,6 ms   total =  22187,6 ms
+
+!ENTRY TrialTimings - 14:42:08.008 1 0 2026-11-27 14:42:08.008
+!MESSAGE [TIMING] Start_Process                                 step =      1,0 ms   total =  22188,6 ms
+
+!ENTRY TrialTimings - 14:42:08.009 1 0 2026-11-27 14:42:08.009
+!MESSAGE [TIMING] first real-time loop iteration                     0,3 ms after Start_Process
+
+!ENTRY TrialTimings - 14:42:08.052 1 0 2026-11-27 14:42:08.052
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               43,2 ms after Start_Process
+
+!ENTRY TrialTimings - 14:42:19.638 1 0 2026-11-27 14:42:19.639
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 18,4 ms, longest interval without points added to the charts = 63,6 ms
+    charts : points added to the series    calls =    246   total =       4,2 ms   mean/call =   0,017 ms   max/call =     0,0 ms
+    charts : OpenGL rendering (one frame)  calls =    695   total =     844,5 ms   mean/call =   1,215 ms   max/call =     7,9 ms
+
+!ENTRY TrialTimings - 14:42:19.639 1 0 2026-11-27 14:42:19.639
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 14:42:19.639 1 0 2026-11-27 14:42:19.640
+!MESSAGE [TIMING] real-time loop : 10435 iterations, last = 0,5 ms, max = 25,1 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 14:42:19.640 1 0 2026-11-27 14:42:19.640
+!MESSAGE [TIMING] real-time loop parts (10435 iterations, mean iteration = 1,11 ms) :
+    Process_Status                         calls =  10435   total =    1821,6 ms ( 15,7 %)   mean/call =   0,175 ms   max/call =    10,3 ms   mean/iteration =   0,17 ms
+    Get_Par_Block (data loss counters)     calls =  10435   total =    2516,5 ms ( 21,6 %)   mean/call =   0,241 ms   max/call =     5,1 ms   mean/iteration =   0,24 ms
+    Fifo_Full                              calls =  10435   total =    1501,2 ms ( 12,9 %)   mean/call =   0,144 ms   max/call =     2,6 ms   mean/iteration =   0,14 ms
+    GetFifo_Float                          calls =  10424   total =    5523,4 ms ( 47,5 %)   mean/call =   0,530 ms   max/call =    14,3 ms   mean/iteration =   0,53 ms   samples/call = 140,3
+    addSamples (copy + file queue)         calls = 177208   total =      67,6 ms (  0,6 %)   mean/call =   0,000 ms   max/call =     0,2 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =  10438   total =      28,0 ms (  0,2 %)   mean/call =   0,003 ms   max/call =     0,3 ms   mean/iteration =   0,00 ms
+    generation                             calls =  10435   total =       8,3 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =  10435   total =      15,4 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,1 ms   mean/iteration =   0,00 ms
+    status line (Get_FPar + Workload)      calls =     58   total =      26,8 ms (  0,2 %)   mean/call =   0,462 ms   max/call =     0,5 ms   mean/iteration =   0,00 ms
+    other (not measured)                                    total =     119,9 ms (  1,0 %)                                                mean/iteration =   0,01 ms
+
+!ENTRY TrialTimings - 14:42:19.641 1 0 2026-11-27 14:42:19.641
+!MESSAGE [TIMING] ADwin INIT section duration : 23,698 ms (7109387 ticks)
+
+!ENTRY TrialTimings - 14:42:19.643 1 0 2026-11-27 14:42:19.643
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      3,6 ms   total =      3,6 ms
+
+!ENTRY TrialTimings - 14:42:19.643 1 0 2026-11-27 14:42:19.643
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      0,6 ms   total =      4,2 ms
+
+!ENTRY TrialTimings - 14:42:19.646 1 0 2026-11-27 14:42:19.646
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      2,4 ms   total =      6,6 ms
+
+!ENTRY TrialTimings - 14:42:19.652 1 0 2026-11-27 14:42:19.653
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =      6,9 ms   total =     13,5 ms
+
+!ENTRY TrialTimings - 14:42:19.653 1 0 2026-11-27 14:42:19.653
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,5 ms   total =     13,9 ms
+
+!ENTRY TrialTimings - 14:42:19.653 1 0 2026-11-27 14:42:19.654
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      0,5 ms   total =     14,4 ms
+
+!ENTRY TrialTimings - 14:52:19.549 1 0 2026-11-27 14:52:19.550
+!MESSAGE [TIMING] RunProcessJob started (process loaded)        step = 599895,8 ms   total = 599910,3 ms
+
+!ENTRY TrialTimings - 14:52:36.521 1 0 2026-11-27 14:52:36.521
+!MESSAGE [TIMING] Process.preExecute()                          step =  16972,1 ms   total = 616882,4 ms
+
+!ENTRY TrialTimings - 14:52:36.521 1 0 2026-11-27 14:52:36.522
+!MESSAGE [TIMING] UI thread available (syncExec wait)           step =      0,5 ms   total = 616882,9 ms
+
+!ENTRY TrialTimings - 14:52:36.524 1 0 2026-11-27 14:52:36.524
+!MESSAGE [TIMING] RealTimeChartsView.updateCharts()             step =      2,5 ms   total = 616885,3 ms
+
+!ENTRY TrialTimings - 14:52:36.526 1 0 2026-11-27 14:52:36.526
+!MESSAGE [TIMING] ADWinProcess.boot()                           step =      2,1 ms   total = 616887,5 ms
+
+!ENTRY TrialTimings - 14:52:36.532 1 0 2026-11-27 14:52:36.532
+!MESSAGE [TIMING] ADWinProcess.loadProcess()                    step =      6,2 ms   total = 616893,7 ms
+
+!ENTRY TrialTimings - 14:52:36.535 1 0 2026-11-27 14:52:36.536
+!MESSAGE [TIMING] ADWinProcess.open() (channels files)          step =      3,2 ms   total = 616896,8 ms
+
+!ENTRY TrialTimings - 14:52:36.536 1 0 2026-11-27 14:52:36.536
+!MESSAGE [TIMING] ADWinProcess.pushParametersToADWinProcess()   step =      0,4 ms   total = 616897,2 ms
+
+!ENTRY TrialTimings - 14:52:36.537 1 0 2026-11-27 14:52:36.537
+!MESSAGE [TIMING] Start_Process                                 step =      0,8 ms   total = 616898,0 ms
+
+!ENTRY TrialTimings - 14:52:36.537 1 0 2026-11-27 14:52:36.538
+!MESSAGE [TIMING] first real-time loop iteration                     0,4 ms after Start_Process
+
+!ENTRY TrialTimings - 14:52:36.562 1 0 2026-11-27 14:52:36.562
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               24,7 ms after Start_Process
+
+!ENTRY TrialTimings - 14:52:39.051 1 0 2026-11-27 14:52:39.052
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 16,4 ms, longest interval without points added to the charts = 49,5 ms
+    charts : points added to the series    calls =     53   total =       0,9 ms   mean/call =   0,018 ms   max/call =     0,0 ms
+    charts : OpenGL rendering (one frame)  calls =    150   total =     141,3 ms   mean/call =   0,942 ms   max/call =     2,3 ms
+
+!ENTRY TrialTimings - 14:52:39.052 1 0 2026-11-27 14:52:39.053
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 14:52:39.053 1 0 2026-11-27 14:52:39.053
+!MESSAGE [TIMING] real-time loop : 2304 iterations, last = 1,2 ms, max = 1,8 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 14:52:39.053 1 0 2026-11-27 14:52:39.054
+!MESSAGE [TIMING] real-time loop parts (2304 iterations, mean iteration = 1,09 ms) :
+    Process_Status                         calls =   2304   total =     378,5 ms ( 15,1 %)   mean/call =   0,164 ms   max/call =     0,9 ms   mean/iteration =   0,16 ms
+    Get_Par_Block (data loss counters)     calls =   2304   total =     556,0 ms ( 22,1 %)   mean/call =   0,241 ms   max/call =     0,6 ms   mean/iteration =   0,24 ms
+    Fifo_Full                              calls =   2304   total =     322,8 ms ( 12,8 %)   mean/call =   0,140 ms   max/call =     0,5 ms   mean/iteration =   0,14 ms
+    GetFifo_Float                          calls =   2260   total =    1191,3 ms ( 47,4 %)   mean/call =   0,527 ms   max/call =     0,8 ms   mean/iteration =   0,52 ms   samples/call = 138,7
+    addSamples (copy + file queue)         calls =  38420   total =      17,4 ms (  0,7 %)   mean/call =   0,000 ms   max/call =     0,0 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =   2307   total =       6,7 ms (  0,3 %)   mean/call =   0,003 ms   max/call =     0,2 ms   mean/iteration =   0,00 ms
+    generation                             calls =   2304   total =       1,9 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =   2304   total =       3,7 ms (  0,1 %)   mean/call =   0,002 ms   max/call =     0,1 ms   mean/iteration =   0,00 ms
+    status line (Get_FPar + Workload)      calls =     13   total =       6,0 ms (  0,2 %)   mean/call =   0,458 ms   max/call =     0,5 ms   mean/iteration =   0,00 ms
+    other (not measured)                                    total =      28,7 ms (  1,1 %)                                                mean/iteration =   0,01 ms
+
+!ENTRY TrialTimings - 14:52:39.054 1 0 2026-11-27 14:52:39.054
+!MESSAGE [TIMING] ADwin INIT section duration : 24,333 ms (7299933 ticks)
+
+!ENTRY TrialTimings - 14:52:39.057 1 0 2026-11-27 14:52:39.057
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      4,3 ms   total =      4,3 ms
+
+!ENTRY TrialTimings - 14:52:39.057 1 0 2026-11-27 14:52:39.057
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      0,7 ms   total =      5,0 ms
+
+!ENTRY TrialTimings - 14:52:39.058 1 0 2026-11-27 14:52:39.058
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      0,9 ms   total =      5,9 ms
+
+!ENTRY TrialTimings - 14:52:39.065 1 0 2026-11-27 14:52:39.065
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =      6,6 ms   total =     12,5 ms
+
+!ENTRY TrialTimings - 14:52:39.065 1 0 2026-11-27 14:52:39.066
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,5 ms   total =     13,0 ms
+
+!ENTRY TrialTimings - 14:52:39.067 1 0 2026-11-27 14:52:39.067
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      1,9 ms   total =     14,9 ms
+
+!ENTRY TrialTimings - 14:53:23.693 1 0 2026-11-27 14:53:23.693
+!MESSAGE [TIMING] RunProcessJob started (process loaded)        step =  44626,0 ms   total =  44640,9 ms
+
+!ENTRY TrialTimings - 14:53:26.295 1 0 2026-11-27 14:53:26.295
+!MESSAGE [TIMING] Process.preExecute()                          step =   2602,1 ms   total =  47243,0 ms
+
+!ENTRY TrialTimings - 14:53:26.295 1 0 2026-11-27 14:53:26.296
+!MESSAGE [TIMING] UI thread available (syncExec wait)           step =      0,5 ms   total =  47243,5 ms
+
+!ENTRY TrialTimings - 14:53:26.298 1 0 2026-11-27 14:53:26.299
+!MESSAGE [TIMING] RealTimeChartsView.updateCharts()             step =      2,8 ms   total =  47246,4 ms
+
+!ENTRY TrialTimings - 14:53:26.300 1 0 2026-11-27 14:53:26.301
+!MESSAGE [TIMING] ADWinProcess.boot()                           step =      2,0 ms   total =  47248,4 ms
+
+!ENTRY TrialTimings - 14:53:26.307 1 0 2026-11-27 14:53:26.307
+!MESSAGE [TIMING] ADWinProcess.loadProcess()                    step =      6,2 ms   total =  47254,6 ms
+
+!ENTRY TrialTimings - 14:53:26.310 1 0 2026-11-27 14:53:26.310
+!MESSAGE [TIMING] ADWinProcess.open() (channels files)          step =      3,1 ms   total =  47257,7 ms
+
+!ENTRY TrialTimings - 14:53:26.310 1 0 2026-11-27 14:53:26.310
+!MESSAGE [TIMING] ADWinProcess.pushParametersToADWinProcess()   step =      0,4 ms   total =  47258,1 ms
+
+!ENTRY TrialTimings - 14:53:26.311 1 0 2026-11-27 14:53:26.311
+!MESSAGE [TIMING] Start_Process                                 step =      0,7 ms   total =  47258,8 ms
+
+!ENTRY TrialTimings - 14:53:26.311 1 0 2026-11-27 14:53:26.312
+!MESSAGE [TIMING] first real-time loop iteration                     0,4 ms after Start_Process
+
+!ENTRY TrialTimings - 14:53:26.335 1 0 2026-11-27 14:53:26.336
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               24,3 ms after Start_Process
+
+!ENTRY TrialTimings - 14:53:37.929 1 0 2026-11-27 14:53:37.929
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 17,4 ms, longest interval without points added to the charts = 50,2 ms
+    charts : points added to the series    calls =    247   total =       4,3 ms   mean/call =   0,017 ms   max/call =     0,0 ms
+    charts : OpenGL rendering (one frame)  calls =    694   total =     883,5 ms   mean/call =   1,273 ms   max/call =     2,5 ms
+
+!ENTRY TrialTimings - 14:53:37.929 1 0 2026-11-27 14:53:37.930
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 14:53:37.930 1 0 2026-11-27 14:53:37.930
+!MESSAGE [TIMING] real-time loop : 10531 iterations, last = 1,1 ms, max = 2,8 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 14:53:37.931 1 0 2026-11-27 14:53:37.931
+!MESSAGE [TIMING] real-time loop parts (10531 iterations, mean iteration = 1,10 ms) :
+    Process_Status                         calls =  10531   total =    1812,0 ms ( 15,6 %)   mean/call =   0,172 ms   max/call =     0,9 ms   mean/iteration =   0,17 ms
+    Get_Par_Block (data loss counters)     calls =  10531   total =    2511,5 ms ( 21,6 %)   mean/call =   0,238 ms   max/call =     1,1 ms   mean/iteration =   0,24 ms
+    Fifo_Full                              calls =  10531   total =    1485,0 ms ( 12,8 %)   mean/call =   0,141 ms   max/call =     0,9 ms   mean/iteration =   0,14 ms
+    GetFifo_Float                          calls =  10490   total =    5502,4 ms ( 47,4 %)   mean/call =   0,525 ms   max/call =     2,2 ms   mean/iteration =   0,52 ms   samples/call = 139,2
+    addSamples (copy + file queue)         calls = 178330   total =      88,5 ms (  0,8 %)   mean/call =   0,000 ms   max/call =     0,0 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =  10534   total =      28,0 ms (  0,2 %)   mean/call =   0,003 ms   max/call =     0,2 ms   mean/iteration =   0,00 ms
+    generation                             calls =  10531   total =       9,1 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =  10531   total =      17,1 ms (  0,1 %)   mean/call =   0,002 ms   max/call =     0,1 ms   mean/iteration =   0,00 ms
+    status line (Get_FPar + Workload)      calls =     58   total =      27,0 ms (  0,2 %)   mean/call =   0,465 ms   max/call =     0,6 ms   mean/iteration =   0,00 ms
+    other (not measured)                                    total =     135,5 ms (  1,2 %)                                                mean/iteration =   0,01 ms
+
+!ENTRY TrialTimings - 14:53:37.931 1 0 2026-11-27 14:53:37.931
+!MESSAGE [TIMING] ADwin INIT section duration : 23,807 ms (7142213 ticks)
+
+!ENTRY TrialTimings - 14:53:37.933 1 0 2026-11-27 14:53:37.933
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      3,7 ms   total =      3,7 ms
+
+!ENTRY TrialTimings - 14:53:37.934 1 0 2026-11-27 14:53:37.934
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      0,6 ms   total =      4,3 ms
+
+!ENTRY TrialTimings - 14:53:37.935 1 0 2026-11-27 14:53:37.935
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      0,8 ms   total =      5,1 ms
+
+!ENTRY TrialTimings - 14:53:37.942 1 0 2026-11-27 14:53:37.942
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =      7,2 ms   total =     12,3 ms
+
+!ENTRY TrialTimings - 14:53:37.942 1 0 2026-11-27 14:53:37.943
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,6 ms   total =     12,8 ms
+
+!ENTRY TrialTimings - 14:53:37.944 1 0 2026-11-27 14:53:37.944
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      1,3 ms   total =     14,1 ms
+
+!ENTRY TrialTimings - 14:55:03.492 1 0 2026-11-27 14:55:03.492
+!MESSAGE [TIMING] RunProcessJob started (process loaded)        step =  85548,0 ms   total =  85562,1 ms
+
+!ENTRY TrialTimings - 14:55:05.117 1 0 2026-11-27 14:55:05.118
+!MESSAGE [TIMING] Process.preExecute()                          step =   1626,2 ms   total =  87188,3 ms
+
+!ENTRY TrialTimings - 14:55:05.118 1 0 2026-11-27 14:55:05.118
+!MESSAGE [TIMING] UI thread available (syncExec wait)           step =      0,5 ms   total =  87188,8 ms
+
+!ENTRY TrialTimings - 14:55:05.120 1 0 2026-11-27 14:55:05.121
+!MESSAGE [TIMING] RealTimeChartsView.updateCharts()             step =      2,3 ms   total =  87191,1 ms
+
+!ENTRY TrialTimings - 14:55:05.122 1 0 2026-11-27 14:55:05.122
+!MESSAGE [TIMING] ADWinProcess.boot()                           step =      1,9 ms   total =  87193,0 ms
+
+!ENTRY TrialTimings - 14:55:05.128 1 0 2026-11-27 14:55:05.128
+!MESSAGE [TIMING] ADWinProcess.loadProcess()                    step =      6,1 ms   total =  87199,1 ms
+
+!ENTRY TrialTimings - 14:55:05.131 1 0 2026-11-27 14:55:05.131
+!MESSAGE [TIMING] ADWinProcess.open() (channels files)          step =      2,8 ms   total =  87201,9 ms
+
+!ENTRY TrialTimings - 14:55:05.131 1 0 2026-11-27 14:55:05.132
+!MESSAGE [TIMING] ADWinProcess.pushParametersToADWinProcess()   step =      0,3 ms   total =  87202,2 ms
+
+!ENTRY TrialTimings - 14:55:05.132 1 0 2026-11-27 14:55:05.132
+!MESSAGE [TIMING] Start_Process                                 step =      0,7 ms   total =  87202,9 ms
+
+!ENTRY TrialTimings - 14:55:05.133 1 0 2026-11-27 14:55:05.133
+!MESSAGE [TIMING] first real-time loop iteration                     0,3 ms after Start_Process
+
+!ENTRY TrialTimings - 14:55:05.157 1 0 2026-11-27 14:55:05.157
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               24,6 ms after Start_Process
+
+!ENTRY TrialTimings - 14:55:07.612 1 0 2026-11-27 14:55:07.613
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 16,5 ms, longest interval without points added to the charts = 51,1 ms
+    charts : points added to the series    calls =     52   total =       0,9 ms   mean/call =   0,017 ms   max/call =     0,0 ms
+    charts : OpenGL rendering (one frame)  calls =    148   total =     124,2 ms   mean/call =   0,839 ms   max/call =     3,9 ms
+
+!ENTRY TrialTimings - 14:55:07.613 1 0 2026-11-27 14:55:07.613
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 14:55:07.613 1 0 2026-11-27 14:55:07.614
+!MESSAGE [TIMING] real-time loop : 2212 iterations, last = 1,1 ms, max = 2,1 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 14:55:07.614 1 0 2026-11-27 14:55:07.614
+!MESSAGE [TIMING] real-time loop parts (2212 iterations, mean iteration = 1,12 ms) :
+    Process_Status                         calls =   2212   total =     387,4 ms ( 15,6 %)   mean/call =   0,175 ms   max/call =     0,7 ms   mean/iteration =   0,18 ms
+    Get_Par_Block (data loss counters)     calls =   2212   total =     533,5 ms ( 21,5 %)   mean/call =   0,241 ms   max/call =     0,6 ms   mean/iteration =   0,24 ms
+    Fifo_Full                              calls =   2212   total =     325,1 ms ( 13,1 %)   mean/call =   0,147 ms   max/call =     1,7 ms   mean/iteration =   0,15 ms
+    GetFifo_Float                          calls =   2174   total =    1163,9 ms ( 46,9 %)   mean/call =   0,535 ms   max/call =     0,8 ms   mean/iteration =   0,53 ms   samples/call = 142,3
+    addSamples (copy + file queue)         calls =  36958   total =      19,2 ms (  0,8 %)   mean/call =   0,001 ms   max/call =     0,1 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =   2215   total =       6,4 ms (  0,3 %)   mean/call =   0,003 ms   max/call =     0,3 ms   mean/iteration =   0,00 ms
+    generation                             calls =   2212   total =       2,2 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =   2212   total =       4,0 ms (  0,2 %)   mean/call =   0,002 ms   max/call =     0,1 ms   mean/iteration =   0,00 ms
+    status line (Get_FPar + Workload)      calls =     13   total =       6,1 ms (  0,2 %)   mean/call =   0,470 ms   max/call =     0,5 ms   mean/iteration =   0,00 ms
+    other (not measured)                                    total =      31,7 ms (  1,3 %)                                                mean/iteration =   0,01 ms
+
+!ENTRY TrialTimings - 14:55:07.615 1 0 2026-11-27 14:55:07.615
+!MESSAGE [TIMING] ADwin INIT section duration : 23,822 ms (7146698 ticks)
+
+!ENTRY TrialTimings - 14:55:07.617 1 0 2026-11-27 14:55:07.617
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      3,5 ms   total =      3,5 ms
+
+!ENTRY TrialTimings - 14:55:07.618 1 0 2026-11-27 14:55:07.618
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      1,1 ms   total =      4,6 ms
+
+!ENTRY TrialTimings - 14:55:07.619 1 0 2026-11-27 14:55:07.619
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      0,9 ms   total =      5,6 ms
+
+!ENTRY TrialTimings - 14:55:07.625 1 0 2026-11-27 14:55:07.625
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =      6,7 ms   total =     12,3 ms
+
+!ENTRY TrialTimings - 14:55:07.626 1 0 2026-11-27 14:55:07.626
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,4 ms   total =     12,7 ms
+
+!ENTRY TrialTimings - 14:55:07.626 1 0 2026-11-27 14:55:07.626
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      0,5 ms   total =     13,2 ms
+
+!ENTRY TrialTimings - 14:55:22.164 1 0 2026-11-27 14:55:22.164
+!MESSAGE [TIMING] RunProcessJob started (process loaded)        step =  14537,4 ms   total =  14550,5 ms
+
+!ENTRY TrialTimings - 14:55:23.471 1 0 2026-11-27 14:55:23.471
+!MESSAGE [TIMING] Process.preExecute()                          step =   1306,8 ms   total =  15857,4 ms
+
+!ENTRY TrialTimings - 14:55:23.471 1 0 2026-11-27 14:55:23.471
+!MESSAGE [TIMING] UI thread available (syncExec wait)           step =      0,5 ms   total =  15857,9 ms
+
+!ENTRY TrialTimings - 14:55:23.474 1 0 2026-11-27 14:55:23.474
+!MESSAGE [TIMING] RealTimeChartsView.updateCharts()             step =      2,5 ms   total =  15860,3 ms
+
+!ENTRY TrialTimings - 14:55:23.475 1 0 2026-11-27 14:55:23.475
+!MESSAGE [TIMING] ADWinProcess.boot()                           step =      1,8 ms   total =  15862,1 ms
+
+!ENTRY TrialTimings - 14:55:23.482 1 0 2026-11-27 14:55:23.483
+!MESSAGE [TIMING] ADWinProcess.loadProcess()                    step =      7,1 ms   total =  15869,2 ms
+
+!ENTRY TrialTimings - 14:55:23.485 1 0 2026-11-27 14:55:23.485
+!MESSAGE [TIMING] ADWinProcess.open() (channels files)          step =      2,7 ms   total =  15871,9 ms
+
+!ENTRY TrialTimings - 14:55:23.485 1 0 2026-11-27 14:55:23.486
+!MESSAGE [TIMING] ADWinProcess.pushParametersToADWinProcess()   step =      0,3 ms   total =  15872,2 ms
+
+!ENTRY TrialTimings - 14:55:23.486 1 0 2026-11-27 14:55:23.486
+!MESSAGE [TIMING] Start_Process                                 step =      0,7 ms   total =  15873,0 ms
+
+!ENTRY TrialTimings - 14:55:23.487 1 0 2026-11-27 14:55:23.487
+!MESSAGE [TIMING] first real-time loop iteration                     0,3 ms after Start_Process
+
+!ENTRY TrialTimings - 14:55:23.511 1 0 2026-11-27 14:55:23.512
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               24,8 ms after Start_Process
+
+!ENTRY TrialTimings - 14:55:35.093 1 0 2026-11-27 14:55:35.093
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 16,3 ms, longest interval without points added to the charts = 54,2 ms
+    charts : points added to the series    calls =    247   total =       4,4 ms   mean/call =   0,018 ms   max/call =     0,0 ms
+    charts : OpenGL rendering (one frame)  calls =    694   total =     771,2 ms   mean/call =   1,111 ms   max/call =     2,4 ms
+
+!ENTRY TrialTimings - 14:55:35.093 1 0 2026-11-27 14:55:35.094
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 14:55:35.094 1 0 2026-11-27 14:55:35.094
+!MESSAGE [TIMING] real-time loop : 10686 iterations, last = 0,5 ms, max = 8,5 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 14:55:35.094 1 0 2026-11-27 14:55:35.095
+!MESSAGE [TIMING] real-time loop parts (10686 iterations, mean iteration = 1,09 ms) :
+    Process_Status                         calls =  10686   total =    1801,5 ms ( 15,5 %)   mean/call =   0,169 ms   max/call =     3,3 ms   mean/iteration =   0,17 ms
+    Get_Par_Block (data loss counters)     calls =  10686   total =    2516,3 ms ( 21,7 %)   mean/call =   0,235 ms   max/call =     2,9 ms   mean/iteration =   0,24 ms
+    Fifo_Full                              calls =  10686   total =    1465,3 ms ( 12,6 %)   mean/call =   0,137 ms   max/call =     3,8 ms   mean/iteration =   0,14 ms
+    GetFifo_Float                          calls =  10676   total =    5525,5 ms ( 47,6 %)   mean/call =   0,518 ms   max/call =     1,2 ms   mean/iteration =   0,52 ms   samples/call = 136,7
+    addSamples (copy + file queue)         calls = 181492   total =      84,0 ms (  0,7 %)   mean/call =   0,000 ms   max/call =     0,0 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =  10689   total =      30,0 ms (  0,3 %)   mean/call =   0,003 ms   max/call =     1,8 ms   mean/iteration =   0,00 ms
+    generation                             calls =  10686   total =       8,9 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =  10686   total =      15,9 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,1 ms   mean/iteration =   0,00 ms
+    status line (Get_FPar + Workload)      calls =     58   total =      26,5 ms (  0,2 %)   mean/call =   0,456 ms   max/call =     0,6 ms   mean/iteration =   0,00 ms
+    other (not measured)                                    total =     131,5 ms (  1,1 %)                                                mean/iteration =   0,01 ms
+
+!ENTRY TrialTimings - 14:55:35.095 1 0 2026-11-27 14:55:35.095
+!MESSAGE [TIMING] ADwin INIT section duration : 24,206 ms (7261905 ticks)
+
+!ENTRY TrialTimings - 14:55:35.097 1 0 2026-11-27 14:55:35.097
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      3,4 ms   total =      3,4 ms
+
+!ENTRY TrialTimings - 14:55:35.098 1 0 2026-11-27 14:55:35.098
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      0,7 ms   total =      4,1 ms
+
+!ENTRY TrialTimings - 14:55:35.099 1 0 2026-11-27 14:55:35.099
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      1,0 ms   total =      5,1 ms
+
+!ENTRY TrialTimings - 14:55:35.105 1 0 2026-11-27 14:55:35.105
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =      6,2 ms   total =     11,3 ms
+
+!ENTRY TrialTimings - 14:55:35.105 1 0 2026-11-27 14:55:35.105
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,4 ms   total =     11,7 ms
+
+!ENTRY TrialTimings - 14:55:35.106 1 0 2026-11-27 14:55:35.106
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      0,6 ms   total =     12,3 ms
+
+!ENTRY TrialTimings - 14:55:51.668 1 0 2026-11-27 14:55:51.668
+!MESSAGE [TIMING] RunProcessJob started (process loaded)        step =  16562,3 ms   total =  16574,6 ms
+
+!ENTRY TrialTimings - 14:55:53.907 1 0 2026-11-27 14:55:53.908
+!MESSAGE [TIMING] Process.preExecute()                          step =   2239,6 ms   total =  18814,2 ms
+
+!ENTRY TrialTimings - 14:55:53.908 1 0 2026-11-27 14:55:53.908
+!MESSAGE [TIMING] UI thread available (syncExec wait)           step =      0,4 ms   total =  18814,7 ms
+
+!ENTRY TrialTimings - 14:55:53.910 1 0 2026-11-27 14:55:53.911
+!MESSAGE [TIMING] RealTimeChartsView.updateCharts()             step =      2,6 ms   total =  18817,2 ms
+
+!ENTRY TrialTimings - 14:55:53.913 1 0 2026-11-27 14:55:53.913
+!MESSAGE [TIMING] ADWinProcess.boot()                           step =      2,4 ms   total =  18819,6 ms
+
+!ENTRY TrialTimings - 14:55:53.919 1 0 2026-11-27 14:55:53.919
+!MESSAGE [TIMING] ADWinProcess.loadProcess()                    step =      6,2 ms   total =  18825,9 ms
+
+!ENTRY TrialTimings - 14:55:53.922 1 0 2026-11-27 14:55:53.922
+!MESSAGE [TIMING] ADWinProcess.open() (channels files)          step =      2,7 ms   total =  18828,6 ms
+
+!ENTRY TrialTimings - 14:55:53.922 1 0 2026-11-27 14:55:53.922
+!MESSAGE [TIMING] ADWinProcess.pushParametersToADWinProcess()   step =      0,3 ms   total =  18828,9 ms
+
+!ENTRY TrialTimings - 14:55:53.923 1 0 2026-11-27 14:55:53.923
+!MESSAGE [TIMING] Start_Process                                 step =      0,7 ms   total =  18829,5 ms
+
+!ENTRY TrialTimings - 14:55:53.923 1 0 2026-11-27 14:55:53.923
+!MESSAGE [TIMING] first real-time loop iteration                     0,3 ms after Start_Process
+
+!ENTRY TrialTimings - 14:55:53.948 1 0 2026-11-27 14:55:53.948
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               24,8 ms after Start_Process
+
+!ENTRY TrialTimings - 14:55:56.391 1 0 2026-11-27 14:55:56.391
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 16,2 ms, longest interval without points added to the charts = 65,0 ms
+    charts : points added to the series    calls =     51   total =       0,9 ms   mean/call =   0,017 ms   max/call =     0,0 ms
+    charts : OpenGL rendering (one frame)  calls =    148   total =     149,9 ms   mean/call =   1,013 ms   max/call =     5,0 ms
+
+!ENTRY TrialTimings - 14:55:56.392 1 0 2026-11-27 14:55:56.392
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 14:55:56.392 1 0 2026-11-27 14:55:56.392
+!MESSAGE [TIMING] real-time loop : 2085 iterations, last = 0,5 ms, max = 28,9 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 14:55:56.392 1 0 2026-11-27 14:55:56.392
+!MESSAGE [TIMING] real-time loop parts (2085 iterations, mean iteration = 1,18 ms) :
+    Process_Status                         calls =   2085   total =     363,9 ms ( 14,8 %)   mean/call =   0,175 ms   max/call =     4,6 ms   mean/iteration =   0,17 ms
+    Get_Par_Block (data loss counters)     calls =   2085   total =     520,0 ms ( 21,1 %)   mean/call =   0,249 ms   max/call =     7,2 ms   mean/iteration =   0,25 ms
+    Fifo_Full                              calls =   2085   total =     323,5 ms ( 13,1 %)   mean/call =   0,155 ms   max/call =    10,8 ms   mean/iteration =   0,16 ms
+    GetFifo_Float                          calls =   2040   total =    1190,9 ms ( 48,3 %)   mean/call =   0,584 ms   max/call =    16,5 ms   mean/iteration =   0,57 ms   samples/call = 150,8
+    addSamples (copy + file queue)         calls =  34680   total =      15,1 ms (  0,6 %)   mean/call =   0,000 ms   max/call =     0,0 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =   2088   total =       5,6 ms (  0,2 %)   mean/call =   0,003 ms   max/call =     0,2 ms   mean/iteration =   0,00 ms
+    generation                             calls =   2085   total =       1,8 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =   2085   total =       3,6 ms (  0,1 %)   mean/call =   0,002 ms   max/call =     0,2 ms   mean/iteration =   0,00 ms
+    status line (Get_FPar + Workload)      calls =     13   total =      16,6 ms (  0,7 %)   mean/call =   1,275 ms   max/call =    11,2 ms   mean/iteration =   0,01 ms
+    other (not measured)                                    total =      25,8 ms (  1,0 %)                                                mean/iteration =   0,01 ms
+
+!ENTRY TrialTimings - 14:55:56.393 1 0 2026-11-27 14:55:56.393
+!MESSAGE [TIMING] ADwin INIT section duration : 24,281 ms (7284414 ticks)
+
+!ENTRY TrialTimings - 14:55:56.395 1 0 2026-11-27 14:55:56.395
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      3,3 ms   total =      3,3 ms
+
+!ENTRY TrialTimings - 14:55:56.396 1 0 2026-11-27 14:55:56.396
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      1,3 ms   total =      4,5 ms
+
+!ENTRY TrialTimings - 14:55:56.397 1 0 2026-11-27 14:55:56.397
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      0,5 ms   total =      5,1 ms
+
+!ENTRY TrialTimings - 14:55:56.403 1 0 2026-11-27 14:55:56.403
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =      6,5 ms   total =     11,6 ms
+
+!ENTRY TrialTimings - 14:55:56.404 1 0 2026-11-27 14:55:56.404
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,5 ms   total =     12,1 ms
+
+!ENTRY TrialTimings - 14:55:56.405 1 0 2026-11-27 14:55:56.405
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      1,2 ms   total =     13,3 ms
+
+!ENTRY TrialTimings - 14:56:10.156 1 0 2026-11-27 14:56:10.156
+!MESSAGE [TIMING] RunProcessJob started (process loaded)        step =  13751,0 ms   total =  13764,3 ms
+
+!ENTRY TrialTimings - 14:56:11.526 1 0 2026-11-27 14:56:11.527
+!MESSAGE [TIMING] Process.preExecute()                          step =   1370,8 ms   total =  15135,2 ms
+
+!ENTRY TrialTimings - 14:56:11.527 1 0 2026-11-27 14:56:11.527
+!MESSAGE [TIMING] UI thread available (syncExec wait)           step =      0,4 ms   total =  15135,6 ms
+
+!ENTRY TrialTimings - 14:56:11.529 1 0 2026-11-27 14:56:11.529
+!MESSAGE [TIMING] RealTimeChartsView.updateCharts()             step =      2,2 ms   total =  15137,8 ms
+
+!ENTRY TrialTimings - 14:56:11.531 1 0 2026-11-27 14:56:11.531
+!MESSAGE [TIMING] ADWinProcess.boot()                           step =      1,9 ms   total =  15139,7 ms
+
+!ENTRY TrialTimings - 14:56:11.541 1 0 2026-11-27 14:56:11.541
+!MESSAGE [TIMING] ADWinProcess.loadProcess()                    step =     10,0 ms   total =  15149,6 ms
+
+!ENTRY TrialTimings - 14:56:11.544 1 0 2026-11-27 14:56:11.544
+!MESSAGE [TIMING] ADWinProcess.open() (channels files)          step =      2,8 ms   total =  15152,4 ms
+
+!ENTRY TrialTimings - 14:56:11.544 1 0 2026-11-27 14:56:11.544
+!MESSAGE [TIMING] ADWinProcess.pushParametersToADWinProcess()   step =      0,3 ms   total =  15152,7 ms
+
+!ENTRY TrialTimings - 14:56:11.545 1 0 2026-11-27 14:56:11.545
+!MESSAGE [TIMING] Start_Process                                 step =      0,8 ms   total =  15153,5 ms
+
+!ENTRY TrialTimings - 14:56:11.545 1 0 2026-11-27 14:56:11.546
+!MESSAGE [TIMING] first real-time loop iteration                     0,4 ms after Start_Process
+
+!ENTRY TrialTimings - 14:56:11.597 1 0 2026-11-27 14:56:11.597
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               51,4 ms after Start_Process
+
+!ENTRY TrialTimings - 14:56:23.153 1 0 2026-11-27 14:56:23.153
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 17,9 ms, longest interval without points added to the charts = 55,8 ms
+    charts : points added to the series    calls =    246   total =       6,6 ms   mean/call =   0,027 ms   max/call =     2,2 ms
+    charts : OpenGL rendering (one frame)  calls =    696   total =     876,2 ms   mean/call =   1,259 ms   max/call =     2,3 ms
+
+!ENTRY TrialTimings - 14:56:23.154 1 0 2026-11-27 14:56:23.154
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 14:56:23.154 1 0 2026-11-27 14:56:23.154
+!MESSAGE [TIMING] real-time loop : 10448 iterations, last = 1,0 ms, max = 26,5 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 14:56:23.155 1 0 2026-11-27 14:56:23.155
+!MESSAGE [TIMING] real-time loop parts (10448 iterations, mean iteration = 1,11 ms) :
+    Process_Status                         calls =  10448   total =    1799,2 ms ( 15,5 %)   mean/call =   0,172 ms   max/call =     9,0 ms   mean/iteration =   0,17 ms
+    Get_Par_Block (data loss counters)     calls =  10448   total =    2515,0 ms ( 21,7 %)   mean/call =   0,241 ms   max/call =     6,9 ms   mean/iteration =   0,24 ms
+    Fifo_Full                              calls =  10448   total =    1474,8 ms ( 12,7 %)   mean/call =   0,141 ms   max/call =     2,9 ms   mean/iteration =   0,14 ms
+    GetFifo_Float                          calls =  10426   total =    5505,5 ms ( 47,4 %)   mean/call =   0,528 ms   max/call =    15,6 ms   mean/iteration =   0,53 ms   samples/call = 140,0
+    addSamples (copy + file queue)         calls = 177242   total =      84,8 ms (  0,7 %)   mean/call =   0,000 ms   max/call =     0,1 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =  10451   total =      28,5 ms (  0,2 %)   mean/call =   0,003 ms   max/call =     0,2 ms   mean/iteration =   0,00 ms
+    generation                             calls =  10448   total =       8,9 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =  10448   total =      16,5 ms (  0,1 %)   mean/call =   0,002 ms   max/call =     0,1 ms   mean/iteration =   0,00 ms
+    status line (Get_FPar + Workload)      calls =     58   total =      38,4 ms (  0,3 %)   mean/call =   0,662 ms   max/call =    10,9 ms   mean/iteration =   0,00 ms
+    other (not measured)                                    total =     134,9 ms (  1,2 %)                                                mean/iteration =   0,01 ms
+
+!ENTRY TrialTimings - 14:56:23.155 1 0 2026-11-27 14:56:23.156
+!MESSAGE [TIMING] ADwin INIT section duration : 24,046 ms (7213785 ticks)
+
+!ENTRY TrialTimings - 14:56:23.157 1 0 2026-11-27 14:56:23.158
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      3,8 ms   total =      3,8 ms
+
+!ENTRY TrialTimings - 14:56:23.158 1 0 2026-11-27 14:56:23.158
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      0,7 ms   total =      4,5 ms
+
+!ENTRY TrialTimings - 14:56:23.159 1 0 2026-11-27 14:56:23.159
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      1,1 ms   total =      5,6 ms
+
+!ENTRY TrialTimings - 14:56:23.166 1 0 2026-11-27 14:56:23.166
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =      6,9 ms   total =     12,5 ms
+
+!ENTRY TrialTimings - 14:56:23.167 1 0 2026-11-27 14:56:23.167
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,5 ms   total =     12,9 ms
+
+!ENTRY TrialTimings - 14:56:23.167 1 0 2026-11-27 14:56:23.167
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      0,6 ms   total =     13,6 ms
+
+!ENTRY TrialTimings - 14:56:47.701 1 0 2026-11-27 14:56:47.701
+!MESSAGE [TIMING] RunProcessJob started (process loaded)        step =  24533,5 ms   total =  24547,1 ms
+
+!ENTRY TrialTimings - 14:56:49.519 1 0 2026-11-27 14:56:49.519
+!MESSAGE [TIMING] Process.preExecute()                          step =   1819,4 ms   total =  26366,5 ms
+
+!ENTRY TrialTimings - 14:56:49.520 1 0 2026-11-27 14:56:49.520
+!MESSAGE [TIMING] UI thread available (syncExec wait)           step =      0,4 ms   total =  26366,9 ms
+
+!ENTRY TrialTimings - 14:56:49.522 1 0 2026-11-27 14:56:49.523
+!MESSAGE [TIMING] RealTimeChartsView.updateCharts()             step =      2,7 ms   total =  26369,6 ms
+
+!ENTRY TrialTimings - 14:56:49.524 1 0 2026-11-27 14:56:49.524
+!MESSAGE [TIMING] ADWinProcess.boot()                           step =      1,8 ms   total =  26371,4 ms
+
+!ENTRY TrialTimings - 14:56:49.532 1 0 2026-11-27 14:56:49.532
+!MESSAGE [TIMING] ADWinProcess.loadProcess()                    step =      7,9 ms   total =  26379,3 ms
+
+!ENTRY TrialTimings - 14:56:49.535 1 0 2026-11-27 14:56:49.535
+!MESSAGE [TIMING] ADWinProcess.open() (channels files)          step =      3,1 ms   total =  26382,4 ms
+
+!ENTRY TrialTimings - 14:56:49.535 1 0 2026-11-27 14:56:49.536
+!MESSAGE [TIMING] ADWinProcess.pushParametersToADWinProcess()   step =      0,4 ms   total =  26382,8 ms
+
+!ENTRY TrialTimings - 14:56:49.539 1 0 2026-11-27 14:56:49.539
+!MESSAGE [TIMING] Start_Process                                 step =      3,6 ms   total =  26386,3 ms
+
+!ENTRY TrialTimings - 14:56:49.540 1 0 2026-11-27 14:56:49.540
+!MESSAGE [TIMING] first real-time loop iteration                     0,4 ms after Start_Process
+
+!ENTRY TrialTimings - 14:56:49.563 1 0 2026-11-27 14:56:49.563
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               23,7 ms after Start_Process
+
+!ENTRY TrialTimings - 14:56:52.012 1 0 2026-11-27 14:56:52.012
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 16,2 ms, longest interval without points added to the charts = 50,6 ms
+    charts : points added to the series    calls =     52   total =       0,9 ms   mean/call =   0,018 ms   max/call =     0,0 ms
+    charts : OpenGL rendering (one frame)  calls =    148   total =     132,0 ms   mean/call =   0,892 ms   max/call =     2,8 ms
+
+!ENTRY TrialTimings - 14:56:52.013 1 0 2026-11-27 14:56:52.013
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 14:56:52.013 1 0 2026-11-27 14:56:52.013
+!MESSAGE [TIMING] real-time loop : 2196 iterations, last = 1,0 ms, max = 6,9 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 14:56:52.014 1 0 2026-11-27 14:56:52.014
+!MESSAGE [TIMING] real-time loop parts (2196 iterations, mean iteration = 1,13 ms) :
+    Process_Status                         calls =   2196   total =     389,8 ms ( 15,8 %)   mean/call =   0,177 ms   max/call =     4,9 ms   mean/iteration =   0,18 ms
+    Get_Par_Block (data loss counters)     calls =   2196   total =     530,6 ms ( 21,5 %)   mean/call =   0,242 ms   max/call =     0,4 ms   mean/iteration =   0,24 ms
+    Fifo_Full                              calls =   2196   total =     321,1 ms ( 13,0 %)   mean/call =   0,146 ms   max/call =     0,4 ms   mean/iteration =   0,15 ms
+    GetFifo_Float                          calls =   2156   total =    1160,7 ms ( 47,0 %)   mean/call =   0,538 ms   max/call =     4,6 ms   mean/iteration =   0,53 ms   samples/call = 143,1
+    addSamples (copy + file queue)         calls =  36652   total =      20,0 ms (  0,8 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =   2199   total =       6,2 ms (  0,2 %)   mean/call =   0,003 ms   max/call =     0,2 ms   mean/iteration =   0,00 ms
+    generation                             calls =   2196   total =       2,0 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =   2196   total =       3,7 ms (  0,1 %)   mean/call =   0,002 ms   max/call =     0,1 ms   mean/iteration =   0,00 ms
+    status line (Get_FPar + Workload)      calls =     13   total =       6,2 ms (  0,2 %)   mean/call =   0,474 ms   max/call =     0,5 ms   mean/iteration =   0,00 ms
+    other (not measured)                                    total =      31,5 ms (  1,3 %)                                                mean/iteration =   0,01 ms
+
+!ENTRY TrialTimings - 14:56:52.014 1 0 2026-11-27 14:56:52.015
+!MESSAGE [TIMING] ADwin INIT section duration : 23,396 ms (7018941 ticks)
+
+!ENTRY TrialTimings - 14:56:52.017 1 0 2026-11-27 14:56:52.017
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      4,0 ms   total =      4,0 ms
+
+!ENTRY TrialTimings - 14:56:52.017 1 0 2026-11-27 14:56:52.017
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      0,6 ms   total =      4,6 ms
+
+!ENTRY TrialTimings - 14:56:52.018 1 0 2026-11-27 14:56:52.018
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      0,7 ms   total =      5,4 ms
+
+!ENTRY TrialTimings - 14:56:52.024 1 0 2026-11-27 14:56:52.024
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =      6,0 ms   total =     11,4 ms
+
+!ENTRY TrialTimings - 14:56:52.024 1 0 2026-11-27 14:56:52.024
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,4 ms   total =     11,8 ms
+
+!ENTRY TrialTimings - 14:56:52.025 1 0 2026-11-27 14:56:52.025
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      0,5 ms   total =     12,2 ms
+
+!ENTRY TrialTimings - 14:59:57.244 1 0 2026-11-27 14:59:57.244
+!MESSAGE [TIMING] RunProcessJob started (process loaded)        step = 185218,6 ms   total = 185230,8 ms
+
+!ENTRY TrialTimings - 14:59:59.309 1 0 2026-11-27 14:59:59.309
+!MESSAGE [TIMING] Process.preExecute()                          step =   2064,9 ms   total = 187295,7 ms
+
+!ENTRY TrialTimings - 14:59:59.309 1 0 2026-11-27 14:59:59.309
+!MESSAGE [TIMING] UI thread available (syncExec wait)           step =      0,4 ms   total = 187296,1 ms
+
+!ENTRY TrialTimings - 14:59:59.311 1 0 2026-11-27 14:59:59.312
+!MESSAGE [TIMING] RealTimeChartsView.updateCharts()             step =      2,2 ms   total = 187298,3 ms
+
+!ENTRY TrialTimings - 14:59:59.313 1 0 2026-11-27 14:59:59.313
+!MESSAGE [TIMING] ADWinProcess.boot()                           step =      1,8 ms   total = 187300,2 ms
+
+!ENTRY TrialTimings - 14:59:59.319 1 0 2026-11-27 14:59:59.319
+!MESSAGE [TIMING] ADWinProcess.loadProcess()                    step =      6,0 ms   total = 187306,2 ms
+
+!ENTRY TrialTimings - 14:59:59.323 1 0 2026-11-27 14:59:59.323
+!MESSAGE [TIMING] ADWinProcess.open() (channels files)          step =      3,5 ms   total = 187309,6 ms
+
+!ENTRY TrialTimings - 14:59:59.323 1 0 2026-11-27 14:59:59.323
+!MESSAGE [TIMING] ADWinProcess.pushParametersToADWinProcess()   step =      0,3 ms   total = 187309,9 ms
+
+!ENTRY TrialTimings - 14:59:59.324 1 0 2026-11-27 14:59:59.324
+!MESSAGE [TIMING] Start_Process                                 step =      0,7 ms   total = 187310,6 ms
+
+!ENTRY TrialTimings - 14:59:59.324 1 0 2026-11-27 14:59:59.324
+!MESSAGE [TIMING] first real-time loop iteration                     0,3 ms after Start_Process
+
+!ENTRY TrialTimings - 14:59:59.349 1 0 2026-11-27 14:59:59.349
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               24,9 ms after Start_Process
+
+!ENTRY TrialTimings - 15:00:10.934 1 0 2026-11-27 15:00:10.934
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 17,1 ms, longest interval without points added to the charts = 50,6 ms
+    charts : points added to the series    calls =    247   total =       4,4 ms   mean/call =   0,018 ms   max/call =     0,0 ms
+    charts : OpenGL rendering (one frame)  calls =    694   total =     826,8 ms   mean/call =   1,191 ms   max/call =     3,1 ms
+
+!ENTRY TrialTimings - 15:00:10.934 1 0 2026-11-27 15:00:10.935
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 15:00:10.935 1 0 2026-11-27 15:00:10.935
+!MESSAGE [TIMING] real-time loop : 10493 iterations, last = 1,1 ms, max = 16,0 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 15:00:10.935 1 0 2026-11-27 15:00:10.936
+!MESSAGE [TIMING] real-time loop parts (10493 iterations, mean iteration = 1,11 ms) :
+    Process_Status                         calls =  10493   total =    1807,2 ms ( 15,6 %)   mean/call =   0,172 ms   max/call =     1,0 ms   mean/iteration =   0,17 ms
+    Get_Par_Block (data loss counters)     calls =  10493   total =    2515,7 ms ( 21,7 %)   mean/call =   0,240 ms   max/call =    11,0 ms   mean/iteration =   0,24 ms
+    Fifo_Full                              calls =  10493   total =    1479,4 ms ( 12,7 %)   mean/call =   0,141 ms   max/call =     1,6 ms   mean/iteration =   0,14 ms
+    GetFifo_Float                          calls =  10452   total =    5497,1 ms ( 47,4 %)   mean/call =   0,526 ms   max/call =     3,0 ms   mean/iteration =   0,52 ms   samples/call = 139,6
+    addSamples (copy + file queue)         calls = 177684   total =      87,7 ms (  0,8 %)   mean/call =   0,000 ms   max/call =     0,0 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =  10496   total =      28,5 ms (  0,2 %)   mean/call =   0,003 ms   max/call =     0,3 ms   mean/iteration =   0,00 ms
+    generation                             calls =  10493   total =       9,0 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =  10493   total =      17,1 ms (  0,1 %)   mean/call =   0,002 ms   max/call =     0,1 ms   mean/iteration =   0,00 ms
+    status line (Get_FPar + Workload)      calls =     58   total =      27,0 ms (  0,2 %)   mean/call =   0,466 ms   max/call =     0,6 ms   mean/iteration =   0,00 ms
+    other (not measured)                                    total =     139,5 ms (  1,2 %)                                                mean/iteration =   0,01 ms
+
+!ENTRY TrialTimings - 15:00:10.936 1 0 2026-11-27 15:00:10.936
+!MESSAGE [TIMING] ADwin INIT section duration : 24,287 ms (7286129 ticks)
+
+!ENTRY TrialTimings - 15:00:10.938 1 0 2026-11-27 15:00:10.938
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      3,4 ms   total =      3,4 ms
+
+!ENTRY TrialTimings - 15:00:10.939 1 0 2026-11-27 15:00:10.939
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      0,6 ms   total =      4,1 ms
+
+!ENTRY TrialTimings - 15:00:10.940 1 0 2026-11-27 15:00:10.940
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      1,1 ms   total =      5,2 ms
+
+!ENTRY TrialTimings - 15:00:10.946 1 0 2026-11-27 15:00:10.947
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =      6,8 ms   total =     12,0 ms
+
+!ENTRY TrialTimings - 15:00:10.947 1 0 2026-11-27 15:00:10.947
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,4 ms   total =     12,4 ms
+
+!ENTRY TrialTimings - 15:00:10.948 1 0 2026-11-27 15:00:10.948
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      0,7 ms   total =     13,1 ms
+
+!ENTRY TrialTimings - 15:01:36.061 1 0 2026-11-27 15:01:36.061
+!MESSAGE [TIMING] RunProcessJob started (process loaded)        step =  85113,3 ms   total =  85126,4 ms
+
+!ENTRY TrialTimings - 15:01:37.793 1 0 2026-11-27 15:01:37.794
+!MESSAGE [TIMING] Process.preExecute()                          step =   1733,3 ms   total =  86859,6 ms
+
+!ENTRY TrialTimings - 15:01:37.794 1 0 2026-11-27 15:01:37.794
+!MESSAGE [TIMING] UI thread available (syncExec wait)           step =      0,4 ms   total =  86860,0 ms
+
+!ENTRY TrialTimings - 15:01:37.796 1 0 2026-11-27 15:01:37.796
+!MESSAGE [TIMING] RealTimeChartsView.updateCharts()             step =      2,3 ms   total =  86862,3 ms
+
+!ENTRY TrialTimings - 15:01:37.798 1 0 2026-11-27 15:01:37.798
+!MESSAGE [TIMING] ADWinProcess.boot()                           step =      1,7 ms   total =  86864,0 ms
+
+!ENTRY TrialTimings - 15:01:37.804 1 0 2026-11-27 15:01:37.804
+!MESSAGE [TIMING] ADWinProcess.loadProcess()                    step =      6,1 ms   total =  86870,1 ms
+
+!ENTRY TrialTimings - 15:01:37.807 1 0 2026-11-27 15:01:37.807
+!MESSAGE [TIMING] ADWinProcess.open() (channels files)          step =      2,7 ms   total =  86872,8 ms
+
+!ENTRY TrialTimings - 15:01:37.807 1 0 2026-11-27 15:01:37.807
+!MESSAGE [TIMING] ADWinProcess.pushParametersToADWinProcess()   step =      0,3 ms   total =  86873,1 ms
+
+!ENTRY TrialTimings - 15:01:37.808 1 0 2026-11-27 15:01:37.808
+!MESSAGE [TIMING] Start_Process                                 step =      0,7 ms   total =  86873,7 ms
+
+!ENTRY TrialTimings - 15:01:37.808 1 0 2026-11-27 15:01:37.808
+!MESSAGE [TIMING] first real-time loop iteration                     0,3 ms after Start_Process
+
+!ENTRY TrialTimings - 15:01:37.832 1 0 2026-11-27 15:01:37.832
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               24,0 ms after Start_Process
+
+!ENTRY TrialTimings - 15:01:40.290 1 0 2026-11-27 15:01:40.290
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 15,9 ms, longest interval without points added to the charts = 53,8 ms
+    charts : points added to the series    calls =     52   total =       0,9 ms   mean/call =   0,018 ms   max/call =     0,0 ms
+    charts : OpenGL rendering (one frame)  calls =    147   total =     123,3 ms   mean/call =   0,839 ms   max/call =     2,1 ms
+
+!ENTRY TrialTimings - 15:01:40.290 1 0 2026-11-27 15:01:40.291
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 15:01:40.291 1 0 2026-11-27 15:01:40.291
+!MESSAGE [TIMING] real-time loop : 2247 iterations, last = 1,0 ms, max = 5,9 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 15:01:40.291 1 0 2026-11-27 15:01:40.291
+!MESSAGE [TIMING] real-time loop parts (2247 iterations, mean iteration = 1,10 ms) :
+    Process_Status                         calls =   2247   total =     391,3 ms ( 15,8 %)   mean/call =   0,174 ms   max/call =     1,6 ms   mean/iteration =   0,17 ms
+    Get_Par_Block (data loss counters)     calls =   2247   total =     531,8 ms ( 21,4 %)   mean/call =   0,237 ms   max/call =     0,9 ms   mean/iteration =   0,24 ms
+    Fifo_Full                              calls =   2247   total =     324,7 ms ( 13,1 %)   mean/call =   0,144 ms   max/call =     3,9 ms   mean/iteration =   0,14 ms
+    GetFifo_Float                          calls =   2218   total =    1167,2 ms ( 47,1 %)   mean/call =   0,526 ms   max/call =     1,4 ms   mean/iteration =   0,52 ms   samples/call = 139,6
+    addSamples (copy + file queue)         calls =  37706   total =      18,7 ms (  0,8 %)   mean/call =   0,000 ms   max/call =     0,0 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =   2250   total =       6,0 ms (  0,2 %)   mean/call =   0,003 ms   max/call =     0,3 ms   mean/iteration =   0,00 ms
+    generation                             calls =   2247   total =       1,9 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =   2247   total =       3,4 ms (  0,1 %)   mean/call =   0,002 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    status line (Get_FPar + Workload)      calls =     13   total =       6,2 ms (  0,3 %)   mean/call =   0,478 ms   max/call =     0,6 ms   mean/iteration =   0,00 ms
+    other (not measured)                                    total =      29,5 ms (  1,2 %)                                                mean/iteration =   0,01 ms
+
+!ENTRY TrialTimings - 15:01:40.292 1 0 2026-11-27 15:01:40.292
+!MESSAGE [TIMING] ADwin INIT section duration : 23,544 ms (7063241 ticks)
+
+!ENTRY TrialTimings - 15:01:40.294 1 0 2026-11-27 15:01:40.294
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      3,2 ms   total =      3,2 ms
+
+!ENTRY TrialTimings - 15:01:40.294 1 0 2026-11-27 15:01:40.294
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      0,7 ms   total =      3,9 ms
+
+!ENTRY TrialTimings - 15:01:40.296 1 0 2026-11-27 15:01:40.296
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      1,5 ms   total =      5,4 ms
+
+!ENTRY TrialTimings - 15:01:40.302 1 0 2026-11-27 15:01:40.303
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =      6,6 ms   total =     12,0 ms
+
+!ENTRY TrialTimings - 15:01:40.303 1 0 2026-11-27 15:01:40.303
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,4 ms   total =     12,4 ms
+
+!ENTRY TrialTimings - 15:01:40.303 1 0 2026-11-27 15:01:40.303
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      0,5 ms   total =     12,9 ms
+
+!ENTRY TrialTimings - 15:07:46.948 1 0 2026-11-27 15:07:46.948
+!MESSAGE [TIMING] RunProcessJob started (process loaded)        step = 366644,9 ms   total = 366657,9 ms
+
+!ENTRY TrialTimings - 15:07:48.400 1 0 2026-11-27 15:07:48.400
+!MESSAGE [TIMING] Process.preExecute()                          step =   1452,2 ms   total = 368110,0 ms
+
+!ENTRY TrialTimings - 15:07:48.400 1 0 2026-11-27 15:07:48.400
+!MESSAGE [TIMING] UI thread available (syncExec wait)           step =      0,4 ms   total = 368110,4 ms
+
+!ENTRY TrialTimings - 15:07:48.403 1 0 2026-11-27 15:07:48.403
+!MESSAGE [TIMING] RealTimeChartsView.updateCharts()             step =      2,6 ms   total = 368113,0 ms
+
+!ENTRY TrialTimings - 15:07:48.405 1 0 2026-11-27 15:07:48.405
+!MESSAGE [TIMING] ADWinProcess.boot()                           step =      2,0 ms   total = 368115,0 ms
+
+!ENTRY TrialTimings - 15:07:48.411 1 0 2026-11-27 15:07:48.411
+!MESSAGE [TIMING] ADWinProcess.loadProcess()                    step =      5,9 ms   total = 368120,9 ms
+
+!ENTRY TrialTimings - 15:07:48.413 1 0 2026-11-27 15:07:48.414
+!MESSAGE [TIMING] ADWinProcess.open() (channels files)          step =      2,6 ms   total = 368123,5 ms
+
+!ENTRY TrialTimings - 15:07:48.414 1 0 2026-11-27 15:07:48.414
+!MESSAGE [TIMING] ADWinProcess.pushParametersToADWinProcess()   step =      0,3 ms   total = 368123,8 ms
+
+!ENTRY TrialTimings - 15:07:48.414 1 0 2026-11-27 15:07:48.414
+!MESSAGE [TIMING] Start_Process                                 step =      0,7 ms   total = 368124,5 ms
+
+!ENTRY TrialTimings - 15:07:48.415 1 0 2026-11-27 15:07:48.415
+!MESSAGE [TIMING] first real-time loop iteration                     0,3 ms after Start_Process
+
+!ENTRY TrialTimings - 15:07:48.440 1 0 2026-11-27 15:07:48.440
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               24,8 ms after Start_Process
+
+!ENTRY TrialTimings - 15:08:00.033 1 0 2026-11-27 15:08:00.033
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 17,7 ms, longest interval without points added to the charts = 54,7 ms
+    charts : points added to the series    calls =    247   total =       4,3 ms   mean/call =   0,018 ms   max/call =     0,0 ms
+    charts : OpenGL rendering (one frame)  calls =    696   total =     889,9 ms   mean/call =   1,279 ms   max/call =     3,6 ms
+
+!ENTRY TrialTimings - 15:08:00.034 1 0 2026-11-27 15:08:00.034
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 15:08:00.034 1 0 2026-11-27 15:08:00.035
+!MESSAGE [TIMING] real-time loop : 10622 iterations, last = 0,6 ms, max = 6,1 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 15:08:00.035 1 0 2026-11-27 15:08:00.035
+!MESSAGE [TIMING] real-time loop parts (10622 iterations, mean iteration = 1,09 ms) :
+    Process_Status                         calls =  10622   total =    1747,0 ms ( 15,0 %)   mean/call =   0,164 ms   max/call =     2,2 ms   mean/iteration =   0,16 ms
+    Get_Par_Block (data loss counters)     calls =  10622   total =    2550,1 ms ( 22,0 %)   mean/call =   0,240 ms   max/call =     3,1 ms   mean/iteration =   0,24 ms
+    Fifo_Full                              calls =  10622   total =    1479,6 ms ( 12,7 %)   mean/call =   0,139 ms   max/call =     2,0 ms   mean/iteration =   0,14 ms
+    GetFifo_Float                          calls =  10577   total =    5542,6 ms ( 47,7 %)   mean/call =   0,524 ms   max/call =     1,7 ms   mean/iteration =   0,52 ms   samples/call = 138,1
+    addSamples (copy + file queue)         calls = 179809   total =      81,8 ms (  0,7 %)   mean/call =   0,000 ms   max/call =     0,0 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =  10625   total =      30,2 ms (  0,3 %)   mean/call =   0,003 ms   max/call =     0,2 ms   mean/iteration =   0,00 ms
+    generation                             calls =  10622   total =       8,7 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =  10622   total =      16,8 ms (  0,1 %)   mean/call =   0,002 ms   max/call =     0,1 ms   mean/iteration =   0,00 ms
+    status line (Get_FPar + Workload)      calls =     58   total =      26,8 ms (  0,2 %)   mean/call =   0,462 ms   max/call =     0,6 ms   mean/iteration =   0,00 ms
+    other (not measured)                                    total =     133,7 ms (  1,2 %)                                                mean/iteration =   0,01 ms
+
+!ENTRY TrialTimings - 15:08:00.035 1 0 2026-11-27 15:08:00.036
+!MESSAGE [TIMING] ADwin INIT section duration : 24,072 ms (7221714 ticks)
+
+!ENTRY TrialTimings - 15:08:00.037 1 0 2026-11-27 15:08:00.037
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      3,3 ms   total =      3,3 ms
+
+!ENTRY TrialTimings - 15:08:00.038 1 0 2026-11-27 15:08:00.038
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      0,7 ms   total =      4,0 ms
+
+!ENTRY TrialTimings - 15:08:00.039 1 0 2026-11-27 15:08:00.039
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      1,2 ms   total =      5,2 ms
+
+!ENTRY TrialTimings - 15:08:00.045 1 0 2026-11-27 15:08:00.046
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =      6,3 ms   total =     11,4 ms
+
+!ENTRY TrialTimings - 15:08:00.046 1 0 2026-11-27 15:08:00.046
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,4 ms   total =     11,8 ms
+
+!ENTRY TrialTimings - 15:08:00.047 1 0 2026-11-27 15:08:00.047
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      0,9 ms   total =     12,7 ms
+
+!ENTRY TrialTimings - 15:08:06.148 1 0 2026-11-27 15:08:06.148
+!MESSAGE [TIMING] RunProcessJob started (process loaded)        step =   6101,6 ms   total =   6114,3 ms
+
+!ENTRY TrialTimings - 15:08:07.262 1 0 2026-11-27 15:08:07.262
+!MESSAGE [TIMING] Process.preExecute()                          step =   1113,5 ms   total =   7227,8 ms
+
+!ENTRY TrialTimings - 15:08:07.262 1 0 2026-11-27 15:08:07.263
+!MESSAGE [TIMING] UI thread available (syncExec wait)           step =      0,4 ms   total =   7228,2 ms
+
+!ENTRY TrialTimings - 15:08:07.265 1 0 2026-11-27 15:08:07.265
+!MESSAGE [TIMING] RealTimeChartsView.updateCharts()             step =      2,4 ms   total =   7230,6 ms
+
+!ENTRY TrialTimings - 15:08:07.275 1 0 2026-11-27 15:08:07.275
+!MESSAGE [TIMING] ADWinProcess.boot()                           step =     10,2 ms   total =   7240,8 ms
+
+!ENTRY TrialTimings - 15:08:07.281 1 0 2026-11-27 15:08:07.281
+!MESSAGE [TIMING] ADWinProcess.loadProcess()                    step =      6,2 ms   total =   7247,0 ms
+
+!ENTRY TrialTimings - 15:08:07.284 1 0 2026-11-27 15:08:07.284
+!MESSAGE [TIMING] ADWinProcess.open() (channels files)          step =      2,5 ms   total =   7249,4 ms
+
+!ENTRY TrialTimings - 15:08:07.284 1 0 2026-11-27 15:08:07.284
+!MESSAGE [TIMING] ADWinProcess.pushParametersToADWinProcess()   step =      0,3 ms   total =   7249,7 ms
+
+!ENTRY TrialTimings - 15:08:07.285 1 0 2026-11-27 15:08:07.285
+!MESSAGE [TIMING] Start_Process                                 step =      0,6 ms   total =   7250,3 ms
+
+!ENTRY TrialTimings - 15:08:07.285 1 0 2026-11-27 15:08:07.285
+!MESSAGE [TIMING] first real-time loop iteration                     0,3 ms after Start_Process
+
+!ENTRY TrialTimings - 15:08:07.309 1 0 2026-11-27 15:08:07.309
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               24,0 ms after Start_Process
+
+!ENTRY TrialTimings - 15:08:09.764 1 0 2026-11-27 15:08:09.765
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 15,9 ms, longest interval without points added to the charts = 49,3 ms
+    charts : points added to the series    calls =     52   total =       0,9 ms   mean/call =   0,018 ms   max/call =     0,0 ms
+    charts : OpenGL rendering (one frame)  calls =    148   total =     149,5 ms   mean/call =   1,010 ms   max/call =     2,1 ms
+
+!ENTRY TrialTimings - 15:08:09.765 1 0 2026-11-27 15:08:09.765
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 15:08:09.765 1 0 2026-11-27 15:08:09.766
+!MESSAGE [TIMING] real-time loop : 2327 iterations, last = 1,2 ms, max = 1,6 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 15:08:09.766 1 0 2026-11-27 15:08:09.766
+!MESSAGE [TIMING] real-time loop parts (2327 iterations, mean iteration = 1,07 ms) :
+    Process_Status                         calls =   2327   total =     380,2 ms ( 15,3 %)   mean/call =   0,163 ms   max/call =     0,3 ms   mean/iteration =   0,16 ms
+    Get_Par_Block (data loss counters)     calls =   2327   total =     545,6 ms ( 22,0 %)   mean/call =   0,234 ms   max/call =     1,0 ms   mean/iteration =   0,23 ms
+    Fifo_Full                              calls =   2327   total =     314,3 ms ( 12,7 %)   mean/call =   0,135 ms   max/call =     0,2 ms   mean/iteration =   0,14 ms
+    GetFifo_Float                          calls =   2286   total =    1175,7 ms ( 47,4 %)   mean/call =   0,514 ms   max/call =     0,9 ms   mean/iteration =   0,51 ms   samples/call = 135,4
+    addSamples (copy + file queue)         calls =  38862   total =      16,7 ms (  0,7 %)   mean/call =   0,000 ms   max/call =     0,0 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =   2330   total =       6,4 ms (  0,3 %)   mean/call =   0,003 ms   max/call =     0,3 ms   mean/iteration =   0,00 ms
+    generation                             calls =   2327   total =       2,1 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =   2327   total =       3,4 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    status line (Get_FPar + Workload)      calls =     13   total =       6,1 ms (  0,2 %)   mean/call =   0,468 ms   max/call =     0,5 ms   mean/iteration =   0,00 ms
+    other (not measured)                                    total =      29,3 ms (  1,2 %)                                                mean/iteration =   0,01 ms
+
+!ENTRY TrialTimings - 15:08:09.766 1 0 2026-11-27 15:08:09.767
+!MESSAGE [TIMING] ADwin INIT section duration : 23,399 ms (7019745 ticks)
+
+!ENTRY TrialTimings - 15:08:09.768 1 0 2026-11-27 15:08:09.768
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      3,2 ms   total =      3,2 ms
+
+!ENTRY TrialTimings - 15:08:09.769 1 0 2026-11-27 15:08:09.769
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      0,6 ms   total =      3,8 ms
+
+!ENTRY TrialTimings - 15:08:09.771 1 0 2026-11-27 15:08:09.771
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      2,1 ms   total =      5,9 ms
+
+!ENTRY TrialTimings - 15:08:09.777 1 0 2026-11-27 15:08:09.777
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =      5,9 ms   total =     11,8 ms
+
+!ENTRY TrialTimings - 15:08:09.777 1 0 2026-11-27 15:08:09.778
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,5 ms   total =     12,3 ms
+
+!ENTRY TrialTimings - 15:08:09.778 1 0 2026-11-27 15:08:09.778
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      0,5 ms   total =     12,9 ms
+
+!ENTRY TrialTimings - 15:08:23.884 1 0 2026-11-27 15:08:23.884
+!MESSAGE [TIMING] RunProcessJob started (process loaded)        step =  14105,4 ms   total =  14118,3 ms
+
+!ENTRY TrialTimings - 15:08:25.404 1 0 2026-11-27 15:08:25.404
+!MESSAGE [TIMING] Process.preExecute()                          step =   1519,8 ms   total =  15638,1 ms
+
+!ENTRY TrialTimings - 15:08:25.404 1 0 2026-11-27 15:08:25.404
+!MESSAGE [TIMING] UI thread available (syncExec wait)           step =      0,4 ms   total =  15638,5 ms
+
+!ENTRY TrialTimings - 15:08:25.407 1 0 2026-11-27 15:08:25.407
+!MESSAGE [TIMING] RealTimeChartsView.updateCharts()             step =      2,3 ms   total =  15640,8 ms
+
+!ENTRY TrialTimings - 15:08:25.408 1 0 2026-11-27 15:08:25.408
+!MESSAGE [TIMING] ADWinProcess.boot()                           step =      1,5 ms   total =  15642,3 ms
+
+!ENTRY TrialTimings - 15:08:25.414 1 0 2026-11-27 15:08:25.414
+!MESSAGE [TIMING] ADWinProcess.loadProcess()                    step =      5,8 ms   total =  15648,1 ms
+
+!ENTRY TrialTimings - 15:08:25.416 1 0 2026-11-27 15:08:25.417
+!MESSAGE [TIMING] ADWinProcess.open() (channels files)          step =      2,5 ms   total =  15650,6 ms
+
+!ENTRY TrialTimings - 15:08:25.417 1 0 2026-11-27 15:08:25.417
+!MESSAGE [TIMING] ADWinProcess.pushParametersToADWinProcess()   step =      0,3 ms   total =  15650,9 ms
+
+!ENTRY TrialTimings - 15:08:25.417 1 0 2026-11-27 15:08:25.417
+!MESSAGE [TIMING] Start_Process                                 step =      0,7 ms   total =  15651,6 ms
+
+!ENTRY TrialTimings - 15:08:25.418 1 0 2026-11-27 15:08:25.418
+!MESSAGE [TIMING] first real-time loop iteration                     0,3 ms after Start_Process
+
+!ENTRY TrialTimings - 15:08:25.442 1 0 2026-11-27 15:08:25.443
+!MESSAGE [TIMING] first non CAN data (medianDIO_HEND)               24,6 ms after Start_Process
+
+!ENTRY TrialTimings - 15:08:37.033 1 0 2026-11-27 15:08:37.033
+!MESSAGE [TIMING] user interface thread during the trial : blocked 0 times more than 80 ms, longest delay of the watchdog = 16,4 ms, longest interval without points added to the charts = 52,9 ms
+    charts : points added to the series    calls =    247   total =       4,4 ms   mean/call =   0,018 ms   max/call =     0,0 ms
+    charts : OpenGL rendering (one frame)  calls =    696   total =     795,9 ms   mean/call =   1,144 ms   max/call =     3,4 ms
+
+!ENTRY TrialTimings - 15:08:37.033 1 0 2026-11-27 15:08:37.033
+!MESSAGE [TIMING] process ended (t = 0)
+
+!ENTRY TrialTimings - 15:08:37.033 1 0 2026-11-27 15:08:37.033
+!MESSAGE [TIMING] real-time loop : 10753 iterations, last = 1,2 ms, max = 12,4 ms (the end is detected up to one iteration late)
+
+!ENTRY TrialTimings - 15:08:37.034 1 0 2026-11-27 15:08:37.034
+!MESSAGE [TIMING] real-time loop parts (10753 iterations, mean iteration = 1,08 ms) :
+    Process_Status                         calls =  10753   total =    1778,3 ms ( 15,3 %)   mean/call =   0,165 ms   max/call =     1,0 ms   mean/iteration =   0,17 ms
+    Get_Par_Block (data loss counters)     calls =  10753   total =    2527,2 ms ( 21,8 %)   mean/call =   0,235 ms   max/call =     5,4 ms   mean/iteration =   0,24 ms
+    Fifo_Full                              calls =  10753   total =    1456,7 ms ( 12,5 %)   mean/call =   0,135 ms   max/call =     1,0 ms   mean/iteration =   0,14 ms
+    GetFifo_Float                          calls =  10710   total =    5553,5 ms ( 47,8 %)   mean/call =   0,519 ms   max/call =     5,6 ms   mean/iteration =   0,52 ms   samples/call = 136,4
+    addSamples (copy + file queue)         calls = 182070   total =      82,2 ms (  0,7 %)   mean/call =   0,000 ms   max/call =     0,0 ms   mean/iteration =   0,01 ms
+    diary (appendToEventDiary)             calls =  10756   total =      29,8 ms (  0,3 %)   mean/call =   0,003 ms   max/call =     0,2 ms   mean/iteration =   0,00 ms
+    generation                             calls =  10753   total =       9,6 ms (  0,1 %)   mean/call =   0,001 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    transfer to charts (notifyChannelObservers) calls =  10753   total =      16,5 ms (  0,1 %)   mean/call =   0,002 ms   max/call =     0,0 ms   mean/iteration =   0,00 ms
+    status line (Get_FPar + Workload)      calls =     58   total =      26,5 ms (  0,2 %)   mean/call =   0,457 ms   max/call =     0,6 ms   mean/iteration =   0,00 ms
+    other (not measured)                                    total =     134,1 ms (  1,2 %)                                                mean/iteration =   0,01 ms
+
+!ENTRY TrialTimings - 15:08:37.034 1 0 2026-11-27 15:08:37.034
+!MESSAGE [TIMING] ADwin INIT section duration : 24,045 ms (7213396 ticks)
+
+!ENTRY TrialTimings - 15:08:37.036 1 0 2026-11-27 15:08:37.036
+!MESSAGE [TIMING] ADWinProcess.close() (channels files)         step =      3,0 ms   total =      3,0 ms
+
+!ENTRY TrialTimings - 15:08:37.037 1 0 2026-11-27 15:08:37.037
+!MESSAGE [TIMING] RealTimeLoopJob finished                      step =      0,5 ms   total =      3,5 ms
+
+!ENTRY TrialTimings - 15:08:37.038 1 0 2026-11-27 15:08:37.038
+!MESSAGE [TIMING] Real-time charts : last samples displayed     step =      1,7 ms   total =      5,2 ms
+
+!ENTRY TrialTimings - 15:08:37.044 1 0 2026-11-27 15:08:37.044
+!MESSAGE [TIMING] Process.postExecute() (files, diary, markers) step =      5,9 ms   total =     11,1 ms
+
+!ENTRY TrialTimings - 15:08:37.044 1 0 2026-11-27 15:08:37.045
+!MESSAGE [TIMING] RunProcessJob joined                          step =      0,3 ms   total =     11,4 ms
+
+!ENTRY TrialTimings - 15:08:37.045 1 0 2026-11-27 15:08:37.045
+!MESSAGE [TIMING] Trial validation + next trial (dialogs included) step =      0,5 ms   total =     11,9 ms
+
+!ENTRY DocometreApplication - 15:09:04.642 1 0 2026-11-27 15:09:04.642
+!MESSAGE createAndRunWorkbench return code : 0
+!SESSION 2026-11-30 08:48:35.582 -----------------------------------------------
+eclipse.buildId=4.35v20250228-0140 - 2025-03
+java.version=21.0.6
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=fr_FR
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY DocometreApplication - 08:48:46.127 1 0 2026-11-30 08:48:46.129
+!MESSAGE Répertoire de travail : C:\Users\buloup\Documents\GIT\Interface_IAI\DOCO_W
+
+!ENTRY ApplicationWorkbenchWindowAdvisor - 08:48:46.146 1 0 2026-11-30 08:48:46.147
+!MESSAGE Locale : fr_FR
+
+!ENTRY ApplicationWorkbenchWindowAdvisor - 08:48:46.147 1 0 2026-11-30 08:48:46.147
+!MESSAGE Répertoire d'exécution : C:\Users\buloup\Desktop\Docometre
+
+!ENTRY org.eclipse.ui 2 2 2026-11-30 08:48:46.618
+!MESSAGE Invalid preference category path: org.eclipse.debug.ui.ConsolePreferencePage (bundle: org.eclipse.ui.console, page: org.eclipse.ui.internal.console.ansi.preferences.AnsiConsolePreferencePage)
+
+!ENTRY org.eclipse.ui 2 2 2026-11-30 08:48:46.618
+!MESSAGE Invalid preference category path: org.eclipse.ui.preferencePages.Workbench (bundle: org.eclipse.equinox.security.ui, page: org.eclipse.equinox.security.ui.category)
+
+!ENTRY Chart1DRenderer - 08:54:07.006 1 0 2026-11-30 08:54:07.006
+!MESSAGE OpenGL : NVIDIA GeForce RTX 3070/PCIe/SSE2 (NVIDIA Corporation) - 4.6 (Compat profile, arb, compat[ES2, ES3, ES31, ES32], FBO, hardware) - 4.6.0 NVIDIA 610.60 - swap interval 0
+
+!ENTRY ADWinProcess - 08:55:38.867 1 0 2026-11-30 08:55:38.867
+!MESSAGE 
+
+!ENTRY ADWinProcess - 08:55:38.868 1 0 2026-11-30 08:55:38.868
+!MESSAGE C:\Users\buloup\Desktop\Docometre>"C:\ADwin\ADbasic\ADbasicCompiler.exe" /M "C:\Users\buloup\Documents\GIT\Interface_IAI\DOCO_W\\IAI\BinSource\home.BAS" /A"C:\Users\buloup\Documents\GIT\Interface_IAI\DOCO_W\\IAI\BinSource\home" /SGII /P11  2>home.err 
+
+!ENTRY ADWinProcess - 08:55:39.025 1 0 2026-11-30 08:55:39.025
+!MESSAGE ADbasicCompiler Version 5.00.56 11.12.2024
+
+!ENTRY ADWinProcess - 08:55:39.025 1 0 2026-11-30 08:55:39.025
+!MESSAGE 0%
+
+!ENTRY ADWinProcess - 08:55:39.095 1 0 2026-11-30 08:55:39.095
+!MESSAGE 9%
+
+!ENTRY ADWinProcess - 08:55:39.152 1 0 2026-11-30 08:55:39.152
+!MESSAGE 35%
+
+!ENTRY ADWinProcess - 08:55:39.175 1 0 2026-11-30 08:55:39.175
+!MESSAGE 42%
+
+!ENTRY ADWinProcess - 08:55:39.214 1 0 2026-11-30 08:55:39.214
+!MESSAGE 45%
+
+!ENTRY ADWinProcess - 08:55:39.226 1 0 2026-11-30 08:55:39.227
+!MESSAGE 92%
+
+!ENTRY ADWinProcess - 08:55:39.293 1 0 2026-11-30 08:55:39.294
+!MESSAGE 96%
+
+!ENTRY ADWinProcess - 08:55:39.299 1 0 2026-11-30 08:55:39.300
+!MESSAGE Process compiled. Codesize: 12768 Workspacesize: 1440 Stacksize: 224 Byte 
+
+!ENTRY ADWinProcess - 08:55:39.306 1 0 2026-11-30 08:55:39.306
+!MESSAGE Version courante des librairies : 1.0.0.202611250858
+
+!ENTRY ADWinProcess - 08:55:39.306 1 0 2026-11-30 08:55:39.306
+!MESSAGE Version des librairies utilisée par la configuration d'acquisition : 1.0.0.202611250858
+
+!ENTRY Warning 2 0 2026-11-30 08:55:39.309
+!MESSAGE Dans le segment LOOP => IF Block sans branche "false" : "IF (time > 0.1) THEN"
+
+!ENTRY Warning 2 0 2026-11-30 08:55:39.312
+!MESSAGE Dans le segment LOOP => IF Block sans branche "false" : "IF (time_HEND_isOne > 0) THEN"
+
+!ENTRY CompileProcessAction - 08:55:39.317 1 0 2026-11-30 08:55:39.317
+!MESSAGE La compilation du processus "home" a réussi
+
+!ENTRY ADWinProcess - 08:55:39.357 1 0 2026-11-30 08:55:39.357
+!MESSAGE 
+
+!ENTRY ADWinProcess - 08:55:39.358 1 0 2026-11-30 08:55:39.358
+!MESSAGE C:\Users\buloup\Desktop\Docometre>"C:\ADwin\ADbasic\ADbasicCompiler.exe" /M "C:\Users\buloup\Documents\GIT\Interface_IAI\DOCO_W\\IAI\BinSource\move.BAS" /A"C:\Users\buloup\Documents\GIT\Interface_IAI\DOCO_W\\IAI\BinSource\move" /SGII /P11  2>move.err 
+
+!ENTRY ADWinProcess - 08:55:39.370 1 0 2026-11-30 08:55:39.370
+!MESSAGE ADbasicCompiler Version 5.00.56 11.12.2024
+
+!ENTRY ADWinProcess - 08:55:39.371 1 0 2026-11-30 08:55:39.371
+!MESSAGE 0%
+
+!ENTRY ADWinProcess - 08:55:39.404 1 0 2026-11-30 08:55:39.404
+!MESSAGE 9%
+
+!ENTRY ADWinProcess - 08:55:39.461 1 0 2026-11-30 08:55:39.461
+!MESSAGE 35%
+
+!ENTRY ADWinProcess - 08:55:39.467 1 0 2026-11-30 08:55:39.467
+!MESSAGE 42%
+
+!ENTRY ADWinProcess - 08:55:39.499 1 0 2026-11-30 08:55:39.499
+!MESSAGE 45%
+
+!ENTRY ADWinProcess - 08:55:39.512 1 0 2026-11-30 08:55:39.512
+!MESSAGE 92%
+
+!ENTRY ADWinProcess - 08:55:39.579 1 0 2026-11-30 08:55:39.579
+!MESSAGE 96%
+
+!ENTRY ADWinProcess - 08:55:39.585 1 0 2026-11-30 08:55:39.585
+!MESSAGE Process compiled. Codesize: 13568 Workspacesize: 1440 Stacksize: 208 Byte 
+
+!ENTRY ADWinProcess - 08:55:39.590 1 0 2026-11-30 08:55:39.590
+!MESSAGE Version courante des librairies : 1.0.0.202611250858
+
+!ENTRY ADWinProcess - 08:55:39.590 1 0 2026-11-30 08:55:39.590
+!MESSAGE Version des librairies utilisée par la configuration d'acquisition : 1.0.0.202611250858
+
+!ENTRY Warning 2 0 2026-11-30 08:55:39.592
+!MESSAGE Dans le segment LOOP => IF Block sans branche "false" : "IF (time >= 0.1) THEN"
+
+!ENTRY Warning 2 0 2026-11-30 08:55:39.594
+!MESSAGE Dans le segment LOOP => IF Block sans branche "false" : "IF (time > 0.2) THEN"
+
+!ENTRY Warning 2 0 2026-11-30 08:55:39.595
+!MESSAGE Dans le segment LOOP => IF Block sans branche "false" : "IF (time_INP_isOne > 0) THEN"
+
+!ENTRY CompileProcessAction - 08:55:39.597 1 0 2026-11-30 08:55:39.597
+!MESSAGE La compilation du processus "move" a réussi
+
+!ENTRY GLDataEditor - 08:56:18.906 1 0 2026-11-30 08:56:18.907
+!MESSAGE 2441 échantillons lus (A)
+
+!ENTRY GLDataEditor - 08:56:20.376 1 0 2026-11-30 08:56:20.377
+!MESSAGE 2441 échantillons lus (B)
+
+!ENTRY ADWinProcess - 09:19:07.983 1 0 2026-11-30 09:19:07.984
+!MESSAGE 
+
+!ENTRY ADWinProcess - 09:19:07.984 1 0 2026-11-30 09:19:07.984
+!MESSAGE C:\Users\buloup\Desktop\Docometre>"C:\ADwin\ADbasic\ADbasicCompiler.exe" /M "C:\Users\buloup\Documents\GIT\Interface_IAI\DOCO_W\\IAI\BinSource\home.BAS" /A"C:\Users\buloup\Documents\GIT\Interface_IAI\DOCO_W\\IAI\BinSource\home" /SGII /P11  2>home.err 
+
+!ENTRY ADWinProcess - 09:19:08.137 1 0 2026-11-30 09:19:08.137
+!MESSAGE ADbasicCompiler Version 5.00.56 11.12.2024
+
+!ENTRY ADWinProcess - 09:19:08.138 1 0 2026-11-30 09:19:08.138
+!MESSAGE 0%
+
+!ENTRY ADWinProcess - 09:19:08.193 1 0 2026-11-30 09:19:08.193
+!MESSAGE 9%
+
+!ENTRY ADWinProcess - 09:19:08.251 1 0 2026-11-30 09:19:08.252
+!MESSAGE 35%
+
+!ENTRY ADWinProcess - 09:19:08.267 1 0 2026-11-30 09:19:08.267
+!MESSAGE 42%
+
+!ENTRY ADWinProcess - 09:19:08.299 1 0 2026-11-30 09:19:08.299
+!MESSAGE 45%
+
+!ENTRY ADWinProcess - 09:19:08.311 1 0 2026-11-30 09:19:08.312
+!MESSAGE 92%
+
+!ENTRY ADWinProcess - 09:19:08.378 1 0 2026-11-30 09:19:08.378
+!MESSAGE 96%
+
+!ENTRY ADWinProcess - 09:19:08.385 1 0 2026-11-30 09:19:08.385
+!MESSAGE Process compiled. Codesize: 12784 Workspacesize: 1440 Stacksize: 224 Byte 
+
+!ENTRY ADWinProcess - 09:19:08.390 1 0 2026-11-30 09:19:08.390
+!MESSAGE Version courante des librairies : 1.0.0.202611250858
+
+!ENTRY ADWinProcess - 09:19:08.390 1 0 2026-11-30 09:19:08.390
+!MESSAGE Version des librairies utilisée par la configuration d'acquisition : 1.0.0.202611250858
+
+!ENTRY Warning 2 0 2026-11-30 09:19:08.391
+!MESSAGE Dans le segment LOOP => IF Block sans branche "false" : "IF (time > 0.1) THEN"
+
+!ENTRY Warning 2 0 2026-11-30 09:19:08.392
+!MESSAGE Dans le segment LOOP => IF Block sans branche "false" : "IF (time_HEND_isOne > 0) THEN"
+
+!ENTRY CompileProcessAction - 09:19:08.394 1 0 2026-11-30 09:19:08.394
+!MESSAGE La compilation du processus "home" a réussi
+
+!ENTRY ADWinProcess - 09:19:08.426 1 0 2026-11-30 09:19:08.426
+!MESSAGE 
+
+!ENTRY ADWinProcess - 09:19:08.426 1 0 2026-11-30 09:19:08.426
+!MESSAGE C:\Users\buloup\Desktop\Docometre>"C:\ADwin\ADbasic\ADbasicCompiler.exe" /M "C:\Users\buloup\Documents\GIT\Interface_IAI\DOCO_W\\IAI\BinSource\move.BAS" /A"C:\Users\buloup\Documents\GIT\Interface_IAI\DOCO_W\\IAI\BinSource\move" /SGII /P11  2>move.err 
+
+!ENTRY ADWinProcess - 09:19:08.438 1 0 2026-11-30 09:19:08.438
+!MESSAGE ADbasicCompiler Version 5.00.56 11.12.2024
+
+!ENTRY ADWinProcess - 09:19:08.438 1 0 2026-11-30 09:19:08.439
+!MESSAGE 0%
+
+!ENTRY ADWinProcess - 09:19:08.473 1 0 2026-11-30 09:19:08.473
+!MESSAGE 9%
+
+!ENTRY ADWinProcess - 09:19:08.530 1 0 2026-11-30 09:19:08.530
+!MESSAGE 35%
+
+!ENTRY ADWinProcess - 09:19:08.536 1 0 2026-11-30 09:19:08.536
+!MESSAGE 42%
+
+!ENTRY ADWinProcess - 09:19:08.567 1 0 2026-11-30 09:19:08.567
+!MESSAGE 45%
+
+!ENTRY ADWinProcess - 09:19:08.580 1 0 2026-11-30 09:19:08.580
+!MESSAGE 92%
+
+!ENTRY ADWinProcess - 09:19:08.647 1 0 2026-11-30 09:19:08.647
+!MESSAGE 96%
+
+!ENTRY ADWinProcess - 09:19:08.653 1 0 2026-11-30 09:19:08.654
+!MESSAGE Process compiled. Codesize: 13584 Workspacesize: 1440 Stacksize: 208 Byte 
+
+!ENTRY ADWinProcess - 09:19:08.658 1 0 2026-11-30 09:19:08.658
+!MESSAGE Version courante des librairies : 1.0.0.202611250858
+
+!ENTRY ADWinProcess - 09:19:08.659 1 0 2026-11-30 09:19:08.659
+!MESSAGE Version des librairies utilisée par la configuration d'acquisition : 1.0.0.202611250858
+
+!ENTRY Warning 2 0 2026-11-30 09:19:08.660
+!MESSAGE Dans le segment LOOP => IF Block sans branche "false" : "IF (time >= 0.1) THEN"
+
+!ENTRY Warning 2 0 2026-11-30 09:19:08.661
+!MESSAGE Dans le segment LOOP => IF Block sans branche "false" : "IF (time > 0.2) THEN"
+
+!ENTRY Warning 2 0 2026-11-30 09:19:08.662
+!MESSAGE Dans le segment LOOP => IF Block sans branche "false" : "IF (time_INP_isOne > 0) THEN"
+
+!ENTRY CompileProcessAction - 09:19:08.673 1 0 2026-11-30 09:19:08.673
+!MESSAGE La compilation du processus "move" a réussi
+
+!ENTRY GLDataEditor - 09:19:54.279 1 0 2026-11-30 09:19:54.280
+!MESSAGE 59185 échantillons lus (A)
+
+!ENTRY GLDataEditor - 09:23:14.174 1 0 2026-11-30 09:23:14.174
+!MESSAGE 59185 échantillons lus (B)
+
+!ENTRY GLDataEditor - 09:23:19.902 1 0 2026-11-30 09:23:19.903
+!MESSAGE 59185 échantillons lus (B)
+
+!ENTRY GLDataEditor - 09:26:24.807 1 0 2026-11-30 09:26:24.807
+!MESSAGE 2467 échantillons lus (medianDIO_INP)
+
+!ENTRY GLDataEditor - 09:34:01.256 1 0 2026-11-30 09:34:01.257
+!MESSAGE 59185 échantillons lus (Z)
+
+!ENTRY GLDataEditor - 09:53:50.347 1 0 2026-11-30 09:53:50.348
+!MESSAGE 278954 échantillons lus (Z)
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:54:46.040
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/p2.index, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:54:47.329
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/content.xml.xz, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:54:49.313
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/artifacts.xml.xz, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:54:54.923
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:54:58.783
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/Docometre_1.0.0.202611291032.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:54:58.783
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/DocometreHelp_1.0.0.202611291352.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:54:58.783
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/ADWin_1.0.0.202610261931.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:54:58.783
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/Process_1.0.0.202611261111.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:54:59.196
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/Docometre.Installation_1.0.0.202610151542.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:54:59.247
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/Docometre.Overview_1.0.0.202505260800.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:54:59.319
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/features/Docometre.feature_1.0.0.202611291402.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:54:59.432
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/Docometre.theme_1.0.0.202610301302.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:54:59.584
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/binary/DocometreProduct.executable.win32.win32.x86_64_1.0.0.202611291402, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:54:59.659
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/JMatIO_1.0.0.202406240759.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:54:59.685
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/JOGL_1.0.0.202611122101.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:54:59.817
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/JSSC_1.0.0.202406240759.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:54:59.983
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/JZY3D_1.0.0.202603082021.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:54:59.997
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/Libraries_1.0.0.202611241650.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:00.217
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/Log4J_1.0.0.202406240759.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:00.831
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/MatlabController_1.0.0.202611102335.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:00.849
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/MatlabEngine_1.0.0.202406240759.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:00.882
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/MigLayoutSwing_1.0.0.202406240759.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:00.941
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/NRTSWTChart_1.0.0.202610302209.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:01.164
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/OpenCSV_1.0.0.202406240759.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:01.224
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/PLY_1.0.0.202406240759.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:01.235
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/PythonController_1.0.0.202611102335.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:01.247
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/org.eclipse.e4.ui.workbench.renderers.swt.translations_1.0.0.202406240759.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:01.570
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/org.eclipse.equinox.p2.operations.translations_1.0.0.202406240759.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:01.570
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/org.eclipse.equinox.p2.ui.sdk.scheduler.translations_1.0.0.202406240759.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:01.589
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/org.eclipse.equinox.p2.ui.sdk.translations_1.0.0.202406240759.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:01.597
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/org.eclipse.equinox.p2.ui.translations_1.0.0.202604060751.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:01.888
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/org.eclipse.gef.translations_1.0.0.202406240759.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:01.909
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/org.eclipse.help.base.translations_1.0.0.202406240759.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:01.921
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/org.eclipse.help.ui.translations_1.0.0.202406240759.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:01.949
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/org.eclipse.help.webapp.translations_1.0.0.202406240759.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:02.203
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/org.eclipse.jface.translations_1.0.0.202406240759.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:02.239
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/org.eclipse.nebula.visualization.widgets_1.0.0.202406240759.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:02.249
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/org.eclipse.nebula.visualization.xygraph_1.0.0.202406240759.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:02.267
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/org.eclipse.swt.tools_1.0.0.202504280918.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:02.532
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/org.eclipse.swt.tools.base_1.0.0.202504280918.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:02.585
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/org.eclipse.swt.tools.spies_1.0.0.202406240759.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:02.605
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/org.eclipse.swt.translations_1.0.0.202406240759.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:02.631
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/org.eclipse.swtchart_1.0.0.202406240759.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:02.857
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/org.eclipse.swtchart.extensions_1.0.0.202605032232.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:02.914
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/org.eclipse.ui.cheatsheets.translations_1.0.0.202604061039.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:02.947
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/org.eclipse.ui.console.translation_1.0.0.202406280943.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:02.955
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/org.eclipse.ui.intro.translations_1.0.0.202406240759.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:03.215
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/org.eclipse.ui.intro.universal.translations_1.0.0.202406240759.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:03.236
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/org.eclipse.ui.workbench.texteditor.translation_1.0.0.202406280944.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:03.260
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/org.eclipse.ui.workbench.translations_1.0.0.202604060751.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.repository 2 0 2026-11-30 11:55:03.269
+!MESSAGE Using unsafe http transport to retrieve http://fbuloup.github.io/docometre-release/p2/plugins/py4j-java_1.0.0.202505201349.jar, see CVE-2021-41033. Consider using https instead.
+
+!ENTRY org.eclipse.equinox.p2.touchpoint.natives 2 0 2026-11-30 11:55:11.848
+!MESSAGE Could not remove temporary backup directory (it is safe to manually delete it and its contents): C:\Users\buloup\AppData\Local\Temp\DefaultProfile_c1902f82-2186-480c-a803-cee9fa41a409
+
+!ENTRY DocometreApplication - 11:55:13.662 1 0 2026-11-30 11:55:13.663
+!MESSAGE createAndRunWorkbench return code : 1
+!SESSION 2026-11-30 11:55:21.956 -----------------------------------------------
+eclipse.buildId=4.35v20250228-0140 - 2025-03
+java.version=21.0.6
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=fr_FR
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY DocometreApplication - 11:55:27.514 1 0 2026-11-30 11:55:27.516
+!MESSAGE Répertoire de travail : C:\Users\buloup\Documents\GIT\Interface_IAI\DOCO_W
+
+!ENTRY ApplicationWorkbenchWindowAdvisor - 11:55:27.528 1 0 2026-11-30 11:55:27.529
+!MESSAGE Locale : fr_FR
+
+!ENTRY ApplicationWorkbenchWindowAdvisor - 11:55:27.529 1 0 2026-11-30 11:55:27.529
+!MESSAGE Répertoire d'exécution : C:\Users\buloup\Desktop\Docometre
+
+!ENTRY org.eclipse.ui 2 2 2026-11-30 11:55:29.767
+!MESSAGE Invalid preference category path: org.eclipse.debug.ui.ConsolePreferencePage (bundle: org.eclipse.ui.console, page: org.eclipse.ui.internal.console.ansi.preferences.AnsiConsolePreferencePage)
+
+!ENTRY org.eclipse.ui 2 2 2026-11-30 11:55:29.768
+!MESSAGE Invalid preference category path: org.eclipse.ui.preferencePages.Workbench (bundle: org.eclipse.equinox.security.ui, page: org.eclipse.equinox.security.ui.category)
+
+!ENTRY GLPreloader - 11:55:30.689 1 0 2026-11-30 11:55:30.690
+!MESSAGE OpenGL v2 charts library loaded in 3408 ms
+
+!ENTRY Error 4 0 2026-11-30 11:56:12.400
+!MESSAGE de.adwin.driver.ADwinCommunicationError: Network timeout. - No answer on request for version of the ethernet interface, Receive timed out
+Stack trace :
+de.adwin.driver.ADwinDirectDevice.standardCall(ADwinDirectDevice.java:1903)
+de.adwin.driver.ADwinDirectDevice.getArmVersion(ADwinDirectDevice.java:1723)
+de.adwin.driver.ADwinDirectDevice.adwin_tcp_or_udp(ADwinDirectDevice.java:4704)
+de.adwin.driver.ADwinDirectDevice.bootFile(ADwinDirectDevice.java:4234)
+de.adwin.driver.ADwinDevice.Boot(ADwinDevice.java:2235)
+fr.univamu.ism.docometre.dacqsystems.adwin.BootDelegate.bootAndSign(BootDelegate.java:80)
+fr.univamu.ism.docometre.dacqsystems.adwin.BootDelegate.boot(BootDelegate.java:124)
+fr.univamu.ism.docometre.dacqsystems.adwin.calibration.ADWinTimerTask.<init>(ADWinTimerTask.java:76)
+fr.univamu.ism.docometre.dacqsystems.adwin.calibration.ADWinCalibration.runCalibrationTask(ADWinCalibration.java:136)
+fr.univamu.ism.docometre.calibration.CalibrationFactory.runCalibrationProcess(CalibrationFactory.java:85)
+fr.univamu.ism.docometre.calibration.AbstractCalibrateMonitorDialog.startCalibrationProcess(AbstractCalibrateMonitorDialog.java:285)
+fr.univamu.ism.docometre.calibration.AbstractCalibrateMonitorDialog$4.widgetSelected(AbstractCalibrateMonitorDialog.java:296)
+org.eclipse.swt.widgets.TypedListener.handleEvent(TypedListener.java:286)
+org.eclipse.swt.widgets.EventTable.sendEvent(EventTable.java:91)
+org.eclipse.swt.widgets.Display.sendEvent(Display.java:4321)
+org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1208)
+org.eclipse.swt.widgets.Display.runDeferredEvents(Display.java:4119)
+org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:3707)
+org.eclipse.jface.window.Window.runEventLoop(Window.java:823)
+org.eclipse.jface.window.Window.open(Window.java:799)
+fr.univamu.ism.docometre.dacqsystems.adwin.ui.dacqconfigurationeditor.ADwinDACQGeneralConfigurationPage$CalibrateMonitorAction.run(ADwinDACQGeneralConfigurationPage.java:168)
+org.eclipse.jface.action.Action.runWithEvent(Action.java:474)
+org.eclipse.jface.action.ActionContributionItem.handleWidgetSelection(ActionContributionItem.java:581)
+org.eclipse.jface.action.ActionContributionItem.lambda$5(ActionContributionItem.java:454)
+org.eclipse.swt.widgets.EventTable.sendEvent(EventTable.java:91)
+org.eclipse.swt.widgets.Display.sendEvent(Display.java:4321)
+org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1208)
+org.eclipse.swt.widgets.Display.runDeferredEvents(Display.java:4119)
+org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:3707)
+org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1151)
+org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1042)
+org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:668)
+org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:576)
+org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:173)
+fr.univamu.ism.docometre.DocometreApplication.start(DocometreApplication.java:223)
+org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:208)
+org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:149)
+org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:115)
+org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:467)
+org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:298)
+java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+java.base/java.lang.reflect.Method.invoke(Method.java:580)
+org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:670)
+org.eclipse.equinox.launcher.Main.basicRun(Main.java:607)
+org.eclipse.equinox.launcher.Main.run(Main.java:1492)
+
+
+!ENTRY DocometreApplication - 16:04:15.497 1 0 2026-11-30 16:04:15.497
+!MESSAGE createAndRunWorkbench return code : 0
