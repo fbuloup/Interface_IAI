@@ -295,7 +295,8 @@ $f_{min}$  et $f_{max}$ étant les fréquences min et max que l'on se fixe.
 
 \justifying	
 Le réglage des différents paramètres pour configurer le feedback peut être trouvé en suivant ce 
-\textcolor{blue}{\textbf{\underline{\href{https://raw.githubusercontent.com/fbuloup/Interface_IAI/main/Documentation/SCON-CB_CGB(ME0340-8A).pdf\#page=260}{lien}}}} : réglage du rapport de réduction électronique, du type et de la polarité du train d'impulsions. Il semble qu'une partie de ce réglage ne soit pas obligatoire : si le paramètre No 114 est laissé à zéro (paramètres de feedback non applicable, non utilisé), ce sont les paramètres No 65 et 66 qui s'appliquent (ceux de la commande par impulsions). Au contraire, si le paramètre No 114 est passé à un, il faut alors régler les paramètres No 115 et 116 pour définir un rapport de réduction différent de la commande.
+\textcolor{blue}{\textbf{\underline{\href{https://raw.githubusercontent.com/fbuloup/Interface_IAI/main/Documentation/SCON-CB_CGB(ME0340-8A).pdf\#page=260}{lien}}}} : réglage du rapport de réduction électronique, du type et de la polarité du train d'impulsions. Il semble qu'une partie de ce réglage ne soit pas obligatoire : si le paramètre No 114 est laissé à zéro (paramètres de feedback non applicable, non utilisé), ce sont les paramètres No 65 et 66 qui s'appliquent (ceux de la commande par impulsions). Au contraire, si le paramètre No 114 est passé à un, il faut alors régler les paramètres No 115 et 116 pour définir un rapport de réduction différent de la commande. On utilisera le mode en quadrature de phase qui permet d'avoir des fréquences moins grandes sur les signaux A et B (résolution 4 fois plus fine que la période de chaque voie : pour une même fréquence de signal, on obtient 4 fois plus de comptes). 
+
 
 \end{frame}
 
@@ -482,6 +483,12 @@ $$
 $$
 Les vérifications (2) et (3) ne sont pas à faire car la version du contrôleur est V0019.
 \end{alertblock}
+\end{frame}
+
+\begin{frame}
+\justifying
+Voici l'analyse sur un \textcolor{blue}{\textbf{\underline{\href{https://github.com/fbuloup/Interface_IAI/blob/main/DOCO_W/IAI/test.move/coderAnalyse.ipynb}{exemple}}}} de mouvement et un 
+\textcolor{blue}{\textbf{\underline{\href{https://github.com/fbuloup/Interface_IAI/blob/main/DOCO_W/IAI/test.move/coderAnalyse.ipynb}{exemple}}}} de "home". Un \textcolor{blue}{\textbf{\underline{\href{https://github.com/fbuloup/Interface_IAI/blob/main/DOCO_W/IAI/test.move/coderAnalyse.ipynb}{exemple}}}} de code ADBasic pour avoir la position en temps réel
 \end{frame}
 
 \begin{frame}
