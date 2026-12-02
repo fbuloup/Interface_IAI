@@ -56,16 +56,16 @@
               <className>fr.univamu.ism.docometre.dacqsystems.functions.DigitalWaitFunction</className>
               <properties id="12">
                 <entry>
-                  <string>channelValue</string>
-                  <string>1</string>
+                  <string>commentKey</string>
+                  <string>Attente digitale</string>
                 </entry>
                 <entry>
                   <string>channelName</string>
                   <string>DIO_SV</string>
                 </entry>
                 <entry>
-                  <string>commentKey</string>
-                  <string>Attente digitale</string>
+                  <string>channelValue</string>
+                  <string>1</string>
                 </entry>
               </properties>
               <channelName>DIO_SV</channelName>
@@ -102,16 +102,16 @@
                   <className>fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction</className>
                   <properties id="21">
                     <entry>
-                      <string>channelValue</string>
-                      <string>1</string>
+                      <string>commentKey</string>
+                      <string>Générer une sortie digitale</string>
                     </entry>
                     <entry>
                       <string>channelName</string>
                       <string>DIO_SON</string>
                     </entry>
                     <entry>
-                      <string>commentKey</string>
-                      <string>Générer une sortie digitale</string>
+                      <string>channelValue</string>
+                      <string>1</string>
                     </entry>
                   </properties>
                   <channelName>DIO_SON</channelName>
@@ -124,16 +124,16 @@
               <className>fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction</className>
               <properties id="23">
                 <entry>
-                  <string>channelValue</string>
-                  <string>0</string>
+                  <string>commentKey</string>
+                  <string>Générer une sortie digitale</string>
                 </entry>
                 <entry>
                   <string>channelName</string>
                   <string>DIO_NP</string>
                 </entry>
                 <entry>
-                  <string>commentKey</string>
-                  <string>Générer une sortie digitale</string>
+                  <string>channelValue</string>
+                  <string>0</string>
                 </entry>
               </properties>
               <channelName>DIO_NP</channelName>
@@ -152,7 +152,8 @@ DIO_HOME = 0
 DIO_CSTP = 0
 DIO_RSTR = 0
 time_INP_isOne = 0
-time_HEND_isOne = 0</string>
+time_HEND_isOne = 0
+errors = 0</string>
             </entry>
             <entry>
               <string>commentKey</string>
@@ -170,8 +171,8 @@ time_HEND_isOne = 0</string>
       <scriptSegmentType>LOOP</scriptSegmentType>
       <blocks id="27">
         <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction id="28">
-          <x>345</x>
-          <y>179</y>
+          <x>349</x>
+          <y>350</y>
           <width>150</width>
           <height>30</height>
           <activated>true</activated>
@@ -179,8 +180,8 @@ time_HEND_isOne = 0</string>
           <nextBlocks id="29">
             <fr.univamu.ism.process.IfBlock id="30">
               <name>Nouveau block conditionnel</name>
-              <x>203</x>
-              <y>279</y>
+              <x>207</x>
+              <y>450</y>
               <width>150</width>
               <height>30</height>
               <activated>true</activated>
@@ -188,8 +189,8 @@ time_HEND_isOne = 0</string>
               <nextBlocks id="31">
                 <fr.univamu.ism.process.IfBlock id="32">
                   <name>Nouveau block conditionnel</name>
-                  <x>246</x>
-                  <y>361</y>
+                  <x>250</x>
+                  <y>532</y>
                   <width>150</width>
                   <height>30</height>
                   <activated>true</activated>
@@ -197,16 +198,16 @@ time_HEND_isOne = 0</string>
                   <nextBlocks id="33">
                     <fr.univamu.ism.process.IfBlock id="34">
                       <name>Nouveau block conditionnel</name>
-                      <x>414</x>
-                      <y>413</y>
+                      <x>418</x>
+                      <y>584</y>
                       <width>150</width>
                       <height>30</height>
                       <activated>true</activated>
                       <script reference="3"/>
                       <nextBlocks id="35">
                         <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction id="36">
-                          <x>482</x>
-                          <y>488</y>
+                          <x>486</x>
+                          <y>659</y>
                           <width>150</width>
                           <height>30</height>
                           <activated>true</activated>
@@ -214,16 +215,16 @@ time_HEND_isOne = 0</string>
                           <nextBlocks id="37">
                             <fr.univamu.ism.process.IfBlock id="38">
                               <name>Nouveau block conditionnel</name>
-                              <x>287</x>
-                              <y>605</y>
+                              <x>292</x>
+                              <y>738</y>
                               <width>150</width>
                               <height>30</height>
                               <activated>true</activated>
                               <script reference="3"/>
                               <nextBlocks id="39">
                                 <fr.univamu.ism.docometre.dacqsystems.functions.TerminateProcessFunction id="40">
-                                  <x>365</x>
-                                  <y>665</y>
+                                  <x>370</x>
+                                  <y>798</y>
                                   <width>150</width>
                                   <height>30</height>
                                   <activated>true</activated>
@@ -285,12 +286,12 @@ time_HEND_isOne = 0</string>
                           <className>fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction</className>
                           <properties id="49">
                             <entry>
-                              <string>commentKey</string>
-                              <string>Calculer une ou des expressions</string>
-                            </entry>
-                            <entry>
                               <string>expression</string>
                               <string>time_INP_isOne = time</string>
+                            </entry>
+                            <entry>
+                              <string>commentKey</string>
+                              <string>Calculer une ou des expressions</string>
                             </entry>
                           </properties>
                         </fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction>
@@ -324,8 +325,8 @@ time_HEND_isOne = 0</string>
                 <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction reference="28"/>
                 <fr.univamu.ism.process.IfBlock id="55">
                   <name>Nouveau block conditionnel</name>
-                  <x>121</x>
-                  <y>179</y>
+                  <x>125</x>
+                  <y>350</y>
                   <width>150</width>
                   <height>30</height>
                   <activated>true</activated>
@@ -337,8 +338,8 @@ time_HEND_isOne = 0</string>
                   <previousBlocks id="57">
                     <fr.univamu.ism.process.IfBlock id="58">
                       <name>Nouveau block conditionnel</name>
-                      <x>51</x>
-                      <y>87</y>
+                      <x>55</x>
+                      <y>258</y>
                       <width>150</width>
                       <height>30</height>
                       <activated>true</activated>
@@ -349,8 +350,8 @@ time_HEND_isOne = 0</string>
                       </nextBlocks>
                       <previousBlocks id="60">
                         <fr.univamu.ism.docometre.dacqsystems.functions.MedianFilterFunction id="61">
-                          <x>50</x>
-                          <y>27</y>
+                          <x>54</x>
+                          <y>198</y>
                           <width>150</width>
                           <height>30</height>
                           <activated>true</activated>
@@ -359,17 +360,50 @@ time_HEND_isOne = 0</string>
                             <fr.univamu.ism.process.IfBlock reference="58"/>
                             <null/>
                           </nextBlocks>
-                          <previousBlocks id="63"/>
-                          <previousBlocksIsLastBlockInDoBlock id="64"/>
+                          <previousBlocks id="63">
+                            <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction id="64">
+                              <x>56</x>
+                              <y>125</y>
+                              <width>150</width>
+                              <height>30</height>
+                              <activated>true</activated>
+                              <script reference="3"/>
+                              <nextBlocks id="65">
+                                <fr.univamu.ism.docometre.dacqsystems.functions.MedianFilterFunction reference="61"/>
+                                <null/>
+                              </nextBlocks>
+                              <previousBlocks id="66"/>
+                              <previousBlocksIsLastBlockInDoBlock id="67"/>
+                              <className>fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction</className>
+                              <properties id="68">
+                                <entry>
+                                  <string>expression</string>
+                                  <string>&apos;a = SHIFT_RIGHT(digin, CNT_A - 1) AND 1
+&apos;b = SHIFT_RIGHT(digin, CNT_B - 1) AND 1
+&apos; Gray -&gt; binary state, then modulo-4 difference
+q = SHIFT_LEFT(CNT_A, 1) OR (CNT_A XOR CNT_B)
+d = (q - qOld) AND 3
+qOld = q
+IF (d = 1) THEN INC(cnt)
+IF (d = 3) THEN DEC(cnt)
+IF (d = 2) THEN INC(Errors)     &apos; sampling too slow or noise: direction unknown
+Position = cnt * UM_PER_COUNT / 1000</string>
+                                </entry>
+                                <entry>
+                                  <string>commentKey</string>
+                                  <string>Calculer une ou des expressions</string>
+                                </entry>
+                              </properties>
+                            </fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction>
+                          </previousBlocks>
+                          <previousBlocksIsLastBlockInDoBlock id="69">
+                            <boolean>false</boolean>
+                          </previousBlocksIsLastBlockInDoBlock>
                           <className>fr.univamu.ism.docometre.dacqsystems.functions.MedianFilterFunction</className>
-                          <properties id="65">
+                          <properties id="70">
                             <entry>
                               <string>sampleFrequencyRatio</string>
                               <string>24</string>
-                            </entry>
-                            <entry>
-                              <string>outputChannelName</string>
-                              <string>medianDIO_INP</string>
                             </entry>
                             <entry>
                               <string>inputChannelName</string>
@@ -380,13 +414,17 @@ time_HEND_isOne = 0</string>
                               <string>Filtre médian</string>
                             </entry>
                             <entry>
+                              <string>outputChannelName</string>
+                              <string>medianDIO_INP</string>
+                            </entry>
+                            <entry>
                               <string>historySize</string>
                               <string>3</string>
                             </entry>
                           </properties>
                         </fr.univamu.ism.docometre.dacqsystems.functions.MedianFilterFunction>
                       </previousBlocks>
-                      <previousBlocksIsLastBlockInDoBlock id="66">
+                      <previousBlocksIsLastBlockInDoBlock id="71">
                         <boolean>false</boolean>
                       </previousBlocksIsLastBlockInDoBlock>
                       <leftOperand>time</leftOperand>
@@ -394,7 +432,7 @@ time_HEND_isOne = 0</string>
                       <rightOperand>0.1</rightOperand>
                     </fr.univamu.ism.process.IfBlock>
                   </previousBlocks>
-                  <previousBlocksIsLastBlockInDoBlock id="67">
+                  <previousBlocksIsLastBlockInDoBlock id="72">
                     <boolean>false</boolean>
                   </previousBlocksIsLastBlockInDoBlock>
                   <leftOperand>time</leftOperand>
@@ -402,7 +440,7 @@ time_HEND_isOne = 0</string>
                   <rightOperand>2.1</rightOperand>
                 </fr.univamu.ism.process.IfBlock>
               </previousBlocks>
-              <previousBlocksIsLastBlockInDoBlock id="68">
+              <previousBlocksIsLastBlockInDoBlock id="73">
                 <boolean>false</boolean>
                 <boolean>false</boolean>
               </previousBlocksIsLastBlockInDoBlock>
@@ -412,14 +450,14 @@ time_HEND_isOne = 0</string>
             </fr.univamu.ism.process.IfBlock>
             <null/>
           </nextBlocks>
-          <previousBlocks id="69">
+          <previousBlocks id="74">
             <fr.univamu.ism.process.IfBlock reference="55"/>
           </previousBlocks>
-          <previousBlocksIsLastBlockInDoBlock id="70">
+          <previousBlocksIsLastBlockInDoBlock id="75">
             <boolean>false</boolean>
           </previousBlocksIsLastBlockInDoBlock>
           <className>fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction</className>
-          <properties id="71">
+          <properties id="76">
             <entry>
               <string>expression</string>
               <string>DIO_PP = mod(time*2*10000, 2)</string>
@@ -439,50 +477,51 @@ time_HEND_isOne = 0</string>
         <fr.univamu.ism.process.IfBlock reference="38"/>
         <fr.univamu.ism.process.IfBlock reference="30"/>
         <fr.univamu.ism.process.IfBlock reference="58"/>
+        <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction reference="64"/>
       </blocks>
     </loopBlocks>
-    <finalizeBlocks id="72">
+    <finalizeBlocks id="77">
       <script reference="3"/>
       <scriptSegmentType>FINALIZE</scriptSegmentType>
-      <blocks id="73">
-        <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction id="74">
+      <blocks id="78">
+        <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction id="79">
           <x>241</x>
           <y>237</y>
           <width>150</width>
           <height>30</height>
           <activated>true</activated>
           <script reference="3"/>
-          <nextBlocks id="75">
-            <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction id="76">
+          <nextBlocks id="80">
+            <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction id="81">
               <x>195</x>
               <y>318</y>
               <width>150</width>
               <height>30</height>
               <activated>true</activated>
               <script reference="3"/>
-              <nextBlocks id="77">
+              <nextBlocks id="82">
                 <null/>
                 <null/>
               </nextBlocks>
-              <previousBlocks id="78">
-                <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="74"/>
+              <previousBlocks id="83">
+                <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="79"/>
               </previousBlocks>
-              <previousBlocksIsLastBlockInDoBlock id="79">
+              <previousBlocksIsLastBlockInDoBlock id="84">
                 <boolean>false</boolean>
               </previousBlocksIsLastBlockInDoBlock>
               <className>fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction</className>
-              <properties id="80">
+              <properties id="85">
                 <entry>
-                  <string>channelValue</string>
-                  <string>0</string>
+                  <string>commentKey</string>
+                  <string>Générer une sortie digitale</string>
                 </entry>
                 <entry>
                   <string>channelName</string>
                   <string>DIO_NP</string>
                 </entry>
                 <entry>
-                  <string>commentKey</string>
-                  <string>Générer une sortie digitale</string>
+                  <string>channelValue</string>
+                  <string>0</string>
                 </entry>
               </properties>
               <channelName>DIO_NP</channelName>
@@ -490,10 +529,10 @@ time_HEND_isOne = 0</string>
             </fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction>
             <null/>
           </nextBlocks>
-          <previousBlocks id="81"/>
-          <previousBlocksIsLastBlockInDoBlock id="82"/>
+          <previousBlocks id="86"/>
+          <previousBlocksIsLastBlockInDoBlock id="87"/>
           <className>fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction</className>
-          <properties id="83">
+          <properties id="88">
             <entry>
               <string>commentKey</string>
               <string>Générer une sortie digitale</string>
@@ -510,12 +549,19 @@ time_HEND_isOne = 0</string>
           <channelName>DIO_SON</channelName>
           <channelValue>0</channelValue>
         </fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction>
-        <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="76"/>
+        <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="81"/>
       </blocks>
     </finalizeBlocks>
-    <globalLibraries id="84"/>
-    <globalConstants id="85"/>
-    <globalSubroutines id="86"/>
+    <globalLibraries id="89"/>
+    <globalConstants id="90">
+      <string-array id="91">
+        <string>UM_PER_COUNT</string>
+        <string>10</string>
+        <string>Unit Travel Distance</string>
+        <string>true</string>
+      </string-array>
+    </globalConstants>
+    <globalSubroutines id="92"/>
   </script>
   <deletionDecision>true</deletionDecision>
 </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinProcess>

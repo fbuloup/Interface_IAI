@@ -105,7 +105,7 @@
           </entry>
           <entry>
             <string>OscilloChartConfigurationProperties.AUTO_SCALE</string>
-            <string>false</string>
+            <string>true</string>
           </entry>
           <entry>
             <string>OscilloChartConfigurationProperties.DISPLAY_CURRENT_VALUES</string>
@@ -140,7 +140,7 @@
                   </entry>
                   <entry>
                     <string>OscilloCurveConfigurationProperties.CHANNEL_NAME</string>
-                    <string>DIO_PP</string>
+                    <string>position</string>
                   </entry>
                   <entry>
                     <string>CurveConfigurationProperties.STYLE</string>
@@ -152,7 +152,7 @@
                   </entry>
                   <entry>
                     <string>CurveConfigurationProperties.COLOR</string>
-                    <string>RGB {255, 255, 255}</string>
+                    <string>RGB {255, 0, 0}</string>
                   </entry>
                 </properties>
               </default>
@@ -164,19 +164,11 @@
             </fr.univamu.ism.docometre.dacqsystems.charts.CurveConfiguration>
             <fr.univamu.ism.docometre.dacqsystems.charts.OscilloCurveConfiguration>
               <default>
-                <channel class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel" id="11">
+                <channel class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable" id="11">
                   <properties id="12">
                     <entry>
-                      <string>ChannelProperties.NAME</string>
-                      <string>DIO_PP</string>
-                    </entry>
-                    <entry>
                       <string>ChannelProperties.CHANNEL_NUMBER</string>
-                      <string>17</string>
-                    </entry>
-                    <entry>
-                      <string>ADWinDigInOutChannelProperties.STIMULUS</string>
-                      <string>false</string>
+                      <string>1</string>
                     </entry>
                     <entry>
                       <string>ChannelProperties.AUTO_TRANSFER</string>
@@ -187,1226 +179,216 @@
                       <string>5</string>
                     </entry>
                     <entry>
+                      <string>ADWinVariableProperties.SIZE</string>
+                      <string>1</string>
+                    </entry>
+                    <entry>
                       <string>ChannelProperties.RECORD</string>
                       <string>true</string>
                     </entry>
                     <entry>
-                      <string>ADWinDigInOutChannelProperties.IN_OUT</string>
-                      <string>output</string>
+                      <string>ADWinVariableProperties.PROPAGATE</string>
+                      <string>false</string>
                     </entry>
                     <entry>
                       <string>ChannelProperties.SAMPLE_FREQUENCY</string>
-                      <string>24000.0</string>
+                      <string>24000</string>
                     </entry>
                     <entry>
                       <string>ChannelProperties.BUFFER_SIZE</string>
                       <string>1000</string>
                     </entry>
                     <entry>
+                      <string>ADWinVariableProperties.TYPE</string>
+                      <string>float</string>
+                    </entry>
+                    <entry>
+                      <string>ChannelProperties.NAME</string>
+                      <string>position</string>
+                    </entry>
+                    <entry>
+                      <string>ADWinVariableProperties.PARAMETER</string>
+                      <string>false</string>
+                    </entry>
+                    <entry>
+                      <string>ADWinVariableProperties.STIMULUS</string>
+                      <string>false</string>
+                    </entry>
+                    <entry>
                       <string>ChannelProperties.TRANSFER</string>
                       <string>true</string>
                     </entry>
                   </properties>
-                  <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" id="13">
-                    <properties id="14">
-                      <entry>
-                        <string>ADWinModuleProperties.REVISION</string>
-                        <string>A</string>
-                      </entry>
-                      <entry>
-                        <string>ADWinModuleProperties.MODULE_NUMBER</string>
-                        <string>1</string>
-                      </entry>
-                    </properties>
-                    <channels id="15">
-                      <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel reference="11"/>
-                      <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="16">
-                        <properties id="17">
-                          <entry>
-                            <string>ChannelProperties.NAME</string>
-                            <string>DIO_NP</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.CHANNEL_NUMBER</string>
-                            <string>18</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.STIMULUS</string>
-                            <string>false</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.AUTO_TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER_NUMBER</string>
-                            <string>6</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.RECORD</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.IN_OUT</string>
-                            <string>output</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.SAMPLE_FREQUENCY</string>
-                            <string>24000.0</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.BUFFER_SIZE</string>
-                            <string>1000</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                        </properties>
-                        <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="13"/>
-                      </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
-                      <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="18">
-                        <properties id="19">
-                          <entry>
-                            <string>ChannelProperties.NAME</string>
-                            <string>DIO_SON</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.CHANNEL_NUMBER</string>
-                            <string>19</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.STIMULUS</string>
-                            <string>false</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.AUTO_TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER_NUMBER</string>
-                            <string>7</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.RECORD</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.IN_OUT</string>
-                            <string>output</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.SAMPLE_FREQUENCY</string>
-                            <string>1000.0</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.BUFFER_SIZE</string>
-                            <string>1000</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                        </properties>
-                        <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="13"/>
-                      </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
-                      <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="20">
-                        <properties id="21">
-                          <entry>
-                            <string>ChannelProperties.NAME</string>
-                            <string>DIO_RSTR</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.CHANNEL_NUMBER</string>
-                            <string>23</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.STIMULUS</string>
-                            <string>false</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.AUTO_TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER_NUMBER</string>
-                            <string>8</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.RECORD</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.IN_OUT</string>
-                            <string>output</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.SAMPLE_FREQUENCY</string>
-                            <string>1000.0</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.BUFFER_SIZE</string>
-                            <string>1000</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                        </properties>
-                        <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="13"/>
-                      </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
-                      <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="22">
-                        <properties id="23">
-                          <entry>
-                            <string>ChannelProperties.NAME</string>
-                            <string>DIO_CSTP</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.CHANNEL_NUMBER</string>
-                            <string>22</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.STIMULUS</string>
-                            <string>false</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.AUTO_TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER_NUMBER</string>
-                            <string>9</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.RECORD</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.IN_OUT</string>
-                            <string>output</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.SAMPLE_FREQUENCY</string>
-                            <string>1000.0</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.BUFFER_SIZE</string>
-                            <string>1000</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                        </properties>
-                        <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="13"/>
-                      </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
-                      <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="24">
-                        <properties id="25">
-                          <entry>
-                            <string>ChannelProperties.NAME</string>
-                            <string>DIO_HOME</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.CHANNEL_NUMBER</string>
-                            <string>21</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.STIMULUS</string>
-                            <string>false</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.AUTO_TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER_NUMBER</string>
-                            <string>10</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.RECORD</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.IN_OUT</string>
-                            <string>output</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.SAMPLE_FREQUENCY</string>
-                            <string>1000.0</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.BUFFER_SIZE</string>
-                            <string>1000</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                        </properties>
-                        <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="13"/>
-                      </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
-                      <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="26">
-                        <properties id="27">
-                          <entry>
-                            <string>ChannelProperties.NAME</string>
-                            <string>DIO_RES</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.CHANNEL_NUMBER</string>
-                            <string>20</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.STIMULUS</string>
-                            <string>false</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.AUTO_TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER_NUMBER</string>
-                            <string>11</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.RECORD</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.IN_OUT</string>
-                            <string>output</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.SAMPLE_FREQUENCY</string>
-                            <string>1000.0</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.BUFFER_SIZE</string>
-                            <string>1000</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                        </properties>
-                        <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="13"/>
-                      </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
-                      <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="28">
-                        <properties id="29">
-                          <entry>
-                            <string>ChannelProperties.NAME</string>
-                            <string>DIO_SV</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.CHANNEL_NUMBER</string>
-                            <string>1</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.STIMULUS</string>
-                            <string>false</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.AUTO_TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER_NUMBER</string>
-                            <string>12</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.RECORD</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.IN_OUT</string>
-                            <string>input</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.SAMPLE_FREQUENCY</string>
-                            <string>1000.0</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.BUFFER_SIZE</string>
-                            <string>1000</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                        </properties>
-                        <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="13"/>
-                      </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
-                      <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="30">
-                        <properties id="31">
-                          <entry>
-                            <string>ChannelProperties.NAME</string>
-                            <string>DIO_INP</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.CHANNEL_NUMBER</string>
-                            <string>2</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.STIMULUS</string>
-                            <string>false</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.AUTO_TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER_NUMBER</string>
-                            <string>13</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.RECORD</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.IN_OUT</string>
-                            <string>input</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.SAMPLE_FREQUENCY</string>
-                            <string>1000.0</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.BUFFER_SIZE</string>
-                            <string>1000</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                        </properties>
-                        <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="13"/>
-                      </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
-                      <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="32">
-                        <properties id="33">
-                          <entry>
-                            <string>ChannelProperties.NAME</string>
-                            <string>DIO_HEND</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.CHANNEL_NUMBER</string>
-                            <string>3</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.STIMULUS</string>
-                            <string>false</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.AUTO_TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER_NUMBER</string>
-                            <string>14</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.RECORD</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.IN_OUT</string>
-                            <string>input</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.SAMPLE_FREQUENCY</string>
-                            <string>1000.0</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.BUFFER_SIZE</string>
-                            <string>1000</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                        </properties>
-                        <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="13"/>
-                      </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
-                      <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="34">
-                        <properties id="35">
-                          <entry>
-                            <string>ChannelProperties.NAME</string>
-                            <string>DIO_ALM</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.CHANNEL_NUMBER</string>
-                            <string>4</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.STIMULUS</string>
-                            <string>false</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.AUTO_TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER_NUMBER</string>
-                            <string>15</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.RECORD</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.IN_OUT</string>
-                            <string>input</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.SAMPLE_FREQUENCY</string>
-                            <string>1000.0</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.BUFFER_SIZE</string>
-                            <string>1000</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                        </properties>
-                        <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="13"/>
-                      </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
-                      <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="36">
-                        <properties id="37">
-                          <entry>
-                            <string>ChannelProperties.NAME</string>
-                            <string>DIO_EMGS</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.CHANNEL_NUMBER</string>
-                            <string>5</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.STIMULUS</string>
-                            <string>false</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.AUTO_TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER_NUMBER</string>
-                            <string>16</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.RECORD</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.IN_OUT</string>
-                            <string>input</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.SAMPLE_FREQUENCY</string>
-                            <string>1000.0</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.BUFFER_SIZE</string>
-                            <string>1000</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                        </properties>
-                        <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="13"/>
-                      </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
-                      <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="38">
-                        <properties id="39">
-                          <entry>
-                            <string>ChannelProperties.NAME</string>
-                            <string>DIO_REND</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.CHANNEL_NUMBER</string>
-                            <string>6</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.STIMULUS</string>
-                            <string>false</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.AUTO_TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER_NUMBER</string>
-                            <string>17</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.RECORD</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.IN_OUT</string>
-                            <string>input</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.SAMPLE_FREQUENCY</string>
-                            <string>1000.0</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.BUFFER_SIZE</string>
-                            <string>1000</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                        </properties>
-                        <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="13"/>
-                      </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
-                      <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="40">
-                        <properties id="41">
-                          <entry>
-                            <string>ChannelProperties.NAME</string>
-                            <string>A</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.CHANNEL_NUMBER</string>
-                            <string>7</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.STIMULUS</string>
-                            <string>false</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.AUTO_TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER_NUMBER</string>
-                            <string>18</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.RECORD</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.IN_OUT</string>
-                            <string>input</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.SAMPLE_FREQUENCY</string>
-                            <string>24000.0</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.BUFFER_SIZE</string>
-                            <string>1000</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                        </properties>
-                        <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="13"/>
-                      </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
-                      <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="42">
-                        <properties id="43">
-                          <entry>
-                            <string>ChannelProperties.NAME</string>
-                            <string>B</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.CHANNEL_NUMBER</string>
-                            <string>8</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.STIMULUS</string>
-                            <string>false</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.AUTO_TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER_NUMBER</string>
-                            <string>19</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.RECORD</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.IN_OUT</string>
-                            <string>input</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.SAMPLE_FREQUENCY</string>
-                            <string>24000.0</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.BUFFER_SIZE</string>
-                            <string>1000</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                        </properties>
-                        <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="13"/>
-                      </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
-                      <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="44">
-                        <properties id="45">
-                          <entry>
-                            <string>ChannelProperties.NAME</string>
-                            <string>Z</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.CHANNEL_NUMBER</string>
-                            <string>9</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.STIMULUS</string>
-                            <string>false</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.AUTO_TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER_NUMBER</string>
-                            <string>20</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.RECORD</string>
-                            <string>true</string>
-                          </entry>
-                          <entry>
-                            <string>ADWinDigInOutChannelProperties.IN_OUT</string>
-                            <string>input</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.SAMPLE_FREQUENCY</string>
-                            <string>24000.0</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.BUFFER_SIZE</string>
-                            <string>1000</string>
-                          </entry>
-                          <entry>
-                            <string>ChannelProperties.TRANSFER</string>
-                            <string>true</string>
-                          </entry>
-                        </properties>
-                        <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="13"/>
-                      </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
-                    </channels>
-                    <dacqConfiguration class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDACQConfiguration" reference="1"/>
-                    <process class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinProcess" id="46">
-                      <properties id="47">
-                        <entry>
-                          <string>ADWinProcessProperties.DATA_LOSS</string>
-                          <string>false</string>
-                        </entry>
-                        <entry>
-                          <string>ADWinProcessProperties.DURATION</string>
-                          <string>Duration not specified</string>
-                        </entry>
-                        <entry>
-                          <string>ADWinProcessProperties.EVENTS_DIARY</string>
-                          <string>mer. 25 nov. 2026
-</string>
-                        </entry>
-                        <entry>
-                          <string>ADWinProcessProperties.PROCESS_NUMBER</string>
-                          <string>1</string>
-                        </entry>
-                        <entry>
-                          <string>ADWinProcessProperties.EVENTS_DIARY_FILE_NAME</string>
-                          <string>diary.txt</string>
-                        </entry>
-                      </properties>
-                      <script id="48">
-                        <initializeBlocks id="49">
-                          <script reference="48"/>
-                          <scriptSegmentType>INITIALIZE</scriptSegmentType>
-                          <blocks id="50">
-                            <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction id="51">
-                              <x>200</x>
-                              <y>349</y>
-                              <width>150</width>
-                              <height>30</height>
-                              <activated>true</activated>
-                              <script reference="48"/>
-                              <nextBlocks id="52">
-                                <fr.univamu.ism.docometre.dacqsystems.functions.DigitalWaitFunction id="53">
-                                  <x>217</x>
-                                  <y>444</y>
-                                  <width>150</width>
-                                  <height>30</height>
-                                  <activated>true</activated>
-                                  <script reference="48"/>
-                                  <nextBlocks id="54">
-                                    <null/>
-                                    <null/>
-                                  </nextBlocks>
-                                  <previousBlocks id="55">
-                                    <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction reference="51"/>
-                                  </previousBlocks>
-                                  <previousBlocksIsLastBlockInDoBlock id="56">
-                                    <boolean>false</boolean>
-                                  </previousBlocksIsLastBlockInDoBlock>
-                                  <className>fr.univamu.ism.docometre.dacqsystems.functions.DigitalWaitFunction</className>
-                                  <properties id="57">
-                                    <entry>
-                                      <string>commentKey</string>
-                                      <string>Attente digitale</string>
-                                    </entry>
-                                    <entry>
-                                      <string>channelName</string>
-                                      <string>DIO_SV</string>
-                                    </entry>
-                                    <entry>
-                                      <string>channelValue</string>
-                                      <string>1</string>
-                                    </entry>
-                                  </properties>
-                                  <channelName>DIO_SV</channelName>
-                                  <channelValue>1</channelValue>
-                                </fr.univamu.ism.docometre.dacqsystems.functions.DigitalWaitFunction>
-                                <null/>
-                              </nextBlocks>
-                              <previousBlocks id="58">
-                                <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction id="59">
-                                  <x>205</x>
-                                  <y>275</y>
-                                  <width>150</width>
-                                  <height>30</height>
-                                  <activated>true</activated>
-                                  <script reference="48"/>
-                                  <nextBlocks id="60">
-                                    <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction reference="51"/>
-                                    <null/>
-                                  </nextBlocks>
-                                  <previousBlocks id="61">
-                                    <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction id="62">
-                                      <x>204</x>
-                                      <y>221</y>
-                                      <width>150</width>
-                                      <height>30</height>
-                                      <activated>true</activated>
-                                      <script reference="48"/>
-                                      <nextBlocks id="63">
-                                        <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="59"/>
-                                        <null/>
-                                      </nextBlocks>
-                                      <previousBlocks id="64"/>
-                                      <previousBlocksIsLastBlockInDoBlock id="65"/>
-                                      <className>fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction</className>
-                                      <properties id="66">
-                                        <entry>
-                                          <string>commentKey</string>
-                                          <string>Générer une sortie digitale</string>
-                                        </entry>
-                                        <entry>
-                                          <string>channelName</string>
-                                          <string>DIO_SON</string>
-                                        </entry>
-                                        <entry>
-                                          <string>channelValue</string>
-                                          <string>1</string>
-                                        </entry>
-                                      </properties>
-                                      <channelName>DIO_SON</channelName>
-                                      <channelValue>1</channelValue>
-                                    </fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction>
-                                  </previousBlocks>
-                                  <previousBlocksIsLastBlockInDoBlock id="67">
-                                    <boolean>false</boolean>
-                                  </previousBlocksIsLastBlockInDoBlock>
-                                  <className>fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction</className>
-                                  <properties id="68">
-                                    <entry>
-                                      <string>commentKey</string>
-                                      <string>Générer une sortie digitale</string>
-                                    </entry>
-                                    <entry>
-                                      <string>channelName</string>
-                                      <string>DIO_NP</string>
-                                    </entry>
-                                    <entry>
-                                      <string>channelValue</string>
-                                      <string>1</string>
-                                    </entry>
-                                  </properties>
-                                  <channelName>DIO_NP</channelName>
-                                  <channelValue>1</channelValue>
-                                </fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction>
-                              </previousBlocks>
-                              <previousBlocksIsLastBlockInDoBlock id="69">
-                                <boolean>false</boolean>
-                              </previousBlocksIsLastBlockInDoBlock>
-                              <className>fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction</className>
-                              <properties id="70">
-                                <entry>
-                                  <string>expression</string>
-                                  <string>DIO_RES = 0
-DIO_HOME = 0
-DIO_CSTP = 0
-DIO_RSTR = 0</string>
-                                </entry>
-                                <entry>
-                                  <string>commentKey</string>
-                                  <string>Calculer une ou des expressions</string>
-                                </entry>
-                              </properties>
-                            </fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction>
-                            <fr.univamu.ism.docometre.dacqsystems.functions.DigitalWaitFunction reference="53"/>
-                            <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="62"/>
-                            <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="59"/>
-                          </blocks>
-                        </initializeBlocks>
-                        <loopBlocks id="71">
-                          <script reference="48"/>
-                          <scriptSegmentType>LOOP</scriptSegmentType>
-                          <blocks id="72">
-                            <fr.univamu.ism.docometre.dacqsystems.functions.MedianFilterFunction id="73">
-                              <x>92</x>
-                              <y>64</y>
-                              <width>150</width>
-                              <height>30</height>
-                              <activated>true</activated>
-                              <script reference="48"/>
-                              <nextBlocks id="74">
-                                <fr.univamu.ism.process.IfBlock id="75">
-                                  <name>Nouveau block conditionnel</name>
-                                  <x>165</x>
-                                  <y>111</y>
-                                  <width>150</width>
-                                  <height>30</height>
-                                  <activated>true</activated>
-                                  <script reference="48"/>
-                                  <nextBlocks id="76">
-                                    <fr.univamu.ism.process.IfBlock id="77">
-                                      <name>Nouveau block conditionnel</name>
-                                      <x>234</x>
-                                      <y>191</y>
-                                      <width>150</width>
-                                      <height>30</height>
-                                      <activated>true</activated>
-                                      <script reference="48"/>
-                                      <nextBlocks id="78">
-                                        <fr.univamu.ism.process.IfBlock id="79">
-                                          <name>Nouveau block conditionnel</name>
-                                          <x>402</x>
-                                          <y>243</y>
-                                          <width>150</width>
-                                          <height>30</height>
-                                          <activated>true</activated>
-                                          <script reference="48"/>
-                                          <nextBlocks id="80">
-                                            <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction id="81">
-                                              <x>470</x>
-                                              <y>318</y>
-                                              <width>150</width>
-                                              <height>30</height>
-                                              <activated>true</activated>
-                                              <script reference="48"/>
-                                              <nextBlocks id="82">
-                                                <fr.univamu.ism.process.IfBlock id="83">
-                                                  <name>Nouveau block conditionnel</name>
-                                                  <x>275</x>
-                                                  <y>435</y>
-                                                  <width>150</width>
-                                                  <height>30</height>
-                                                  <activated>true</activated>
-                                                  <script reference="48"/>
-                                                  <nextBlocks id="84">
-                                                    <fr.univamu.ism.docometre.dacqsystems.functions.TerminateProcessFunction id="85">
-                                                      <x>353</x>
-                                                      <y>495</y>
-                                                      <width>150</width>
-                                                      <height>30</height>
-                                                      <activated>true</activated>
-                                                      <script reference="48"/>
-                                                      <nextBlocks id="86">
-                                                        <null/>
-                                                        <null/>
-                                                      </nextBlocks>
-                                                      <previousBlocks id="87">
-                                                        <fr.univamu.ism.process.IfBlock reference="83"/>
-                                                      </previousBlocks>
-                                                      <previousBlocksIsLastBlockInDoBlock id="88">
-                                                        <boolean>false</boolean>
-                                                      </previousBlocksIsLastBlockInDoBlock>
-                                                      <className>fr.univamu.ism.docometre.dacqsystems.functions.TerminateProcessFunction</className>
-                                                      <properties id="89">
-                                                        <entry>
-                                                          <string>commentKey</string>
-                                                          <string>Arrêter le processus</string>
-                                                        </entry>
-                                                        <entry>
-                                                          <string>leftOperandKey</string>
-                                                          <string>(time - time_HEND_isOne)</string>
-                                                        </entry>
-                                                        <entry>
-                                                          <string>rightOperandKey</string>
-                                                          <string>0.1</string>
-                                                        </entry>
-                                                        <entry>
-                                                          <string>operatorKey</string>
-                                                          <string> &gt;= </string>
-                                                        </entry>
-                                                      </properties>
-                                                    </fr.univamu.ism.docometre.dacqsystems.functions.TerminateProcessFunction>
-                                                    <null/>
-                                                  </nextBlocks>
-                                                  <previousBlocks id="90">
-                                                    <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction reference="81"/>
-                                                    <fr.univamu.ism.process.IfBlock reference="77"/>
-                                                    <fr.univamu.ism.process.IfBlock reference="79"/>
-                                                  </previousBlocks>
-                                                  <previousBlocksIsLastBlockInDoBlock id="91">
-                                                    <boolean>false</boolean>
-                                                    <boolean>false</boolean>
-                                                    <boolean>false</boolean>
-                                                  </previousBlocksIsLastBlockInDoBlock>
-                                                  <leftOperand>time_HEND_isOne</leftOperand>
-                                                  <operator>IS_GREATER_THAN</operator>
-                                                  <rightOperand>0</rightOperand>
-                                                </fr.univamu.ism.process.IfBlock>
-                                                <null/>
-                                              </nextBlocks>
-                                              <previousBlocks id="92">
-                                                <fr.univamu.ism.process.IfBlock reference="79"/>
-                                              </previousBlocks>
-                                              <previousBlocksIsLastBlockInDoBlock id="93">
-                                                <boolean>false</boolean>
-                                              </previousBlocksIsLastBlockInDoBlock>
-                                              <className>fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction</className>
-                                              <properties id="94">
-                                                <entry>
-                                                  <string>expression</string>
-                                                  <string>time_HEND_isOne = time</string>
-                                                </entry>
-                                                <entry>
-                                                  <string>commentKey</string>
-                                                  <string>Calculer une ou des expressions</string>
-                                                </entry>
-                                              </properties>
-                                            </fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction>
-                                            <fr.univamu.ism.process.IfBlock reference="83"/>
-                                          </nextBlocks>
-                                          <previousBlocks id="95">
-                                            <fr.univamu.ism.process.IfBlock reference="77"/>
-                                          </previousBlocks>
-                                          <previousBlocksIsLastBlockInDoBlock id="96">
-                                            <boolean>false</boolean>
-                                          </previousBlocksIsLastBlockInDoBlock>
-                                          <leftOperand>time_HEND_isOne</leftOperand>
-                                          <operator>IS_EQUAL_TO</operator>
-                                          <rightOperand>0</rightOperand>
-                                        </fr.univamu.ism.process.IfBlock>
-                                        <fr.univamu.ism.process.IfBlock reference="83"/>
-                                      </nextBlocks>
-                                      <previousBlocks id="97">
-                                        <fr.univamu.ism.process.IfBlock reference="75"/>
-                                      </previousBlocks>
-                                      <previousBlocksIsLastBlockInDoBlock id="98">
-                                        <boolean>false</boolean>
-                                      </previousBlocksIsLastBlockInDoBlock>
-                                      <leftOperand>medianDIO_HEND</leftOperand>
-                                      <operator>IS_EQUAL_TO</operator>
-                                      <rightOperand>1</rightOperand>
-                                    </fr.univamu.ism.process.IfBlock>
-                                    <null/>
-                                  </nextBlocks>
-                                  <previousBlocks id="99">
-                                    <fr.univamu.ism.docometre.dacqsystems.functions.MedianFilterFunction reference="73"/>
-                                  </previousBlocks>
-                                  <previousBlocksIsLastBlockInDoBlock id="100">
-                                    <boolean>false</boolean>
-                                  </previousBlocksIsLastBlockInDoBlock>
-                                  <leftOperand>time</leftOperand>
-                                  <operator>IS_GREATER_THAN</operator>
-                                  <rightOperand>0.1</rightOperand>
-                                </fr.univamu.ism.process.IfBlock>
-                                <null/>
-                              </nextBlocks>
-                              <previousBlocks id="101">
-                                <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction id="102">
-                                  <x>98</x>
-                                  <y>8</y>
-                                  <width>150</width>
-                                  <height>30</height>
-                                  <activated>true</activated>
-                                  <script reference="48"/>
-                                  <nextBlocks id="103">
-                                    <fr.univamu.ism.docometre.dacqsystems.functions.MedianFilterFunction reference="73"/>
-                                    <null/>
-                                  </nextBlocks>
-                                  <previousBlocks id="104"/>
-                                  <previousBlocksIsLastBlockInDoBlock id="105"/>
-                                  <className>fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction</className>
-                                  <properties id="106">
-                                    <entry>
-                                      <string>expression</string>
-                                      <string>DIO_HOME = 1</string>
-                                    </entry>
-                                    <entry>
-                                      <string>commentKey</string>
-                                      <string>Calculer une ou des expressions</string>
-                                    </entry>
-                                  </properties>
-                                </fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction>
-                              </previousBlocks>
-                              <previousBlocksIsLastBlockInDoBlock id="107">
-                                <boolean>false</boolean>
-                              </previousBlocksIsLastBlockInDoBlock>
-                              <className>fr.univamu.ism.docometre.dacqsystems.functions.MedianFilterFunction</className>
-                              <properties id="108">
-                                <entry>
-                                  <string>sampleFrequencyRatio</string>
-                                  <string>24</string>
-                                </entry>
-                                <entry>
-                                  <string>inputChannelName</string>
-                                  <string>DIO_HEND</string>
-                                </entry>
-                                <entry>
-                                  <string>commentKey</string>
-                                  <string>Filtre médian</string>
-                                </entry>
-                                <entry>
-                                  <string>outputChannelName</string>
-                                  <string>medianDIO_HEND</string>
-                                </entry>
-                                <entry>
-                                  <string>historySize</string>
-                                  <string>3</string>
-                                </entry>
-                              </properties>
-                            </fr.univamu.ism.docometre.dacqsystems.functions.MedianFilterFunction>
-                            <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction reference="102"/>
-                            <fr.univamu.ism.process.IfBlock reference="75"/>
-                            <fr.univamu.ism.process.IfBlock reference="79"/>
-                            <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction reference="81"/>
-                            <fr.univamu.ism.docometre.dacqsystems.functions.TerminateProcessFunction reference="85"/>
-                            <fr.univamu.ism.process.IfBlock reference="83"/>
-                            <fr.univamu.ism.process.IfBlock reference="77"/>
-                          </blocks>
-                        </loopBlocks>
-                        <finalizeBlocks id="109">
-                          <script reference="48"/>
-                          <scriptSegmentType>FINALIZE</scriptSegmentType>
-                          <blocks id="110">
-                            <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction id="111">
-                              <x>271</x>
-                              <y>267</y>
-                              <width>150</width>
-                              <height>30</height>
-                              <activated>true</activated>
-                              <script reference="48"/>
-                              <nextBlocks id="112">
-                                <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction id="113">
-                                  <x>225</x>
-                                  <y>348</y>
-                                  <width>150</width>
-                                  <height>30</height>
-                                  <activated>true</activated>
-                                  <script reference="48"/>
-                                  <nextBlocks id="114">
-                                    <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction id="115">
-                                      <x>200</x>
-                                      <y>420</y>
-                                      <width>150</width>
-                                      <height>30</height>
-                                      <activated>true</activated>
-                                      <script reference="48"/>
-                                      <nextBlocks id="116">
-                                        <null/>
-                                        <null/>
-                                      </nextBlocks>
-                                      <previousBlocks id="117">
-                                        <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="113"/>
-                                      </previousBlocks>
-                                      <previousBlocksIsLastBlockInDoBlock id="118">
-                                        <boolean>false</boolean>
-                                      </previousBlocksIsLastBlockInDoBlock>
-                                      <className>fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction</className>
-                                      <properties id="119">
-                                        <entry>
-                                          <string>commentKey</string>
-                                          <string>Générer une sortie digitale</string>
-                                        </entry>
-                                        <entry>
-                                          <string>channelName</string>
-                                          <string>DIO_HOME</string>
-                                        </entry>
-                                        <entry>
-                                          <string>channelValue</string>
-                                          <string>0</string>
-                                        </entry>
-                                      </properties>
-                                      <channelName>DIO_HOME</channelName>
-                                      <channelValue>0</channelValue>
-                                    </fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction>
-                                    <null/>
-                                  </nextBlocks>
-                                  <previousBlocks id="120">
-                                    <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="111"/>
-                                  </previousBlocks>
-                                  <previousBlocksIsLastBlockInDoBlock id="121">
-                                    <boolean>false</boolean>
-                                  </previousBlocksIsLastBlockInDoBlock>
-                                  <className>fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction</className>
-                                  <properties id="122">
-                                    <entry>
-                                      <string>commentKey</string>
-                                      <string>Générer une sortie digitale</string>
-                                    </entry>
-                                    <entry>
-                                      <string>channelName</string>
-                                      <string>DIO_NP</string>
-                                    </entry>
-                                    <entry>
-                                      <string>channelValue</string>
-                                      <string>0</string>
-                                    </entry>
-                                  </properties>
-                                  <channelName>DIO_NP</channelName>
-                                  <channelValue>0</channelValue>
-                                </fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction>
-                                <null/>
-                              </nextBlocks>
-                              <previousBlocks id="123"/>
-                              <previousBlocksIsLastBlockInDoBlock id="124"/>
-                              <className>fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction</className>
-                              <properties id="125">
-                                <entry>
-                                  <string>commentKey</string>
-                                  <string>Générer une sortie digitale</string>
-                                </entry>
-                                <entry>
-                                  <string>channelName</string>
-                                  <string>DIO_SON</string>
-                                </entry>
-                                <entry>
-                                  <string>channelValue</string>
-                                  <string>0</string>
-                                </entry>
-                              </properties>
-                              <channelName>DIO_SON</channelName>
-                              <channelValue>0</channelValue>
-                            </fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction>
-                            <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="113"/>
-                            <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="115"/>
-                          </blocks>
-                        </finalizeBlocks>
-                        <globalLibraries id="126"/>
-                        <globalConstants id="127"/>
-                        <globalSubroutines id="128"/>
-                      </script>
-                      <deletionDecision>true</deletionDecision>
-                    </process>
-                    <includeSegmentPassedFor__DIGIN>true</includeSegmentPassedFor__DIGIN>
-                    <includeSegmentPassedFor__DIGOUT>true</includeSegmentPassedFor__DIGOUT>
-                  </module>
+                  <dacqConfiguration class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDACQConfiguration" reference="1"/>
+                </channel>
+              </default>
+            </fr.univamu.ism.docometre.dacqsystems.charts.OscilloCurveConfiguration>
+          </fr.univamu.ism.docometre.dacqsystems.charts.OscilloCurveConfiguration>
+        </curvesConfigurations>
+      </fr.univamu.ism.docometre.dacqsystems.charts.OscilloChartConfiguration>
+      <fr.univamu.ism.docometre.dacqsystems.charts.OscilloChartConfiguration id="13">
+        <properties id="14">
+          <entry>
+            <string>OscilloChartConfigurationProperties.SHOW_GRID</string>
+            <string>true</string>
+          </entry>
+          <entry>
+            <string>OscilloChartConfigurationProperties.SHOW_AXES</string>
+            <string>false</string>
+          </entry>
+          <entry>
+            <string>OscilloChartConfigurationProperties.FONT_BOLD</string>
+            <string>true</string>
+          </entry>
+          <entry>
+            <string>OscilloChartConfigurationProperties.Y_MAX</string>
+            <string>10</string>
+          </entry>
+          <entry>
+            <string>OscilloChartConfigurationProperties.SHOW_TICK_LABELS</string>
+            <string>true</string>
+          </entry>
+          <entry>
+            <string>OscilloChartConfigurationProperties.Y_MIN</string>
+            <string>-10</string>
+          </entry>
+          <entry>
+            <string>OscilloChartConfigurationProperties.FONT_SIZE</string>
+            <string>12</string>
+          </entry>
+          <entry>
+            <string>OscilloChartConfigurationProperties.SHOW_LEGEND</string>
+            <string>true</string>
+          </entry>
+          <entry>
+            <string>OscilloChartConfigurationProperties.FONT_ITALIC</string>
+            <string>false</string>
+          </entry>
+          <entry>
+            <string>OscilloChartConfigurationProperties.TIME_WIDTH</string>
+            <string>3</string>
+          </entry>
+          <entry>
+            <string>CurveConfigurationProperties.COLOR</string>
+            <string>RGB{255,255,255}</string>
+          </entry>
+          <entry>
+            <string>OscilloChartConfigurationProperties.AUTO_SCALE</string>
+            <string>true</string>
+          </entry>
+          <entry>
+            <string>OscilloChartConfigurationProperties.DISPLAY_CURRENT_VALUES</string>
+            <string>false</string>
+          </entry>
+          <entry>
+            <string>OscilloChartConfigurationProperties.FONT</string>
+            <string>Modern</string>
+          </entry>
+          <entry>
+            <string>ChartConfigurationProperties.VERTICAL_SPANNING</string>
+            <string>1</string>
+          </entry>
+          <entry>
+            <string>OscilloChartConfigurationProperties.LEGEND_INSIDE</string>
+            <string>false</string>
+          </entry>
+          <entry>
+            <string>ChartConfigurationProperties.HORIZONTAL_SPANNING</string>
+            <string>1</string>
+          </entry>
+        </properties>
+        <chartType>OSCILLO_CHART</chartType>
+        <curvesConfigurations class="linked-hash-set" id="15">
+          <fr.univamu.ism.docometre.dacqsystems.charts.OscilloCurveConfiguration id="16" serialization="custom">
+            <fr.univamu.ism.docometre.dacqsystems.AbstractElement>
+              <default>
+                <properties id="17">
+                  <entry>
+                    <string>OscilloCurveConfigurationProperties.DISPLAY_CURRENT_VALUES</string>
+                    <string>false</string>
+                  </entry>
+                  <entry>
+                    <string>OscilloCurveConfigurationProperties.CHANNEL_NAME</string>
+                    <string>errors</string>
+                  </entry>
+                  <entry>
+                    <string>CurveConfigurationProperties.STYLE</string>
+                    <string>SOLID</string>
+                  </entry>
+                  <entry>
+                    <string>CurveConfigurationProperties.WIDTH</string>
+                    <string>3</string>
+                  </entry>
+                  <entry>
+                    <string>CurveConfigurationProperties.COLOR</string>
+                    <string>RGB {255, 255, 0}</string>
+                  </entry>
+                </properties>
+              </default>
+            </fr.univamu.ism.docometre.dacqsystems.AbstractElement>
+            <fr.univamu.ism.docometre.dacqsystems.charts.CurveConfiguration>
+              <default>
+                <chartConfiguration class="fr.univamu.ism.docometre.dacqsystems.charts.OscilloChartConfiguration" reference="13"/>
+              </default>
+            </fr.univamu.ism.docometre.dacqsystems.charts.CurveConfiguration>
+            <fr.univamu.ism.docometre.dacqsystems.charts.OscilloCurveConfiguration>
+              <default>
+                <channel class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable" id="18">
+                  <properties id="19">
+                    <entry>
+                      <string>ChannelProperties.CHANNEL_NUMBER</string>
+                      <string>1</string>
+                    </entry>
+                    <entry>
+                      <string>ChannelProperties.AUTO_TRANSFER</string>
+                      <string>true</string>
+                    </entry>
+                    <entry>
+                      <string>ChannelProperties.TRANSFER_NUMBER</string>
+                      <string>2</string>
+                    </entry>
+                    <entry>
+                      <string>ADWinVariableProperties.SIZE</string>
+                      <string>1</string>
+                    </entry>
+                    <entry>
+                      <string>ChannelProperties.RECORD</string>
+                      <string>true</string>
+                    </entry>
+                    <entry>
+                      <string>ADWinVariableProperties.PROPAGATE</string>
+                      <string>false</string>
+                    </entry>
+                    <entry>
+                      <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+                      <string>1000.0</string>
+                    </entry>
+                    <entry>
+                      <string>ChannelProperties.BUFFER_SIZE</string>
+                      <string>1000</string>
+                    </entry>
+                    <entry>
+                      <string>ADWinVariableProperties.TYPE</string>
+                      <string>float</string>
+                    </entry>
+                    <entry>
+                      <string>ChannelProperties.NAME</string>
+                      <string>errors</string>
+                    </entry>
+                    <entry>
+                      <string>ADWinVariableProperties.PARAMETER</string>
+                      <string>false</string>
+                    </entry>
+                    <entry>
+                      <string>ADWinVariableProperties.STIMULUS</string>
+                      <string>false</string>
+                    </entry>
+                    <entry>
+                      <string>ChannelProperties.TRANSFER</string>
+                      <string>true</string>
+                    </entry>
+                  </properties>
+                  <dacqConfiguration class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDACQConfiguration" reference="1"/>
                 </channel>
               </default>
             </fr.univamu.ism.docometre.dacqsystems.charts.OscilloCurveConfiguration>
@@ -1415,12 +397,1255 @@ DIO_RSTR = 0</string>
       </fr.univamu.ism.docometre.dacqsystems.charts.OscilloChartConfiguration>
     </chartsConfigurations>
   </charts>
-  <moduleBehaviourSet class="linked-hash-set" id="129">
-    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule reference="13"/>
+  <moduleBehaviourSet class="linked-hash-set" id="20">
+    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule id="21">
+      <properties id="22">
+        <entry>
+          <string>ADWinModuleProperties.REVISION</string>
+          <string>A</string>
+        </entry>
+        <entry>
+          <string>ADWinModuleProperties.MODULE_NUMBER</string>
+          <string>1</string>
+        </entry>
+      </properties>
+      <channels id="23">
+        <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="24">
+          <properties id="25">
+            <entry>
+              <string>ChannelProperties.NAME</string>
+              <string>DIO_PP</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.CHANNEL_NUMBER</string>
+              <string>17</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.STIMULUS</string>
+              <string>false</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.AUTO_TRANSFER</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER_NUMBER</string>
+              <string>8</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.RECORD</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.IN_OUT</string>
+              <string>output</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+              <string>24000.0</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.BUFFER_SIZE</string>
+              <string>1000</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER</string>
+              <string>true</string>
+            </entry>
+          </properties>
+          <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="21"/>
+        </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
+        <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="26">
+          <properties id="27">
+            <entry>
+              <string>ChannelProperties.NAME</string>
+              <string>DIO_NP</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.CHANNEL_NUMBER</string>
+              <string>18</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.STIMULUS</string>
+              <string>false</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.AUTO_TRANSFER</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER_NUMBER</string>
+              <string>9</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.RECORD</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.IN_OUT</string>
+              <string>output</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+              <string>24000.0</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.BUFFER_SIZE</string>
+              <string>1000</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER</string>
+              <string>true</string>
+            </entry>
+          </properties>
+          <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="21"/>
+        </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
+        <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="28">
+          <properties id="29">
+            <entry>
+              <string>ChannelProperties.NAME</string>
+              <string>DIO_SON</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.CHANNEL_NUMBER</string>
+              <string>19</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.STIMULUS</string>
+              <string>false</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.AUTO_TRANSFER</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER_NUMBER</string>
+              <string>10</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.RECORD</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.IN_OUT</string>
+              <string>output</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+              <string>1000.0</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.BUFFER_SIZE</string>
+              <string>1000</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER</string>
+              <string>true</string>
+            </entry>
+          </properties>
+          <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="21"/>
+        </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
+        <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="30">
+          <properties id="31">
+            <entry>
+              <string>ChannelProperties.NAME</string>
+              <string>DIO_RSTR</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.CHANNEL_NUMBER</string>
+              <string>23</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.STIMULUS</string>
+              <string>false</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.AUTO_TRANSFER</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER_NUMBER</string>
+              <string>11</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.RECORD</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.IN_OUT</string>
+              <string>output</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+              <string>1000.0</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.BUFFER_SIZE</string>
+              <string>1000</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER</string>
+              <string>true</string>
+            </entry>
+          </properties>
+          <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="21"/>
+        </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
+        <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="32">
+          <properties id="33">
+            <entry>
+              <string>ChannelProperties.NAME</string>
+              <string>DIO_CSTP</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.CHANNEL_NUMBER</string>
+              <string>22</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.STIMULUS</string>
+              <string>false</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.AUTO_TRANSFER</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER_NUMBER</string>
+              <string>12</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.RECORD</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.IN_OUT</string>
+              <string>output</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+              <string>1000.0</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.BUFFER_SIZE</string>
+              <string>1000</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER</string>
+              <string>true</string>
+            </entry>
+          </properties>
+          <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="21"/>
+        </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
+        <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="34">
+          <properties id="35">
+            <entry>
+              <string>ChannelProperties.NAME</string>
+              <string>DIO_HOME</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.CHANNEL_NUMBER</string>
+              <string>21</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.STIMULUS</string>
+              <string>false</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.AUTO_TRANSFER</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER_NUMBER</string>
+              <string>13</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.RECORD</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.IN_OUT</string>
+              <string>output</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+              <string>1000.0</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.BUFFER_SIZE</string>
+              <string>1000</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER</string>
+              <string>true</string>
+            </entry>
+          </properties>
+          <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="21"/>
+        </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
+        <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="36">
+          <properties id="37">
+            <entry>
+              <string>ChannelProperties.NAME</string>
+              <string>DIO_RES</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.CHANNEL_NUMBER</string>
+              <string>20</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.STIMULUS</string>
+              <string>false</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.AUTO_TRANSFER</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER_NUMBER</string>
+              <string>14</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.RECORD</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.IN_OUT</string>
+              <string>output</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+              <string>1000.0</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.BUFFER_SIZE</string>
+              <string>1000</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER</string>
+              <string>true</string>
+            </entry>
+          </properties>
+          <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="21"/>
+        </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
+        <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="38">
+          <properties id="39">
+            <entry>
+              <string>ChannelProperties.NAME</string>
+              <string>DIO_SV</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.CHANNEL_NUMBER</string>
+              <string>1</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.STIMULUS</string>
+              <string>false</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.AUTO_TRANSFER</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER_NUMBER</string>
+              <string>15</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.RECORD</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.IN_OUT</string>
+              <string>input</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+              <string>1000.0</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.BUFFER_SIZE</string>
+              <string>1000</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER</string>
+              <string>true</string>
+            </entry>
+          </properties>
+          <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="21"/>
+        </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
+        <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="40">
+          <properties id="41">
+            <entry>
+              <string>ChannelProperties.NAME</string>
+              <string>DIO_INP</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.CHANNEL_NUMBER</string>
+              <string>2</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.STIMULUS</string>
+              <string>false</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.AUTO_TRANSFER</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER_NUMBER</string>
+              <string>16</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.RECORD</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.IN_OUT</string>
+              <string>input</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+              <string>1000.0</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.BUFFER_SIZE</string>
+              <string>1000</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER</string>
+              <string>true</string>
+            </entry>
+          </properties>
+          <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="21"/>
+        </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
+        <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="42">
+          <properties id="43">
+            <entry>
+              <string>ChannelProperties.NAME</string>
+              <string>DIO_HEND</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.CHANNEL_NUMBER</string>
+              <string>3</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.STIMULUS</string>
+              <string>false</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.AUTO_TRANSFER</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER_NUMBER</string>
+              <string>17</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.RECORD</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.IN_OUT</string>
+              <string>input</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+              <string>1000.0</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.BUFFER_SIZE</string>
+              <string>1000</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER</string>
+              <string>true</string>
+            </entry>
+          </properties>
+          <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="21"/>
+        </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
+        <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="44">
+          <properties id="45">
+            <entry>
+              <string>ChannelProperties.NAME</string>
+              <string>DIO_ALM</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.CHANNEL_NUMBER</string>
+              <string>4</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.STIMULUS</string>
+              <string>false</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.AUTO_TRANSFER</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER_NUMBER</string>
+              <string>18</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.RECORD</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.IN_OUT</string>
+              <string>input</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+              <string>1000.0</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.BUFFER_SIZE</string>
+              <string>1000</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER</string>
+              <string>true</string>
+            </entry>
+          </properties>
+          <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="21"/>
+        </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
+        <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="46">
+          <properties id="47">
+            <entry>
+              <string>ChannelProperties.NAME</string>
+              <string>DIO_EMGS</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.CHANNEL_NUMBER</string>
+              <string>5</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.STIMULUS</string>
+              <string>false</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.AUTO_TRANSFER</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER_NUMBER</string>
+              <string>19</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.RECORD</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.IN_OUT</string>
+              <string>input</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+              <string>1000.0</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.BUFFER_SIZE</string>
+              <string>1000</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER</string>
+              <string>true</string>
+            </entry>
+          </properties>
+          <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="21"/>
+        </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
+        <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="48">
+          <properties id="49">
+            <entry>
+              <string>ChannelProperties.NAME</string>
+              <string>DIO_REND</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.CHANNEL_NUMBER</string>
+              <string>6</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.STIMULUS</string>
+              <string>false</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.AUTO_TRANSFER</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER_NUMBER</string>
+              <string>20</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.RECORD</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.IN_OUT</string>
+              <string>input</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+              <string>1000.0</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.BUFFER_SIZE</string>
+              <string>1000</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER</string>
+              <string>true</string>
+            </entry>
+          </properties>
+          <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="21"/>
+        </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
+        <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="50">
+          <properties id="51">
+            <entry>
+              <string>ChannelProperties.NAME</string>
+              <string>CNT_A</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.CHANNEL_NUMBER</string>
+              <string>7</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.STIMULUS</string>
+              <string>false</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.AUTO_TRANSFER</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER_NUMBER</string>
+              <string>21</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.RECORD</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.IN_OUT</string>
+              <string>input</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+              <string>24000.0</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.BUFFER_SIZE</string>
+              <string>1000</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER</string>
+              <string>true</string>
+            </entry>
+          </properties>
+          <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="21"/>
+        </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
+        <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="52">
+          <properties id="53">
+            <entry>
+              <string>ChannelProperties.NAME</string>
+              <string>CNT_B</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.CHANNEL_NUMBER</string>
+              <string>8</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.STIMULUS</string>
+              <string>false</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.AUTO_TRANSFER</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER_NUMBER</string>
+              <string>22</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.RECORD</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.IN_OUT</string>
+              <string>input</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+              <string>24000.0</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.BUFFER_SIZE</string>
+              <string>1000</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER</string>
+              <string>true</string>
+            </entry>
+          </properties>
+          <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="21"/>
+        </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
+        <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel id="54">
+          <properties id="55">
+            <entry>
+              <string>ChannelProperties.NAME</string>
+              <string>CNT_Z</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.CHANNEL_NUMBER</string>
+              <string>9</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.STIMULUS</string>
+              <string>false</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.AUTO_TRANSFER</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER_NUMBER</string>
+              <string>23</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.RECORD</string>
+              <string>true</string>
+            </entry>
+            <entry>
+              <string>ADWinDigInOutChannelProperties.IN_OUT</string>
+              <string>input</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+              <string>24000.0</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.BUFFER_SIZE</string>
+              <string>1000</string>
+            </entry>
+            <entry>
+              <string>ChannelProperties.TRANSFER</string>
+              <string>true</string>
+            </entry>
+          </properties>
+          <module class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule" reference="21"/>
+        </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinChannel>
+      </channels>
+      <dacqConfiguration class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDACQConfiguration" reference="1"/>
+      <process class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinProcess" id="56">
+        <properties id="57">
+          <entry>
+            <string>ADWinProcessProperties.DATA_LOSS</string>
+            <string>false</string>
+          </entry>
+          <entry>
+            <string>ADWinProcessProperties.DURATION</string>
+            <string>Duration not specified</string>
+          </entry>
+          <entry>
+            <string>ADWinProcessProperties.EVENTS_DIARY</string>
+            <string>mer. 25 nov. 2026
+</string>
+          </entry>
+          <entry>
+            <string>ADWinProcessProperties.PROCESS_NUMBER</string>
+            <string>1</string>
+          </entry>
+          <entry>
+            <string>ADWinProcessProperties.EVENTS_DIARY_FILE_NAME</string>
+            <string>diary.txt</string>
+          </entry>
+        </properties>
+        <script id="58">
+          <initializeBlocks id="59">
+            <script reference="58"/>
+            <scriptSegmentType>INITIALIZE</scriptSegmentType>
+            <blocks id="60">
+              <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction id="61">
+                <x>200</x>
+                <y>349</y>
+                <width>150</width>
+                <height>30</height>
+                <activated>true</activated>
+                <script reference="58"/>
+                <nextBlocks id="62">
+                  <fr.univamu.ism.docometre.dacqsystems.functions.DigitalWaitFunction id="63">
+                    <x>217</x>
+                    <y>444</y>
+                    <width>150</width>
+                    <height>30</height>
+                    <activated>true</activated>
+                    <script reference="58"/>
+                    <nextBlocks id="64">
+                      <null/>
+                      <null/>
+                    </nextBlocks>
+                    <previousBlocks id="65">
+                      <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction reference="61"/>
+                    </previousBlocks>
+                    <previousBlocksIsLastBlockInDoBlock id="66">
+                      <boolean>false</boolean>
+                    </previousBlocksIsLastBlockInDoBlock>
+                    <className>fr.univamu.ism.docometre.dacqsystems.functions.DigitalWaitFunction</className>
+                    <properties id="67">
+                      <entry>
+                        <string>commentKey</string>
+                        <string>Attente digitale</string>
+                      </entry>
+                      <entry>
+                        <string>channelName</string>
+                        <string>DIO_SV</string>
+                      </entry>
+                      <entry>
+                        <string>channelValue</string>
+                        <string>1</string>
+                      </entry>
+                    </properties>
+                    <channelName>DIO_SV</channelName>
+                    <channelValue>1</channelValue>
+                  </fr.univamu.ism.docometre.dacqsystems.functions.DigitalWaitFunction>
+                  <null/>
+                </nextBlocks>
+                <previousBlocks id="68">
+                  <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction id="69">
+                    <x>205</x>
+                    <y>275</y>
+                    <width>150</width>
+                    <height>30</height>
+                    <activated>true</activated>
+                    <script reference="58"/>
+                    <nextBlocks id="70">
+                      <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction reference="61"/>
+                      <null/>
+                    </nextBlocks>
+                    <previousBlocks id="71">
+                      <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction id="72">
+                        <x>204</x>
+                        <y>221</y>
+                        <width>150</width>
+                        <height>30</height>
+                        <activated>true</activated>
+                        <script reference="58"/>
+                        <nextBlocks id="73">
+                          <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="69"/>
+                          <null/>
+                        </nextBlocks>
+                        <previousBlocks id="74"/>
+                        <previousBlocksIsLastBlockInDoBlock id="75"/>
+                        <className>fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction</className>
+                        <properties id="76">
+                          <entry>
+                            <string>commentKey</string>
+                            <string>Générer une sortie digitale</string>
+                          </entry>
+                          <entry>
+                            <string>channelName</string>
+                            <string>DIO_SON</string>
+                          </entry>
+                          <entry>
+                            <string>channelValue</string>
+                            <string>1</string>
+                          </entry>
+                        </properties>
+                        <channelName>DIO_SON</channelName>
+                        <channelValue>1</channelValue>
+                      </fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction>
+                    </previousBlocks>
+                    <previousBlocksIsLastBlockInDoBlock id="77">
+                      <boolean>false</boolean>
+                    </previousBlocksIsLastBlockInDoBlock>
+                    <className>fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction</className>
+                    <properties id="78">
+                      <entry>
+                        <string>commentKey</string>
+                        <string>Générer une sortie digitale</string>
+                      </entry>
+                      <entry>
+                        <string>channelName</string>
+                        <string>DIO_NP</string>
+                      </entry>
+                      <entry>
+                        <string>channelValue</string>
+                        <string>1</string>
+                      </entry>
+                    </properties>
+                    <channelName>DIO_NP</channelName>
+                    <channelValue>1</channelValue>
+                  </fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction>
+                </previousBlocks>
+                <previousBlocksIsLastBlockInDoBlock id="79">
+                  <boolean>false</boolean>
+                </previousBlocksIsLastBlockInDoBlock>
+                <className>fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction</className>
+                <properties id="80">
+                  <entry>
+                    <string>expression</string>
+                    <string>DIO_RES = 0
+DIO_HOME = 0
+DIO_CSTP = 0
+DIO_RSTR = 0</string>
+                  </entry>
+                  <entry>
+                    <string>commentKey</string>
+                    <string>Calculer une ou des expressions</string>
+                  </entry>
+                </properties>
+              </fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction>
+              <fr.univamu.ism.docometre.dacqsystems.functions.DigitalWaitFunction reference="63"/>
+              <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="72"/>
+              <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="69"/>
+            </blocks>
+          </initializeBlocks>
+          <loopBlocks id="81">
+            <script reference="58"/>
+            <scriptSegmentType>LOOP</scriptSegmentType>
+            <blocks id="82">
+              <fr.univamu.ism.docometre.dacqsystems.functions.MedianFilterFunction id="83">
+                <x>92</x>
+                <y>64</y>
+                <width>150</width>
+                <height>30</height>
+                <activated>true</activated>
+                <script reference="58"/>
+                <nextBlocks id="84">
+                  <fr.univamu.ism.process.IfBlock id="85">
+                    <name>Nouveau block conditionnel</name>
+                    <x>165</x>
+                    <y>111</y>
+                    <width>150</width>
+                    <height>30</height>
+                    <activated>true</activated>
+                    <script reference="58"/>
+                    <nextBlocks id="86">
+                      <fr.univamu.ism.process.IfBlock id="87">
+                        <name>Nouveau block conditionnel</name>
+                        <x>234</x>
+                        <y>191</y>
+                        <width>150</width>
+                        <height>30</height>
+                        <activated>true</activated>
+                        <script reference="58"/>
+                        <nextBlocks id="88">
+                          <fr.univamu.ism.process.IfBlock id="89">
+                            <name>Nouveau block conditionnel</name>
+                            <x>402</x>
+                            <y>243</y>
+                            <width>150</width>
+                            <height>30</height>
+                            <activated>true</activated>
+                            <script reference="58"/>
+                            <nextBlocks id="90">
+                              <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction id="91">
+                                <x>470</x>
+                                <y>318</y>
+                                <width>150</width>
+                                <height>30</height>
+                                <activated>true</activated>
+                                <script reference="58"/>
+                                <nextBlocks id="92">
+                                  <fr.univamu.ism.process.IfBlock id="93">
+                                    <name>Nouveau block conditionnel</name>
+                                    <x>275</x>
+                                    <y>435</y>
+                                    <width>150</width>
+                                    <height>30</height>
+                                    <activated>true</activated>
+                                    <script reference="58"/>
+                                    <nextBlocks id="94">
+                                      <fr.univamu.ism.docometre.dacqsystems.functions.TerminateProcessFunction id="95">
+                                        <x>353</x>
+                                        <y>495</y>
+                                        <width>150</width>
+                                        <height>30</height>
+                                        <activated>true</activated>
+                                        <script reference="58"/>
+                                        <nextBlocks id="96">
+                                          <null/>
+                                          <null/>
+                                        </nextBlocks>
+                                        <previousBlocks id="97">
+                                          <fr.univamu.ism.process.IfBlock reference="93"/>
+                                        </previousBlocks>
+                                        <previousBlocksIsLastBlockInDoBlock id="98">
+                                          <boolean>false</boolean>
+                                        </previousBlocksIsLastBlockInDoBlock>
+                                        <className>fr.univamu.ism.docometre.dacqsystems.functions.TerminateProcessFunction</className>
+                                        <properties id="99">
+                                          <entry>
+                                            <string>commentKey</string>
+                                            <string>Arrêter le processus</string>
+                                          </entry>
+                                          <entry>
+                                            <string>leftOperandKey</string>
+                                            <string>(time - time_HEND_isOne)</string>
+                                          </entry>
+                                          <entry>
+                                            <string>rightOperandKey</string>
+                                            <string>0.1</string>
+                                          </entry>
+                                          <entry>
+                                            <string>operatorKey</string>
+                                            <string> &gt;= </string>
+                                          </entry>
+                                        </properties>
+                                      </fr.univamu.ism.docometre.dacqsystems.functions.TerminateProcessFunction>
+                                      <null/>
+                                    </nextBlocks>
+                                    <previousBlocks id="100">
+                                      <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction reference="91"/>
+                                      <fr.univamu.ism.process.IfBlock reference="87"/>
+                                      <fr.univamu.ism.process.IfBlock reference="89"/>
+                                    </previousBlocks>
+                                    <previousBlocksIsLastBlockInDoBlock id="101">
+                                      <boolean>false</boolean>
+                                      <boolean>false</boolean>
+                                      <boolean>false</boolean>
+                                    </previousBlocksIsLastBlockInDoBlock>
+                                    <leftOperand>time_HEND_isOne</leftOperand>
+                                    <operator>IS_GREATER_THAN</operator>
+                                    <rightOperand>0</rightOperand>
+                                  </fr.univamu.ism.process.IfBlock>
+                                  <null/>
+                                </nextBlocks>
+                                <previousBlocks id="102">
+                                  <fr.univamu.ism.process.IfBlock reference="89"/>
+                                </previousBlocks>
+                                <previousBlocksIsLastBlockInDoBlock id="103">
+                                  <boolean>false</boolean>
+                                </previousBlocksIsLastBlockInDoBlock>
+                                <className>fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction</className>
+                                <properties id="104">
+                                  <entry>
+                                    <string>expression</string>
+                                    <string>time_HEND_isOne = time</string>
+                                  </entry>
+                                  <entry>
+                                    <string>commentKey</string>
+                                    <string>Calculer une ou des expressions</string>
+                                  </entry>
+                                </properties>
+                              </fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction>
+                              <fr.univamu.ism.process.IfBlock reference="93"/>
+                            </nextBlocks>
+                            <previousBlocks id="105">
+                              <fr.univamu.ism.process.IfBlock reference="87"/>
+                            </previousBlocks>
+                            <previousBlocksIsLastBlockInDoBlock id="106">
+                              <boolean>false</boolean>
+                            </previousBlocksIsLastBlockInDoBlock>
+                            <leftOperand>time_HEND_isOne</leftOperand>
+                            <operator>IS_EQUAL_TO</operator>
+                            <rightOperand>0</rightOperand>
+                          </fr.univamu.ism.process.IfBlock>
+                          <fr.univamu.ism.process.IfBlock reference="93"/>
+                        </nextBlocks>
+                        <previousBlocks id="107">
+                          <fr.univamu.ism.process.IfBlock reference="85"/>
+                        </previousBlocks>
+                        <previousBlocksIsLastBlockInDoBlock id="108">
+                          <boolean>false</boolean>
+                        </previousBlocksIsLastBlockInDoBlock>
+                        <leftOperand>medianDIO_HEND</leftOperand>
+                        <operator>IS_EQUAL_TO</operator>
+                        <rightOperand>1</rightOperand>
+                      </fr.univamu.ism.process.IfBlock>
+                      <null/>
+                    </nextBlocks>
+                    <previousBlocks id="109">
+                      <fr.univamu.ism.docometre.dacqsystems.functions.MedianFilterFunction reference="83"/>
+                    </previousBlocks>
+                    <previousBlocksIsLastBlockInDoBlock id="110">
+                      <boolean>false</boolean>
+                    </previousBlocksIsLastBlockInDoBlock>
+                    <leftOperand>time</leftOperand>
+                    <operator>IS_GREATER_THAN</operator>
+                    <rightOperand>0.1</rightOperand>
+                  </fr.univamu.ism.process.IfBlock>
+                  <null/>
+                </nextBlocks>
+                <previousBlocks id="111">
+                  <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction id="112">
+                    <x>98</x>
+                    <y>8</y>
+                    <width>150</width>
+                    <height>30</height>
+                    <activated>true</activated>
+                    <script reference="58"/>
+                    <nextBlocks id="113">
+                      <fr.univamu.ism.docometre.dacqsystems.functions.MedianFilterFunction reference="83"/>
+                      <null/>
+                    </nextBlocks>
+                    <previousBlocks id="114"/>
+                    <previousBlocksIsLastBlockInDoBlock id="115"/>
+                    <className>fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction</className>
+                    <properties id="116">
+                      <entry>
+                        <string>expression</string>
+                        <string>DIO_HOME = 1</string>
+                      </entry>
+                      <entry>
+                        <string>commentKey</string>
+                        <string>Calculer une ou des expressions</string>
+                      </entry>
+                    </properties>
+                  </fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction>
+                </previousBlocks>
+                <previousBlocksIsLastBlockInDoBlock id="117">
+                  <boolean>false</boolean>
+                </previousBlocksIsLastBlockInDoBlock>
+                <className>fr.univamu.ism.docometre.dacqsystems.functions.MedianFilterFunction</className>
+                <properties id="118">
+                  <entry>
+                    <string>sampleFrequencyRatio</string>
+                    <string>24</string>
+                  </entry>
+                  <entry>
+                    <string>inputChannelName</string>
+                    <string>DIO_HEND</string>
+                  </entry>
+                  <entry>
+                    <string>commentKey</string>
+                    <string>Filtre médian</string>
+                  </entry>
+                  <entry>
+                    <string>outputChannelName</string>
+                    <string>medianDIO_HEND</string>
+                  </entry>
+                  <entry>
+                    <string>historySize</string>
+                    <string>3</string>
+                  </entry>
+                </properties>
+              </fr.univamu.ism.docometre.dacqsystems.functions.MedianFilterFunction>
+              <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction reference="112"/>
+              <fr.univamu.ism.process.IfBlock reference="85"/>
+              <fr.univamu.ism.process.IfBlock reference="89"/>
+              <fr.univamu.ism.docometre.dacqsystems.functions.ExpressionFunction reference="91"/>
+              <fr.univamu.ism.docometre.dacqsystems.functions.TerminateProcessFunction reference="95"/>
+              <fr.univamu.ism.process.IfBlock reference="93"/>
+              <fr.univamu.ism.process.IfBlock reference="87"/>
+            </blocks>
+          </loopBlocks>
+          <finalizeBlocks id="119">
+            <script reference="58"/>
+            <scriptSegmentType>FINALIZE</scriptSegmentType>
+            <blocks id="120">
+              <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction id="121">
+                <x>271</x>
+                <y>267</y>
+                <width>150</width>
+                <height>30</height>
+                <activated>true</activated>
+                <script reference="58"/>
+                <nextBlocks id="122">
+                  <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction id="123">
+                    <x>225</x>
+                    <y>348</y>
+                    <width>150</width>
+                    <height>30</height>
+                    <activated>true</activated>
+                    <script reference="58"/>
+                    <nextBlocks id="124">
+                      <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction id="125">
+                        <x>200</x>
+                        <y>420</y>
+                        <width>150</width>
+                        <height>30</height>
+                        <activated>true</activated>
+                        <script reference="58"/>
+                        <nextBlocks id="126">
+                          <null/>
+                          <null/>
+                        </nextBlocks>
+                        <previousBlocks id="127">
+                          <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="123"/>
+                        </previousBlocks>
+                        <previousBlocksIsLastBlockInDoBlock id="128">
+                          <boolean>false</boolean>
+                        </previousBlocksIsLastBlockInDoBlock>
+                        <className>fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction</className>
+                        <properties id="129">
+                          <entry>
+                            <string>commentKey</string>
+                            <string>Générer une sortie digitale</string>
+                          </entry>
+                          <entry>
+                            <string>channelName</string>
+                            <string>DIO_HOME</string>
+                          </entry>
+                          <entry>
+                            <string>channelValue</string>
+                            <string>0</string>
+                          </entry>
+                        </properties>
+                        <channelName>DIO_HOME</channelName>
+                        <channelValue>0</channelValue>
+                      </fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction>
+                      <null/>
+                    </nextBlocks>
+                    <previousBlocks id="130">
+                      <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="121"/>
+                    </previousBlocks>
+                    <previousBlocksIsLastBlockInDoBlock id="131">
+                      <boolean>false</boolean>
+                    </previousBlocksIsLastBlockInDoBlock>
+                    <className>fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction</className>
+                    <properties id="132">
+                      <entry>
+                        <string>commentKey</string>
+                        <string>Générer une sortie digitale</string>
+                      </entry>
+                      <entry>
+                        <string>channelName</string>
+                        <string>DIO_NP</string>
+                      </entry>
+                      <entry>
+                        <string>channelValue</string>
+                        <string>0</string>
+                      </entry>
+                    </properties>
+                    <channelName>DIO_NP</channelName>
+                    <channelValue>0</channelValue>
+                  </fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction>
+                  <null/>
+                </nextBlocks>
+                <previousBlocks id="133"/>
+                <previousBlocksIsLastBlockInDoBlock id="134"/>
+                <className>fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction</className>
+                <properties id="135">
+                  <entry>
+                    <string>commentKey</string>
+                    <string>Générer une sortie digitale</string>
+                  </entry>
+                  <entry>
+                    <string>channelName</string>
+                    <string>DIO_SON</string>
+                  </entry>
+                  <entry>
+                    <string>channelValue</string>
+                    <string>0</string>
+                  </entry>
+                </properties>
+                <channelName>DIO_SON</channelName>
+                <channelValue>0</channelValue>
+              </fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction>
+              <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="123"/>
+              <fr.univamu.ism.docometre.dacqsystems.functions.DigitalOutputFunction reference="125"/>
+            </blocks>
+          </finalizeBlocks>
+          <globalLibraries id="136"/>
+          <globalConstants id="137"/>
+          <globalSubroutines id="138"/>
+        </script>
+        <deletionDecision>true</deletionDecision>
+      </process>
+      <includeSegmentPassedFor__DIGIN>true</includeSegmentPassedFor__DIGIN>
+      <includeSegmentPassedFor__DIGOUT>true</includeSegmentPassedFor__DIGOUT>
+    </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDigInOutModule>
   </moduleBehaviourSet>
-  <variables id="130">
-    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable id="131">
-      <properties id="132">
+  <variables id="139">
+    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable id="140">
+      <properties id="141">
         <entry>
           <string>ChannelProperties.CHANNEL_NUMBER</string>
           <string>1</string>
@@ -1431,7 +1656,7 @@ DIO_RSTR = 0</string>
         </entry>
         <entry>
           <string>ChannelProperties.TRANSFER_NUMBER</string>
-          <string>3</string>
+          <string>6</string>
         </entry>
         <entry>
           <string>ADWinVariableProperties.SIZE</string>
@@ -1476,19 +1701,19 @@ DIO_RSTR = 0</string>
       </properties>
       <dacqConfiguration class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDACQConfiguration" reference="1"/>
     </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable>
-    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable id="133">
-      <properties id="134">
+    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable id="142">
+      <properties id="143">
         <entry>
           <string>ChannelProperties.CHANNEL_NUMBER</string>
           <string>1</string>
         </entry>
         <entry>
           <string>ChannelProperties.AUTO_TRANSFER</string>
-          <string>true</string>
+          <string>false</string>
         </entry>
         <entry>
           <string>ChannelProperties.TRANSFER_NUMBER</string>
-          <string>4</string>
+          <string>0</string>
         </entry>
         <entry>
           <string>ADWinVariableProperties.SIZE</string>
@@ -1496,7 +1721,7 @@ DIO_RSTR = 0</string>
         </entry>
         <entry>
           <string>ChannelProperties.RECORD</string>
-          <string>true</string>
+          <string>false</string>
         </entry>
         <entry>
           <string>ADWinVariableProperties.PROPAGATE</string>
@@ -1504,7 +1729,7 @@ DIO_RSTR = 0</string>
         </entry>
         <entry>
           <string>ChannelProperties.SAMPLE_FREQUENCY</string>
-          <string>1000.0</string>
+          <string>24000</string>
         </entry>
         <entry>
           <string>ChannelProperties.BUFFER_SIZE</string>
@@ -1516,7 +1741,7 @@ DIO_RSTR = 0</string>
         </entry>
         <entry>
           <string>ChannelProperties.NAME</string>
-          <string>time_INP_isOne</string>
+          <string>cnt</string>
         </entry>
         <entry>
           <string>ADWinVariableProperties.PARAMETER</string>
@@ -1528,13 +1753,70 @@ DIO_RSTR = 0</string>
         </entry>
         <entry>
           <string>ChannelProperties.TRANSFER</string>
-          <string>true</string>
+          <string>false</string>
         </entry>
       </properties>
       <dacqConfiguration class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDACQConfiguration" reference="1"/>
     </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable>
-    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable id="135">
-      <properties id="136">
+    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable id="144">
+      <properties id="145">
+        <entry>
+          <string>ChannelProperties.CHANNEL_NUMBER</string>
+          <string>1</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.AUTO_TRANSFER</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.TRANSFER_NUMBER</string>
+          <string>0</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.SIZE</string>
+          <string>1</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.RECORD</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.PROPAGATE</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+          <string>24000</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.BUFFER_SIZE</string>
+          <string>1000</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.TYPE</string>
+          <string>int</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.NAME</string>
+          <string>qOld</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.PARAMETER</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.STIMULUS</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.TRANSFER</string>
+          <string>false</string>
+        </entry>
+      </properties>
+      <dacqConfiguration class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDACQConfiguration" reference="1"/>
+    </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable>
+    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable id="146">
+      <properties id="147">
         <entry>
           <string>ChannelProperties.CHANNEL_NUMBER</string>
           <string>1</string>
@@ -1545,7 +1827,7 @@ DIO_RSTR = 0</string>
         </entry>
         <entry>
           <string>ChannelProperties.TRANSFER_NUMBER</string>
-          <string>1</string>
+          <string>3</string>
         </entry>
         <entry>
           <string>ADWinVariableProperties.SIZE</string>
@@ -1590,8 +1872,181 @@ DIO_RSTR = 0</string>
       </properties>
       <dacqConfiguration class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDACQConfiguration" reference="1"/>
     </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable>
-    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable id="137">
-      <properties id="138">
+    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable reference="18"/>
+    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable id="148">
+      <properties id="149">
+        <entry>
+          <string>ChannelProperties.CHANNEL_NUMBER</string>
+          <string>1</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.AUTO_TRANSFER</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.TRANSFER_NUMBER</string>
+          <string>0</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.SIZE</string>
+          <string>1</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.RECORD</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.PROPAGATE</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+          <string>24000</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.BUFFER_SIZE</string>
+          <string>1000</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.TYPE</string>
+          <string>float</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.NAME</string>
+          <string>delta</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.PARAMETER</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.STIMULUS</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.TRANSFER</string>
+          <string>false</string>
+        </entry>
+      </properties>
+      <dacqConfiguration class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDACQConfiguration" reference="1"/>
+    </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable>
+    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable reference="11"/>
+    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable id="150">
+      <properties id="151">
+        <entry>
+          <string>ChannelProperties.CHANNEL_NUMBER</string>
+          <string>1</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.AUTO_TRANSFER</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.TRANSFER_NUMBER</string>
+          <string>0</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.SIZE</string>
+          <string>1</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.RECORD</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.PROPAGATE</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+          <string>24000</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.BUFFER_SIZE</string>
+          <string>1000</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.TYPE</string>
+          <string>int</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.NAME</string>
+          <string>q</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.PARAMETER</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.STIMULUS</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.TRANSFER</string>
+          <string>false</string>
+        </entry>
+      </properties>
+      <dacqConfiguration class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDACQConfiguration" reference="1"/>
+    </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable>
+    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable id="152">
+      <properties id="153">
+        <entry>
+          <string>ChannelProperties.CHANNEL_NUMBER</string>
+          <string>1</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.AUTO_TRANSFER</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.TRANSFER_NUMBER</string>
+          <string>0</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.SIZE</string>
+          <string>1</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.RECORD</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.PROPAGATE</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+          <string>24000</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.BUFFER_SIZE</string>
+          <string>1000</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.TYPE</string>
+          <string>int</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.NAME</string>
+          <string>d</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.PARAMETER</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.STIMULUS</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.TRANSFER</string>
+          <string>false</string>
+        </entry>
+      </properties>
+      <dacqConfiguration class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDACQConfiguration" reference="1"/>
+    </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable>
+    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable id="154">
+      <properties id="155">
         <entry>
           <string>ChannelProperties.CHANNEL_NUMBER</string>
           <string>1</string>
@@ -1602,7 +2057,7 @@ DIO_RSTR = 0</string>
         </entry>
         <entry>
           <string>ChannelProperties.TRANSFER_NUMBER</string>
-          <string>2</string>
+          <string>4</string>
         </entry>
         <entry>
           <string>ADWinVariableProperties.SIZE</string>
@@ -1631,6 +2086,120 @@ DIO_RSTR = 0</string>
         <entry>
           <string>ChannelProperties.NAME</string>
           <string>medianDIO_INP</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.PARAMETER</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.STIMULUS</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.TRANSFER</string>
+          <string>true</string>
+        </entry>
+      </properties>
+      <dacqConfiguration class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDACQConfiguration" reference="1"/>
+    </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable>
+    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable id="156">
+      <properties id="157">
+        <entry>
+          <string>ChannelProperties.CHANNEL_NUMBER</string>
+          <string>1</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.AUTO_TRANSFER</string>
+          <string>true</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.TRANSFER_NUMBER</string>
+          <string>1</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.SIZE</string>
+          <string>1</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.RECORD</string>
+          <string>true</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.PROPAGATE</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+          <string>24000</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.BUFFER_SIZE</string>
+          <string>1000</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.TYPE</string>
+          <string>float</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.NAME</string>
+          <string>consigne</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.PARAMETER</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.STIMULUS</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.TRANSFER</string>
+          <string>true</string>
+        </entry>
+      </properties>
+      <dacqConfiguration class="fr.univamu.ism.docometre.dacqsystems.adwin.ADWinDACQConfiguration" reference="1"/>
+    </fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable>
+    <fr.univamu.ism.docometre.dacqsystems.adwin.ADWinVariable id="158">
+      <properties id="159">
+        <entry>
+          <string>ChannelProperties.CHANNEL_NUMBER</string>
+          <string>1</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.AUTO_TRANSFER</string>
+          <string>true</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.TRANSFER_NUMBER</string>
+          <string>7</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.SIZE</string>
+          <string>1</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.RECORD</string>
+          <string>true</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.PROPAGATE</string>
+          <string>false</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.SAMPLE_FREQUENCY</string>
+          <string>1000.0</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.BUFFER_SIZE</string>
+          <string>1000</string>
+        </entry>
+        <entry>
+          <string>ADWinVariableProperties.TYPE</string>
+          <string>float</string>
+        </entry>
+        <entry>
+          <string>ChannelProperties.NAME</string>
+          <string>time_INP_isOne</string>
         </entry>
         <entry>
           <string>ADWinVariableProperties.PARAMETER</string>
