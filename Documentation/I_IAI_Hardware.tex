@@ -6,18 +6,13 @@
 % Thème Darmstadt
 \usetheme{Darmstadt}
 \usepackage{graphicx}
-\usepackage{caption}
 \usepackage{ragged2e}
-\usepackage{listings}
-\usepackage{color}
+\usepackage{listings}	
 \usepackage{gitdags}
 \usepackage{fontawesome, wasysym}
 \usepackage{booktabs}
 \usepackage{pgfplots}
 \pgfplotsset{compat=1.18}
-
-
-
 
 %\captionsetup[figure]{labelformat=empty}
 
@@ -34,7 +29,7 @@
 }
 
 % Informations sur la présentation
-\title{Interface IAI - Partie électronique}
+\title{Interface IAI - Partie hardware}
 \author{frank.buloup@univ-amu.fr} 
 \institute{Institut des Sciences du Mouvement}
 \date{}
@@ -91,7 +86,7 @@ captionpos=b
 \section{Résumé}
 \begin{frame}
 \justifying
-Le projet vise à faire suivre en temps réel un marqueur OptiTrack par une table X-Y motorisée. Celle-ci est formée de deux vérins IAI RCS4 montés en croix et pilotés par un ADwin Pro. À chaque instant, l’ADwin compare la position du marqueur à celle des moteurs, puis en déduit pour chaque axe une fréquence d’impulsions. La commande se fait par trains d’impulsions et non par consignes de position, car la trajectoire n’est pas connue à l’avance. Chaque impulsion avance le vérin d’un pas fixe et la fréquence règle la vitesse. La loi de commande comporte une zone morte, une zone linéaire et une saturation. Elle a été simulée sous Matlab. Ce document détaille surtout l’électronique. Une carte par axe adapte les signaux entre les contrôleurs IAI et l’ADwin. Les impulsions et les signaux de commande passent par la carte DIO32, le retour de position par la carte de comptage CO4-T. L’ensemble est logé dans un coffret mural.
+Le projet vise à faire suivre en temps réel un marqueur OptiTrack par une table X-Y motorisée. Celle-ci est formée de deux vérins IAI RCS4 montés en croix et pilotés par un ADwin Pro. À chaque instant, l’ADwin compare la position du marqueur à celle des moteurs, puis en déduit pour chaque axe une fréquence d’impulsions. La commande se fait par trains d’impulsions et non par consignes de position, car la trajectoire n’est pas connue à l’avance. Chaque impulsion avance le vérin d’un pas fixe et la fréquence règle la vitesse. Une première version de la loi de commande comporte une zone morte, une zone linéaire et une saturation. Elle a été simulée sous Matlab. Ce document détaille surtout l’électronique. Une carte par axe adapte les signaux entre les contrôleurs IAI et l’ADwin. Les impulsions et les signaux de commande passent par la carte DIO32, le retour de position par la carte de comptage CO4-T. L’ensemble est logé dans un coffret mural.
 \end{frame}
 
 \section{Documentation}
@@ -300,7 +295,7 @@ Le réglage des différents paramètres pour configurer le feedback peut être t
 
 \end{frame}
 
-\section{Caractéristiques des deux axes}
+\section{Caractéristiques des axes}
 \subsection{Axe 0 - Celui du dessous}
 \begin{frame}
 
@@ -888,13 +883,21 @@ Une simulation peut être faite en utilisant ce \textcolor{blue}{\textbf{\underl
 \begin{frame}
 \begin{block}{Étapes suivantes - Propositions}
 \begin{itemize}
-\item Achat des composants électroniques
-\item Câblage sur platine d'essai pour tests
-\item Corrections carte PCB
-\item Achat carte PCB et composants pour coffret mural
+\item Achat des composants électroniques \faCheck
+\item Câblage sur platine d'essai pour tests \faCheck
+\item Corrections carte PCB \faCheck
+\item Achat carte PCB et composants pour coffret mural \faCheck
 \item Développement partie commande des axes
 \end{itemize}
 \end{block}
+\vspace{1cm}
+
+\centering
+Les étapes pour la mise en place des composants peuvent être suivies \textcolor{blue}{\textbf{\underline{\href{https://htmlpreview.github.io/?https://github.com/fbuloup/Interface_IAI/blob/main/bom/ibom.html}{ici}}}}.
+
 \end{frame}
+
+
+
 
 \end{document}
